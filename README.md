@@ -4,11 +4,11 @@
 ---
 
 ## प्रस्तावना (Preface & Mission)
-सामान्य माणसाला शरीराची प्राथमिक माहिती सहज मिळावी आणि अनावश्यक खर्च टाळावा यासाठी हा 'ओपन-सोर्स आरोग्य साक्षरता' प्रकल्प तयार केला आहे. जुन्या वैद्यकीय निरीक्षणांचे आणि आयुर्वेदातील अष्टविध परीक्षेचे ज्ञान सोप्या मराठीत देण्याचा हा प्रयत्न आहे. या ग्रंथात प्राथमिक तपासणीपासून ते सखोल वैद्यकीय साक्षरता आणि आयुर्वेदिक घरगुती चिकित्सेपर्यंत एकूण **६ टप्प्यांत ५० सविस्तर धडे** समाविष्ट केले आहेत.
+सामान्य माणसाला शरीराची प्राथमिक माहिती सहज मिळावी आणि अनावश्यक खर्च टाळावा यासाठी हा 'ओपन-सोर्स आरोग्य साक्षरता' प्रकल्प तयार केला आहे. जुन्या वैद्यकीय निरीक्षणांचे आणि आयुर्वेदातील अष्टविध परीक्षेचे ज्ञान सोप्या मराठीत देण्याचा हा प्रयत्न आहे. या ग्रंथात प्राथमिक तपासणीपासून ते सखोल वैद्यकीय साक्षरता आणि आयुर्वेदिक घरगुती चिकित्सेपर्यंत एकूण **७ टप्प्यांत ६६ सविस्तर धडे** समाविष्ट केले आहेत.
 
 ---
 
-## अनुक्रमणिका (Index - सर्व ५० धडे)
+## अनुक्रमणिका (Index - सर्व ६६ धडे)
 
 ### टप्पा १: प्राथमिक आरोग्य साक्षरता (Level 1 - Basic Health Literacy)
 1. **[Arogya-01: शरीराचे बाह्य संकेत ओळखणे (दर्शन परीक्षा)](./01-darshan-pariksha.md)**
@@ -71,6 +71,24 @@
 48. **[Arogya-48: आयुर्वेदिक आहार विधी व पाकशास्त्र (Dietetics & Cooking Science)](./48-ayurvedic-aahar-vidhi.md)**
 49. **[Arogya-49: आयुर्वेदिक मर्म चिकित्सा व ॲक्युप्रेशर (Marma & Acupressure)](./49-ayurvedic-marma-chikitsa.md)**
 50. **[Arogya-50: आयुर्वेदिक मानसिक स्वास्थ्य व सत्त्वावजय चिकित्सा (Mental Health & Sattvavajaya)](./50-ayurvedic-sattvavajaya-chikitsa.md)**
+
+### टप्पा ७: प्रगत आयुर्वेदिक सिद्धांत, शुद्धी आणि संपूर्ण निदान संकलन (Level 7 - Advanced Principles & Comprehensive Synthesis)
+51. **[Arogya-51: आयुर्वेदिक प्रथमोपचार व आणीबाणी – अगद तंत्र (Toxicology & First Aid)](./51-ayurvedic-agada-tantra.md)**
+52. **[Arogya-52: आयुर्वेदिक सौंदर्य व केश संरक्षण – त्वचा व केसांची नैसर्गिक काळजी](./52-ayurvedic-saundarya-kesh.md)**
+53. **[Arogya-53: आयुर्वेदिक व्यायाम व बलवर्धन – व्यायाम विज्ञान (Exercise Science)](./53-ayurvedic-vyayam-balvardhan.md)**
+54. **[Arogya-54: आयुर्वेदिक निद्रा व स्वप्न विज्ञान – निद्राशास्त्र (Sleep Science)](./54-ayurvedic-nidra-shastra.md)**
+55. **[Arogya-55: आयुर्वेदिक व्यसनमुक्ती व तंबाखू-मद्य त्यागाचे शास्त्र (De-addiction)](./55-ayurvedic-vyasanmukti.md)**
+56. **[Arogya-56: आयुर्वेदिक प्राणायाम व नाडीशुद्धी विज्ञान (Breathwork & Nadis)](./56-ayurvedic-pranayama-nadishuddhi.md)**
+57. **[Arogya-57: आयुर्वेदिक जलचिकित्सा – उषःपान आणि पाणी पिण्याचे शास्त्र (Hydrotherapy)](./57-ayurvedic-jalachikitsa.md)**
+58. **[Arogya-58: आयुर्वेदिक रसायन व ओजवर्धन विज्ञान – रोगप्रतिकारक शक्ती (Immunity)](./58-ayurvedic-rasayan-ojovardhan.md)**
+59. **[Arogya-59: आयुर्वेदिक पंचेंद्रिय संरक्षण व ज्ञानेंद्रिय विज्ञान (Sensory Care)](./59-ayurvedic-panchendriya-rakshan.md)**
+60. **[Arogya-60: आयुर्वेदिक धातु पोषण व सप्तधातू विज्ञान (Seven Tissues Science)](./60-ayurvedic-saptadhatu-poshan.md)**
+61. **[Arogya-61: आयुर्वेदिक स्नेहन-स्वेदन व अभ्यंग शास्त्र (Oleation & Sudation)](./61-ayurvedic-snehan-swedan-abhyanga.md)**
+62. **[Arogya-62: आयुर्वेदिक ऋतुसंधी व पंचकर्म तयारी – शरीर शुद्धीचे नियम](./62-ayurvedic-rutusandhi-panchakarma.md)**
+63. **[Arogya-63: आयुर्वेदिक स्त्री-पुरुष प्रजनन व वाजीकरण शास्त्र – संतती व ओज संरक्षण](./63-ayurvedic-vajikarana-prajanan.md)**
+64. **[Arogya-64: आयुर्वेदिक नाडी व अष्टविध परीक्षा – संपूर्ण निदान शास्त्र (Eightfold Exam)](./64-ayurvedic-ashtavidha-pariksha.md)**
+65. **[Arogya-65: आयुर्वेदिक पथ्य-अपथ्य आणि विरुद्धाहार विज्ञान (Compatible & Incompatible Foods)](./65-ayurvedic-pathya-viruddhahara.md)**
+66. **[Arogya-66: आयुर्वेदिक स्त्रीरोग व प्रसूती विज्ञान – संपूर्ण संकलन (Gynecology & Obstetrics)](./66-ayurvedic-strirog-prasuti.md)**
 
 ---
 
