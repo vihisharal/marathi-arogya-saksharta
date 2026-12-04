@@ -90,6 +90,20 @@
 65. **[Arogya-65: आयुर्वेदिक पथ्य-अपथ्य आणि विरुद्धाहार विज्ञान (Compatible & Incompatible Foods)](./65-ayurvedic-pathya-viruddhahara.md)**
 66. **[Arogya-66: आयुर्वेदिक स्त्रीरोग व प्रसूती विज्ञान – संपूर्ण संकलन (Gynecology & Obstetrics)](./66-ayurvedic-strirog-prasuti.md)**
 
+### टप्पा ८: आयुर्वेदिक मूलभूत सिद्धांत आणि द्रव्यगुण आहारशास्त्र (Level 8 - Ayurvedic Fundamentals & Food Science)
+
+### टप्पा ८: आयुर्वेदिक मूलभूत सिद्धांत आणि द्रव्यगुण आहारशास्त्र (Level 8 - Ayurvedic Fundamentals & Food Science)
+67. **[Arogya-67: आयुर्वेदिक लंघन आणि उपवास विज्ञान (Fasting & Langhan Therapy)](./67-ayurvedic-langhan-upavas.md)**
+68. **[Arogya-68: षड्रस विज्ञान – सहा चवींचे शरीरावरील परिणाम (Six Tastes Science)](./68-ayurvedic-shadrasa.md)**
+69. **[Arogya-69: त्रिदोष आणि पंचमहाभूत सिद्धांत – शरीराची मूलभूत रचना (Tridosha & Panchamahabhuta)](./69-ayurvedic-tridosha-mahabhuta.md)**
+70. **[Arogya-70: जठराग्नी आणि कोष्ठ परीक्षा – पचनशक्तीचे प्रकार (Digestive Fire & Bowel Types)](./70-ayurvedic-agni-koshtha.md)**
+71. **[Arogya-71: आम आणि स्रोतसदुष्टी – शरीरातील विषारी घटक व अडथळे (Toxins & Channels)](./71-ayurvedic-ama-srotodushti.md)**
+72. **[Arogya-72: आयुर्वेदिक मसाले विज्ञान – स्वयंपाकघरातील औषधी गुणधर्म (Medicinal Spices)](./72-ayurvedic-masale-vigyan.md)**
+73. **[Arogya-73: आयुर्वेदिक स्नेह द्रव्ये – तूप, तेल आणि वसा यांचे शास्त्र (Healthy Fats & Oils)](./73-ayurvedic-sneha-dravya.md)**
+74. **[Arogya-74: दुग्ध आणि तक्र विज्ञान – दूध, दही आणि ताक पिण्याचे नियम (Milk & Buttermilk Science)](./74-ayurvedic-dugdha-takra.md)**
+75. **[Arogya-75: धान्य आणि कडधान्य विज्ञान – विविध धान्यांचे गुणधर्म (Grains & Pulses Science)](./75-ayurvedic-dhanya-kaddhanya.md)**
+76. **[Arogya-76: फळे आणि भाज्यांचे आयुर्वेदिक गुणधर्म (Fruits & Vegetables Science)](./76-ayurvedic-phale-bhajya.md)**
+
 ---
 
 ## प्रकल्प दस्तऐवज (Project Documentation)
