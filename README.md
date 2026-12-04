@@ -91,8 +91,6 @@
 66. **[Arogya-66: आयुर्वेदिक स्त्रीरोग व प्रसूती विज्ञान – संपूर्ण संकलन (Gynecology & Obstetrics)](./66-ayurvedic-strirog-prasuti.md)**
 
 ### टप्पा ८: आयुर्वेदिक मूलभूत सिद्धांत आणि द्रव्यगुण आहारशास्त्र (Level 8 - Ayurvedic Fundamentals & Food Science)
-
-### टप्पा ८: आयुर्वेदिक मूलभूत सिद्धांत आणि द्रव्यगुण आहारशास्त्र (Level 8 - Ayurvedic Fundamentals & Food Science)
 67. **[Arogya-67: आयुर्वेदिक लंघन आणि उपवास विज्ञान (Fasting & Langhan Therapy)](./67-ayurvedic-langhan-upavas.md)**
 68. **[Arogya-68: षड्रस विज्ञान – सहा चवींचे शरीरावरील परिणाम (Six Tastes Science)](./68-ayurvedic-shadrasa.md)**
 69. **[Arogya-69: त्रिदोष आणि पंचमहाभूत सिद्धांत – शरीराची मूलभूत रचना (Tridosha & Panchamahabhuta)](./69-ayurvedic-tridosha-mahabhuta.md)**
