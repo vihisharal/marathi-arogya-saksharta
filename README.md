@@ -101,6 +101,22 @@
 74. **[Arogya-74: दुग्ध आणि तक्र विज्ञान – दूध, दही आणि ताक पिण्याचे नियम (Milk & Buttermilk Science)](./74-ayurvedic-dugdha-takra.md)**
 75. **[Arogya-75: धान्य आणि कडधान्य विज्ञान – विविध धान्यांचे गुणधर्म (Grains & Pulses Science)](./75-ayurvedic-dhanya-kaddhanya.md)**
 76. **[Arogya-76: फळे आणि भाज्यांचे आयुर्वेदिक गुणधर्म (Fruits & Vegetables Science)](./76-ayurvedic-phale-bhajya.md)**
+77. **[Arogya-77: जल व पेय विज्ञान (Water & Beverages Science)](./77-ayurvedic-jal-peya-vigyan.md)**
+78. **[Arogya-78: प्रकृतीनुसार आहार नियोजन (Diet Planning by Prakruti)](./78-ayurvedic-prakruti-aahar.md)**
+79. **[Arogya-79: अष्टविध आहार विधी (Eight Rules of Eating)](./79-ayurvedic-ashtavidha-aahar.md)**
+80. **[Arogya-80: मध, गूळ व साखर विज्ञान (Honey, Jaggery & Sugar Science)](./80-ayurvedic-madha-gul-sakhar.md)**
+
+### टप्पा ९: आधुनिक जीवनशैली विकार व अंतर्गत अवयव स्व-परीक्षण (Level 9 - Lifestyle Disorders & Organ Self-Checks)
+81. **[Arogya-81: पोटाचा घेर, लठ्ठपणा आणि चयापचय विकार ओळखणे (Central Obesity & Metabolic Syndrome)](./81-potacha-gher-latthapana.md)**
+82. **[Arogya-82: थायरॉईड ग्रंथी व संप्रेरक असंतुलन ओळखणे (Thyroid & Hormonal Balance)](./82-thyroid-samprek-asantulan.md)**
+83. **[Arogya-83: यकृत (लिव्हर) आणि पित्ताशयाचे आरोग्य ओळखणे (Liver & Gallbladder Health)](./83-yakrut-pittashay-arogya.md)**
+84. **[Arogya-84: मूत्रपिंड (किडनी) आणि शरीरातील पाण्याचे संतुलन ओळखणे (Kidney Health & Fluid Balance)](./84-mutrapinda-pani-santulan.md)**
+85. **[Arogya-85: जीवनसत्त्वे आणि क्षारांची कमतरता ओळखणे (Vitamin & Mineral Deficiencies)](./85-jivansatve-kshar-kamtarata.md)**
+86. **[Arogya-86: रोगप्रतिकारक शक्ती आणि वारंवार होणारे संसर्ग ओळखणे (Immunity & Recurrent Infections)](./86-rogpratikarak-shakti-sansarga.md)**
+87. **[Arogya-87: सूज (इन्फ्लेमेशन) आणि दीर्घकालीन वेदनांचे शास्त्र ओळखणे (Chronic Inflammation & Pain Science)](./87-suj-dirghakalin-vedana.md)**
+88. **[Arogya-88: श्वसनक्षमता, फुफ्फुसांची ताकद आणि प्राणवायू पातळी ओळखणे (Lung Capacity & Oxygenation)](./88-shwasankshamata-pranvayu-patali.md)**
+89. **[Arogya-89: स्नायूंची ताकद, हाडांची घनता आणि शरीराचा तोल ओळखणे (Muscle Strength, Bone Density & Balance)](./89-snayunchi-takad-hadanchi-ghanata.md)**
+90. **[Arogya-90: संवेदना, नसांची ताकद आणि मेंदूची कार्यक्षमता ओळखणे (Sensory Health, Nerve Strength & Cognitive Function)](./90-samvedana-nasanchi-takad-mendu.md)**
 
 ---
 
