@@ -48,9 +48,9 @@
 3. **Arogya-113:** [दमा (Asthma) आणि श्वसनाची ॲलर्जी – दीर्घकालीन नियंत्रण व आपत्कालीन व्यवस्थापन](113-dama-asthma-shwasanachi-allergy-chikitsa.md) (`113-dama-asthma-shwasanachi-allergy-chikitsa.md`)
 4. **Arogya-114:** [उच्च रक्तदाब (Hypertension) – औषधांसोबतच जीवनशैली व मिठाचे नियोजन](114-uchcha-raktadab-hypertension-chikitsa.md) (`114-uchcha-raktadab-hypertension-chikitsa.md`)
 5. **Arogya-115:** [पांडुरोग (Anemia) आणि रक्तातील हिमोग्लोबिन वाढवण्याची सखोल चिकित्सा](115-pandurog-anemia-hemoglobin-chikitsa.md) (`115-pandurog-anemia-hemoglobin-chikitsa.md`)
-6. **Arogya-116:** [हृदयविकार प्रतिबंध आणि छातीत धडधडणे (Palpitations) चिकित्सा](116-hridayvikar-pratibandh-dhadhad-palpitations-chikitsa.md) (`116-hridayvikar-pratibandh-dhadhad-palpitations-chikitsa.md`)
+6. **Arogya-116:** [हृदयविकार प्रतिबंध आणि छातीत धडधडणे (Palpitations) चिकित्सा](116-hridayvikar-pratibandh-dhadhad-palpitations-chikitsa.md) (`116-hridayvikar-pratibandh-dhadhad-palpitations-chikitsa-v2.md`)
 7. **Arogya-117:** [रक्ताभिसरण सुधारणा आणि पायांना सूज येणे (Edema / Poor Circulation) – घरगुती व आयुर्वेदिक चिकित्सा](117-raktabhisaran-sudharana-payanna-suj-edema-chikitsa.md) (`117-raktabhisaran-sudharana-payanna-suj-edema-chikitsa.md`)
-8. **Arogya-118:** [व्हेरिकोज व्हेन्स (Varicose Veins) आणि पायांच्या शिरांचे आजार – घरगुती व आयुर्वेदिक चिकित्सा](118-varicose-veins-payanchya-shiranche-ajar-chikitsa.md) (`118-varicose-veins-payanchya-shiranche-ajar-chikitsa.md`)
+8. **Arogya-118:** [व्हेरिकोज व्हेन्स (Varicose Veins) आणि पायांच्या शिरांचे आजार – घरगुती व आयुर्वेदिक चिकित्सा](118-varicose-veins-payanchya-shiranche-ajar-chikitsa.md) (`118-varicose-veins-payanchya-shiranche-ajar-chikitsa-v2.md`)
 9. **Arogya-119:** [कमी रक्तदाब (Hypotension) आणि भोवळ येणे – तात्काळ उपाय व दीर्घकालीन सखोल चिकित्सा](119-kami-raktadab-hypotension-bhoval-chikitsa.md) (`119-kami-raktadab-hypotension-bhoval-chikitsa.md`)
 10. **Arogya-120:** [फुफ्फुसांची क्षमता वाढवणे आणि श्वसन शुद्धी चिकित्सा (Lung Capacity & Respiratory Detoxification)](120-fuffusanchi-kshamata-shwasan-shuddhi-chikitsa.md) (`120-fuffusanchi-kshamata-shwasan-shuddhi-chikitsa.md`)
 
