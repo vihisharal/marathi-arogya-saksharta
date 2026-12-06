@@ -41,6 +41,20 @@
 9. **Arogya-109:** [मुतखडा (Kidney Stones) व मूत्रमार्गाचे संसर्ग (UTI) – प्रतिबंध व उपचार पद्धती](109-mutkhada-mutramargache-sansarg-chikitsa.md) (`109-mutkhada-mutramargache-sansarg-chikitsa.md`)
 10. **Arogya-110:** [कोलेस्ट्रॉल आणि ट्रायग्लिसराइड्स नियंत्रण – हृदय संरक्षक चिकित्सा](110-cholesterol-triglycerides-niyantran-chikitsa.md) (`110-cholesterol-triglycerides-niyantran-chikitsa.md`)
 
+### टप्पा १२: श्वसनसंस्था, हृदयविकार आणि रक्ताभिसरण चिकित्सा (Level 12 - Respiratory, Cardiac & Circulatory Therapeutics) ✅ *(पूर्ण)*
+
+1. **Arogya-111:** [सर्दी, पडसे आणि सायनसायटिस (Sinusitis) – नस्य, वाफ आणि घरगुती उपचार](111-sardi-padse-sinusitis-chikitsa.md) (`111-sardi-padse-sinusitis-chikitsa.md`)
+2. **Arogya-112:** [कोरडा व कफाचा खोकला (Bronchitis) – फुफ्फुस शुद्धीकरण व कफनाशक चिकित्सा](112-korda-v-kafacha-khokla-bronchitis-chikitsa.md) (`112-korda-v-kafacha-khokla-bronchitis-chikitsa.md`)
+3. **Arogya-113:** [दमा (Asthma) आणि श्वसनाची ॲलर्जी – दीर्घकालीन नियंत्रण व आपत्कालीन व्यवस्थापन](113-dama-asthma-shwasanachi-allergy-chikitsa.md) (`113-dama-asthma-shwasanachi-allergy-chikitsa.md`)
+4. **Arogya-114:** [उच्च रक्तदाब (Hypertension) – औषधांसोबतच जीवनशैली व मिठाचे नियोजन](114-uchcha-raktadab-hypertension-chikitsa.md) (`114-uchcha-raktadab-hypertension-chikitsa.md`)
+5. **Arogya-115:** [पांडुरोग (Anemia) आणि रक्तातील हिमोग्लोबिन वाढवण्याची सखोल चिकित्सा](115-pandurog-anemia-hemoglobin-chikitsa.md) (`115-pandurog-anemia-hemoglobin-chikitsa.md`)
+6. **Arogya-116:** [हृदयविकार प्रतिबंध आणि छातीत धडधडणे (Palpitations) चिकित्सा](116-hridayvikar-pratibandh-dhadhad-palpitations-chikitsa.md) (`116-hridayvikar-pratibandh-dhadhad-palpitations-chikitsa.md`)
+7. **Arogya-117:** [रक्ताभिसरण सुधारणा आणि पायांना सूज येणे (Edema / Poor Circulation) – घरगुती व आयुर्वेदिक चिकित्सा](117-raktabhisaran-sudharana-payanna-suj-edema-chikitsa.md) (`117-raktabhisaran-sudharana-payanna-suj-edema-chikitsa.md`)
+8. **Arogya-118:** [व्हेरिकोज व्हेन्स (Varicose Veins) आणि पायांच्या शिरांचे आजार – घरगुती व आयुर्वेदिक चिकित्सा](118-varicose-veins-payanchya-shiranche-ajar-chikitsa.md) (`118-varicose-veins-payanchya-shiranche-ajar-chikitsa.md`)
+9. **Arogya-119:** [कमी रक्तदाब (Hypotension) आणि भोवळ येणे – तात्काळ उपाय व दीर्घकालीन सखोल चिकित्सा](119-kami-raktadab-hypotension-bhoval-chikitsa.md) (`119-kami-raktadab-hypotension-bhoval-chikitsa.md`)
+10. **Arogya-120:** [फुफ्फुसांची क्षमता वाढवणे आणि श्वसन शुद्धी चिकित्सा (Lung Capacity & Respiratory Detoxification)](120-fuffusanchi-kshamata-shwasan-shuddhi-chikitsa.md) (`120-fuffusanchi-kshamata-shwasan-shuddhi-chikitsa.md`)
+
+
 ---
 
 ### पुढील नियोजित टप्पे (Upcoming Levels in Part 2) 🔄 *(प्रगतीपथावर)*
