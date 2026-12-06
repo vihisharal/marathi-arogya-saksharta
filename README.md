@@ -131,6 +131,9 @@
 99. **[Arogya-99: रुग्णाची शुश्रूषा आणि अंथरुणाला खिळलेल्या व्यक्तींची काळजी (Home Nursing & Bedridden Patient Care)](./99-rugnachi-shushrusha-kalji.md)**
 100. **[Arogya-100: संपूर्ण आरोग्य साक्षरता महाकोश – आजीवन निरोगी राहण्याची गुरुकिल्ली (Complete Health Literacy Compendium)](./100-sampurna-arogya-saksharta-mahakosh.md)**
 
+- **[भाग-२ – सखोल चिकित्सा व उपचारशास्त्र (Part 2 - Advanced Therapeutics & Treatment Planning) पहा](README2.md)**
+
+
 - **[परिशिष्ट: संपूर्ण वैद्यकीय व आयुर्वेदिक शब्दकोश (Glossary & Appendix)](./appendix-vaidyakiy-shabdakosh.md)**
 
 ---
