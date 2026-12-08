@@ -82,85 +82,97 @@
 9. **Arogya-139:** [त्वचेवरील बुरशीजन्य संसर्ग, नायटा आणि गजकर्ण (Fungal Skin Infections & Ringworm) चिकित्सा](139-tvachevaril-burshijanya-sansarg-nayta-gajkarna-chikitsa.md) (`139-tvachevaril-burshijanya-sansarg-nayta-gajkarna-chikitsa.md`)
 10. **Arogya-140:** [नागीण, कांजिण्यांचे फोड आणि त्वचेवरील विषाणूजन्य संसर्ग (Herpes Zoster & Viral Skin Infections) चिकित्सा](140-nagin-kanjinyanche-fod-vishanujanya-sansarg-chikitsa.md) (`140-nagin-kanjinyanche-fod-vishanujanya-sansarg-chikitsa.md`)
 
+---
 
-### टप्पा १५: एकात्मिक औषधोपचार, प्रथमोपचार आणि रुग्ण शुश्रूषा कौशल्ये (Level 15 - Integrated Medicine & Practical Care) *(नियोजित)*
+### टप्पा १५: स्त्रीरोग, बालरोग आणि मानसिक आरोग्य चिकित्सा (Level 15 - Gynecology, Pediatrics & Mental Health Therapeutics) ✅ *(पूर्ण)*
 
-1. **Arogya-141:** [घरातील आयुर्वेदिक औषधी पेटी – ३५ महत्त्वाच्या वनस्पती व चूर्णांचा अचूक वापर]() (``)
-2. **Arogya-142:** [पॅथीनिहाय समन्वय (Integrated Medicine) – ॲलोपॅथी आणि आयुर्वेद एकत्र घेण्याचे नियम]() (``)
-3. **Arogya-143:** [ॲलर्जी आणि औषधांचे दुष्परिणाम (Side Effects) ओळखणे व तात्काळ उपाय]() (``)
-4. **Arogya-144:** [जखमा, भाजणे आणि मुकामार – मलमपट्टी (Dressing) आणि संसर्ग रोखण्याचे तंत्र]() (``)
-5. **Arogya-145:** [उष्माघात (Heatstroke), अतिथंडी (Hypothermia) आणि निर्जलीकरण (Dehydration) उपचार]() (``)
-6. **Arogya-146:** [मानसिक ताण, नैराश्य आणि चिंता (Anxiety) – समुपदेशन, ध्यान आणि आहार चिकित्सा]() (``)
-7. **Arogya-147:** [शस्त्रक्रियेपूर्वी आणि शस्त्रक्रियेनंतरची (Pre & Post-Surgery) घरगुती काळजी व आहार]() (``)
-8. **Arogya-148:** [कर्करोग (Cancer) उपचारांदरम्यानचे दुष्परिणाम कमी करणारी पूरक काळजी (Palliative Care)]() (``)
-9. **Arogya-149:** [घरगुती फिजिओथेरपी आणि व्यायाम उपकरणांशिवाय स्नायू बळकटीकरण]() (``)
-10. **Arogya-150:** [वैयक्तिक उपचार आराखडा (Personalized Treatment Plan) कसा तयार करावा?]() (``)
+1. **Arogya-141:** [मासिक पाळीतील अतिवेदना आणि अनियमित पाळी (Dysmenorrhea & Irregular Menstruation / PCOD)](141-masik-palitil-ativedana-aniyamit-pali-pcod-chikitsa.md) (`141-masik-palitil-ativedana-aniyamit-pali-pcod-chikitsa.md`)
+2. **Arogya-142:** [रजोनिवृत्ती काळातील त्रास (Menopause Symptoms – Hot Flashes, Mood Swings & Bone Health)](142-rajonivrutti-menopause-tras-vyavasthapan-chikitsa.md) (`142-rajonivrutti-menopause-tras-vyavasthapan-chikitsa.md`)
+3. **Arogya-143:** [श्वेतप्रदर / अंगावरून पांढरे जाणे आणि योनिमार्गाचे संसर्ग (Leucorrhea & Vaginal Infections)](143-shwetpradar-angavarun-pandhare-jane-chikitsa.md) (`143-shwetpradar-angavarun-pandhare-jane-chikitsa.md`)
+4. **Arogya-144:** [गर्भधारणापूर्व तयारी आणि गरोदरपणातील किरकोळ त्रास (Preconception Care & Minor Pregnancy Discomforts)](144-garbhadharanapurva-tayari-garodarpana-tras-chikitsa.md) (`144-garbhadharanapurva-tayari-garodarpana-tras-chikitsa.md`)
+5. **Arogya-145:** [प्रसूतीपश्चात काळजी (सूतिका परिचर्या) आणि स्तनपान वृद्धी (Postpartum Care & Lactation Support)](145-prasutipashchat-kalji-sutika-paricharya-stanpan-chikitsa.md) (`145-prasutipashchat-kalji-sutika-paricharya-stanpan-chikitsa.md`)
+6. **Arogya-146:** [लहान मुलांची रोगप्रतिकारक शक्ती, सुवर्णप्राशन आणि वारंवार होणारे संसर्ग (Pediatric Immunity, Swarnaprashan & Recurrent Infections)](146-lahan-mulanchi-rogpratikarak-shakti-suvarnaprashan-chikitsa.md) (`146-lahan-mulanchi-rogpratikarak-shakti-suvarnaprashan-chikitsa.md`)
+7. **Arogya-147:** [लहान मुलांचे पचन, भूक न लागणे, कृमी (जंत) आणि वजन वाढ (Pediatric Digestion, Poor Appetite, Intestinal Worms & Healthy Weight Gain)](147-lahan-mulanche-pachan-bhuk-krimi-vajan-chikitsa.md) (`147-lahan-mulanche-pachan-bhuk-krimi-vajan-chikitsa.md`)
+8. **Arogya-148:** [मानसिक तणाव, चिंता आणि अस्वस्थता (Mental Stress, Anxiety & Restlessness)](148-mansik-tanav-chinta-aswasthata-chikitsa.md) (`148-mansik-tanav-chinta-aswasthata-chikitsa.md`)
+9. **Arogya-149:** [नैराश्य, सततची उदासीनता आणि भावनिक थकवा (Depression, Persistent Sadness & Emotional Exhaustion)](149-nairashya-udasinata-bhavanik-thakava-chikitsa.md) (`149-nairashya-udasinata-bhavanik-thakava-chikitsa.md`)
+10. **Arogya-150:** [एकाग्रता, स्मरणशक्ती वाढवणे आणि मेंदूचे आरोग्य (Focus, Memory Enhancement & Brain Health)](150-ekagrata-smaranshakti-menduche-arogya-chikitsa.md) (`150-ekagrata-smaranshakti-menduche-arogya-chikitsa.md`)
 
-### टप्पा १६: आयुर्वेदिक पंचकर्म व निसर्गोपचार चिकित्सा (Level 16 - Panchakarma & Naturopathy Therapeutics) *(नियोजित)*
+---
+### टप्पा १६: ज्येष्ठ नागरिक आरोग्य, संधी व स्मृती विकार आणि रसायन चिकित्सा (Level 16 - Geriatrics & Rasayana Therapeutics) ✅ *(पूर्ण)*
 
-1. **Arogya-151:** [घरी करता येण्याजोगे सौम्य स्नेहन आणि स्वेदन (अभ्यंग व वाफ घेण्याचे शास्त्र)]() (``)
-2. **Arogya-152:** [नस्य चिकित्सा (Nasya Therapy) – डोके, मान आणि इंद्रियांसाठी तेल उपचारांचे तंत्र]() (``)
-3. **Arogya-153:** [बस्ती चिकित्सा आणि एनिमा (Enema) – पोटाची व वातदोषाची शुद्धी करण्याचे नियम]() (``)
-4. **Arogya-154:** [जलचिकित्सा (Hydrotherapy) – गरम-थंड पाण्याच्या पट्ट्या, कटिस्नान आणि बाष्पस्नान]() (``)
-5. **Arogya-155:** [माती चिकित्सा (Mud Therapy) – पोटाचे विकार, त्वचा आणि उष्णतेवर मातीचे लेप]() (``)
-6. **Arogya-156:** [सूर्यस्नान व प्राणशक्ती चिकित्सा (Heliotherapy) – व्हिटॅमिन-डी आणि रोगप्रतिकारक शक्ती]() (``)
-7. **Arogya-157:** [उपवास व लंघन चिकित्सा (Therapeutic Fasting) – शरीर शुद्धीसाठी शास्त्रीय उपवास पद्धती]() (``)
-8. **Arogya-158:** [घरगुती काढे, फांट, हिम आणि स्वरस बनवण्याचे अचूक आयुर्वेदिक प्रमाण]() (``)
-9. **Arogya-159:** [औषधी तूप (सिद्ध घृत) आणि औषधी तेले घरी तयार करण्याची शास्त्रशुद्ध पद्धत]() (``)
-10. **Arogya-160:** [ऋतुसंधी काळात (ऋतू बदलताना) शरीर शुद्धी आणि आजार प्रतिबंधात्मक उपचार]() (``)
+1. **Arogya-151:** [वृद्धापकाळातील सामान्य त्रास, अशक्तपणा आणि बळकटी देणारे रसायन उपचार (Geriatric Weakness & Rasayana Therapy)](151-vruddhapakalatil-ashaktapana-rasayana-chikitsa.md) (`151-vruddhapakalatil-ashaktapana-rasayana-chikitsa.md`)
+2. **Arogya-152:** [स्मृतिभ्रंश (Dementia / Alzheimer's) आणि विसरभोळेपणा – मेंदूचे संरक्षण व काळजी](152-smrutibhransha-dementia-visarbholepana-chikitsa.md) (`152-smrutibhransha-dementia-visarbholepana-chikitsa.md`)
+3. **Arogya-153:** [कंपवात (Parkinson's Disease) – हालचालींचे नियंत्रण, व्यायाम आणि पूरक आहार](153-kampavat-parkinsons-disease-chikitsa.md) (`153-kampavat-parkinsons-disease-chikitsa.md`)
+4. **Arogya-154:** [प्रोस्टेट ग्रंथी वाढणे (BPH) आणि ज्येष्ठांतील लघवीचे त्रास – सुरक्षित व्यवस्थापन](154-prostate-granthi-vadhane-bph-laghviche-tras-chikitsa.md) (`154-prostate-granthi-vadhane-bph-laghviche-tras-chikitsa.md`)
+5. **Arogya-155:** [वृद्धापकाळातील दृष्टी व श्रवण कमजोरी (Cataract / Hearing Loss Prevention) – इंद्रिय संरक्षण](155-vruddhapakalatil-drushti-shravan-kamjori-chikitsa.md) (`155-vruddhapakalatil-drushti-shravan-kamjori-chikitsa.md`)
+6. **Arogya-156:** [अंथरुणाला खिळलेल्या रुग्णांची काळजी आणि बेडसोअर्स (Bedsores / Pressure Ulcers) प्रतिबंध](156-anthrunala-khilalelya-rugnanchi-kalji-bedsores-chikitsa.md) (`156-anthrunala-khilalelya-rugnanchi-kalji-bedsores-chikitsa.md`)
+7. **Arogya-157:** [ज्येष्ठ नागरिकांमधील पडण्याचा धोका (Fall Prevention) आणि शरीराचा समतोल व्यायाम](157-jyeshtha-nagarik-padnyacha-dhoka-samatol-vyayam.md) (`157-jyeshtha-nagarik-padnyacha-dhoka-samatol-vyayam.md`)
+8. **Arogya-158:** [वृद्धांमधील भूक मंदावणे आणि पचन सुधारणा – हलका व पौष्टिक आहार आराखडा](158-vruddhamadhil-bhuk-mandavane-pachan-sudharana-chikitsa.md) (`158-vruddhamadhil-bhuk-mandavane-pachan-sudharana-chikitsa.md`)
+9. **Arogya-159:** [एकाकीपणा आणि वृद्धापकाळातील मानसिक आरोग्य – समुपदेशन व सक्रिय जीवनशैली](159-ekakipana-vruddhapakalatil-mansik-arogya-chikitsa.md) (`159-ekakipana-vruddhapakalatil-mansik-arogya-chikitsa.md`)
+10. **Arogya-160:** [दीर्घायुष्य आणि निरोगी वृद्धत्वासाठी शास्त्रीय रसायन चिकित्सा (Longevity & Healthy Aging)](160-dirghayushya-nirogi-vruddhatva-rasayana-chikitsa.md) (`160-dirghayushya-nirogi-vruddhatva-rasayana-chikitsa.md`)
 
-### टप्पा १७: प्रगत योग चिकित्सा, मर्म आणि ॲक्युप्रेशर उपचार (Level 17 - Therapeutic Yoga, Marma & Acupressure) *(नियोजित)*
+---
 
-1. **Arogya-161:** [पाठदुखी, स्लिप डिस्क आणि मणक्याच्या विकारांसाठी विशेष योग चिकित्सा]() (``)
-2. **Arogya-162:** [पोटाचे विकार, बद्धकोष्ठता आणि गॅसेससाठी आसने आणि अग्निसार क्रिया]() (``)
-3. **Arogya-163:** [थायरॉईड, पीसीओडी (PCOD) आणि संप्रेरक संतुलनासाठी विशेष योगासने व बंध]() (``)
-4. **Arogya-164:** [रक्तदाब आणि हृदयरोगसाठी सुरक्षित व सौम्य योग व ध्यान चिकित्सा]() (``)
-5. **Arogya-165:** [डोकेदुखी, मायग्रेन आणि तात्काळ वेदनाशमनासाठी १० महत्त्वाचे मर्म बिंदू (Marma Points)]() (``)
-6. **Arogya-166:** [बेशुद्धी, चक्कर आणि आणीबाणीच्या प्रसंगी उपयोगी पडणारे प्राणदायी मर्म बिंदू]() (``)
-7. **Arogya-167:** [तळहात आणि तळव्यांवरील रिफ्लेक्सोलॉजी (Reflexology) व ॲक्युप्रेशर उपचार]() (``)
-8. **Arogya-168:** [नाडीशुद्धी, भ्रामरी आणि शीतली प्राणायामाचे वैद्यकीय व मानसिक फायदे]() (``)
-9. **Arogya-169:** [संधिवात आणि बोटांच्या सांध्यांसाठी सूक्ष्म व्यायाम (Joint Mobilization)]() (``)
-10. **Arogya-170:** [झोप सुधारण्यासाठी आणि निद्रानाशावर योगनिद्रा (Yoga Nidra) चिकित्सा पद्धती]() (``)
+### टप्पा १७: मूत्रसंस्था, प्रजनन आरोग्य आणि अंतःस्रावी ग्रंथी चिकित्सा (Level 17 - Urological, Reproductive & Endocrine Therapeutics) ✅ *(पूर्ण)*
 
-### टप्पा १८: माता, बालक आणि किशोरवयीन विशेष चिकित्सा (Level 18 - Maternal, Pediatric & Adolescent Therapeutics) *(नियोजित)*
+1. **Arogya-161:** [मूत्रपिंडाचे आरोग्य आणि क्रिएटिनिन नियंत्रण (Chronic Kidney Care & Renal Protection)](161-mutrapindache-arogya-creatinine-niyantran-chikitsa.md) (`161-mutrapindache-arogya-creatinine-niyantran-chikitsa.md`)
+2. **Arogya-162:** [लघवीवर नियंत्रण नसणे (Urinary Incontinence) – पेल्व्हिक फ्लोअर व्यायाम व चिकित्सा](162-laghvivar-niyantran-nasane-urinary-incontinence-chikitsa.md) (`162-laghvivar-niyantran-nasane-urinary-incontinence-chikitsa.md`)
+3. **Arogya-163:** [पुरुष प्रजनन आरोग्य आणि शुक्रधातू पोषण (Male Reproductive Health & Vitality)](163-purush-prajanan-arogya-shukradhatu-poshan-chikitsa.md) (`163-purush-prajanan-arogya-shukradhatu-poshan-chikitsa.md`)
+4. **Arogya-164:** [स्त्री-पुरुष वंध्यत्व (Infertility) – गर्भधारणा क्षमता वाढवणारी शास्त्रीय दिनचर्या व आहार](164-stri-purush-vandhyatva-infertility-garbhadharana-chikitsa.md) (`164-stri-purush-vandhyatva-infertility-garbhadharana-chikitsa.md`)
+5. **Arogya-165:** [अंडकोषाची सूज (Hydrocele / Varicocele) आणि हर्निया (Hernia) – प्राथमिक काळजी व मर्यादा](165-andakoshachi-suj-hydrocele-hernia-chikitsa.md) (`165-andakoshachi-suj-hydrocele-hernia-chikitsa.md`)
+6. **Arogya-166:** [स्तनांच्या गाठी आणि स्तन आरोग्य तपासणी (Breast Health, Fibroadenoma & Self-Exam)](166-stananchya-gathi-stan-arogya-tapasani-chikitsa.md) (`166-stananchya-gathi-stan-arogya-tapasani-chikitsa.md`)
+7. **Arogya-167:** [गर्भाशयाच्या गाठी (Fibroids) आणि एंडोमेट्रिओसिस (Endometriosis) – लक्षण नियंत्रण](167-garbhashayachya-gathi-fibroids-endometriosis-chikitsa.md) (`167-garbhashayachya-gathi-fibroids-endometriosis-chikitsa.md`)
+8. **Arogya-168:** [अॅड्रेनल थकवा आणि कोर्टिसोल असंतुलन (Adrenal Fatigue & Cortisol Management)](168-adrenal-thakava-cortisol-asantulan-chikitsa.md) (`168-adrenal-thakava-cortisol-asantulan-chikitsa.md`)
+9. **Arogya-169:** [व्हिटॅमिन डी, बी-१२ आणि लोहाची कमतरता (Micronutrient Deficiencies & Anemia) चिकित्सा](169-vitamin-d-b12-lohachi-kamtarata-anemia-chikitsa.md) (`169-vitamin-d-b12-lohachi-kamtarata-anemia-chikitsa.md`)
+10. **Arogya-170:** [रोगप्रतिकारक शक्तीचे अतिरेकी आजार (Autoimmune Disorders) – सूज व आहार व्यवस्थापन](170-rogpratikarak-shakti-autoimmune-disorders-chikitsa.md) (`170-rogpratikarak-shakti-autoimmune-disorders-chikitsa.md`)
 
-1. **Arogya-171:** [गर्भधारणेपूर्वीची तयारी (Pre-conception Care) – शरीर शुद्धी व पोषण चिकित्सा]() (``)
-2. **Arogya-172:** [गरोदरपणातील सामान्य तक्रारी (मळमळ, सूज, कंबरदुखी) आणि सुरक्षित घरगुती उपचार]() (``)
-3. **Arogya-173:** [प्रसूतीनंतरचा आहार, दुग्धवर्धन (Lactation) आणि गर्भाशय पूर्ववत होण्याची चिकित्सा]() (``)
-4. **Arogya-174:** [नवजात अर्भकाची काळजी – तेल मालिश, स्नान आणि पोटातील गॅसेस (Colic) उपचार]() (``)
-5. **Arogya-175:** [लहान मुलांमधील कृमी (जंत), भूक न लागणे आणि पचन सुधारण्याचे उपचार]() (``)
-6. **Arogya-176:** [लहान मुलांमधील वारंवार होणारी सर्दी, खोकला आणि टॉन्सिल्सवरील सौम्य चिकित्सा]() (``)
-7. **Arogya-177:** [पौगंडावस्थेतील (Teenagers) बदल – मुरूम, मानसिक ताण आणि पोषणाची विशेष काळजी]() (``)
-8. **Arogya-178:** [वंध्यत्व निवारण (Infertility Support) – स्त्री-पुरुष प्रजनन क्षमता वाढवणारी चिकित्सा]() (``)
-9. **Arogya-179:** [गर्भाशयाच्या गाठी (Fibroids) आणि अंडाशयातील गाठी (Ovarian Cysts) – पूरक आहार व उपचार]() (``)
-10. **Arogya-180:** [स्तनांचे आरोग्य – गाठी ओळखणे, वेदना आणि स्तनदा मातांचे त्रास (Mastitis) उपचार]() (``)
+---
 
-### टप्पा १९: दुर्धर आजार व्यवस्थापन आणि जराचिकित्सा / वृद्धोपचार (Level 19 - Chronic Disease & Geriatric Care) *(नियोजित)*
+### टप्पा १८: ऋतुचर्या, दिनचर्या, पंचकर्म पूर्वकर्म आणि शरीर शुद्धी (Level 18 - Seasonal Regimen, Panchakarma & Detoxification) ✅ *(पूर्ण)*
 
-1. **Arogya-181:** [दीर्घकालीन मूत्रपिंड विकार (CKD) – आहार नियंत्रण, पाणी आणि मीठ व्यवस्थापन]() (``)
-2. **Arogya-182:** [यकृताचा सिरोसिस (Liver Cirrhosis) आणि जलोदर (Ascites) – घरगुती काळजी व पथ्य]() (``)
-3. **Arogya-183:** [ऑटोइम्यून आजार (Autoimmune Diseases) – रोगप्रतिकारक शक्ती संतुलित ठेवण्याची चिकित्सा]() (``)
-4. **Arogya-184:** [पार्किन्सन्स (Parkinson's) आणि कंपवात – हालचाल टिकवणे व स्नायूंची काळजी]() (``)
-5. **Arogya-185:** [स्मृतिभ्रंश (Dementia / Alzheimer's) – रुग्णाची सुरक्षितता आणि मानसिक आधार]() (``)
-6. **Arogya-186:** [अंथरुणाला खिळलेल्या रुग्णांचे बेडसोअर्स (Bedsores) रोखणे व जखमांची मलमपट्टी]() (``)
-7. **Arogya-187:** [वृद्धापकाळातील लघवीवर ताबा नसणे (Urinary Incontinence) आणि प्रोस्टेट ग्रंथी उपचार]() (``)
-8. **Arogya-188:** [वृद्धांची पचनशक्ती, भूक मंदावणे आणि हाडांची झीज यावरील सौम्य रसायन चिकित्सा]() (``)
-9. **Arogya-189:** [मधुमेहामुळे होणारे पायांचे व्रण (Diabetic Foot) – प्रतिबंध आणि घरगुती निगा]() (``)
-10. **Arogya-190:** [वेदना व्यवस्थापन (Chronic Pain Management) – औषधांशिवाय वेदना सहनशक्ती वाढवण्याचे तंत्र]() (``)
+1. **Arogya-171:** [आदर्श मराठी दिनचर्या आणि रात्रिचर्या (Ideal Daily & Nightly Regimen for Health)](171-adarsha-marathi-dinacharya-ratricharya-arogya.md) (`171-adarsha-marathi-dinacharya-ratricharya-arogya.md`)
+2. **Arogya-172:** [उन्हाळा ऋतुचर्या (ग्रीष्म व वसंत) – उष्माघात, पित्त आणि डिहायड्रेशन प्रतिबंध](172-unhala-rutucharya-grishma-vasant-ushmaghat-chikitsa.md) (`172-unhala-rutucharya-grishma-vasant-ushmaghat-chikitsa.md`)
+3. **Arogya-173:** [पावसाळा ऋतुचर्या (वर्षा व शरद) – वात-पित्त संतुलन आणि साथरोगांपासून बचाव](173-pavsala-rutucharya-varsha-sharad-sathrog-bachav.md) (`173-pavsala-rutucharya-varsha-sharad-sathrog-bachav.md`)
+4. **Arogya-174:** [हिवाळा ऋतुचर्या (हेमंत व शिशिर) – बलवर्धन, स्नेहन आणि रोगप्रतिकारक आहार](174-hiwala-rutucharya-hemant-shishir-balvardhan-ahar.md) (`174-hiwala-rutucharya-hemant-shishir-balvardhan-ahar.md`)
+5. **Arogya-175:** [घरगुती स्नेहन (अभ्यंग) आणि स्वेदन (वाफ घेणे) – पंचकर्म पूर्वकर्म मार्गदर्शिका](175-gharguti-snehan-abhyanga-swedan-panchakarma-purvakarma.md) (`175-gharguti-snehan-abhyanga-swedan-panchakarma-purvakarma.md`)
+6. **Arogya-176:** [शास्त्रशुद्ध उपवास आणि लंघन चिकित्सा (Therapeutic Fasting & Autophagy)](176-shastrashuddha-upvas-langhan-chikitsa.md) (`176-shastrashuddha-upvas-langhan-chikitsa.md`)
+7. **Arogya-177:** [नस्य, गंडूष आणि कर्णपूरण – पंचेंद्रिय शुद्धीचे दैनंदिन उपचार](177-nasya-gandush-karnapuran-panchendriya-shuddhi.md) (`177-nasya-gandush-karnapuran-panchendriya-shuddhi.md`)
+8. **Arogya-178:** [आमाशय आणि आतड्यांची सौम्य शुद्धी (Gentle Gut Reset & Ama Pachana)](178-amashaya-atadyanchi-saumya-shuddhi-ama-pachana.md) (`178-amashaya-atadyanchi-saumya-shuddhi-ama-pachana.md`)
+9. **Arogya-179:** [योगनिद्रा, ध्यान आणि प्राणायाम चिकित्सा (Therapeutic Breathwork & Meditation)](179-yognidra-dhyan-pranayam-chikitsa.md) (`179-yognidra-dhyan-pranayam-chikitsa.md`)
+10. **Arogya-180:** [विरुद्ध आहार आणि चुकीच्या अन्न-संयोगांचे दुष्परिणाम (Incompatible Foods & Detox)](180-viruddha-ahar-anna-sanyog-dushparinam-chikitsa.md) (`180-viruddha-ahar-anna-sanyog-dushparinam-chikitsa.md`)
 
-### टप्पा २०: समुदाय आरोग्य, आपत्कालीन कौशल्ये आणि संपूर्ण आरोग्य स्वयंपूर्णता (Level 20 - Community Health & Self-Reliance) *(नियोजित)*
+---
 
-1. **Arogya-191:** [ग्रामीण भागात उपलब्ध होणाऱ्या ५० रानभाज्या आणि औषधी वनस्पतींचा उपचार संग्रह]() (``)
-2. **Arogya-192:** [सर्पदंश, विंचूदंश आणि विषारी कीटक चावल्यावर प्रथमोपचार व रुग्णालयीन समन्वय]() (``)
-3. **Arogya-193:** [पाण्यात बुडणे, विजेचा धक्का (Electric Shock) आणि श्वास बंद पडणे – सीपीआर (CPR) प्रात्यक्षिक]() (``)
-4. **Arogya-194:** [नैसर्गिक आपत्ती (पूर, भूकंप) आणि साथरोगांच्या काळात समुदाय आरोग्य व्यवस्थापन]() (``)
-5. **Arogya-195:** [व्यसनमुक्ती उपचार – तंबाखू, दारू आणि मोबाईल/डिजिटल व्यसनातून बाहेर पडण्याचा आराखडा]() (``)
-6. **Arogya-196:** [व्यावसायिक आरोग्य – संगणकावर काम करणारे, शेतकरी आणि कष्टकरी यांच्यासाठी विशेष उपचार]() (``)
-7. **Arogya-197:** [वैद्यकीय तपासण्यांचे (Blood Tests, X-Ray, Sonography) निष्कर्ष आणि पुढील उपचारांची दिशा]() (``)
-8. **Arogya-198:** [आरोग्य विमा, सरकारी आरोग्य योजना (उदा. महात्मा फुले जन आरोग्य योजना) आणि रुग्ण हक्क]() (``)
-9. **Arogya-199:** [कुटुंबाचा 'आरोग्य इतिहास' (Family Health Record) आणि आपत्कालीन वैद्यकीय फाईल तयार करणे]() (``)
-10. **Arogya-200:** [संपूर्ण आरोग्य साक्षरता महाकोश (भाग-२ समारोप) – निरोगी आणि दीर्घायुषी जीवनाची गुरुकिल्ली]() (``)
+### टप्पा १९: तातडीची प्राथमिक मदत, विषबाधा आणि आपत्कालीन व्यवस्थापन (Level 19 - First Aid, Toxicology & Emergency Care) 🔄 *(प्रगतीपथावर)*
 
+1. **Arogya-181:** [भाजणे आणि पोळणे (Burns & Scalds) – तात्काळ प्रथमोपचार आणि जखमेची काळजी](181-bhajane-polane-burns-prathamopchar-chikitsa.md) (`181-bhajane-polane-burns-prathamopchar-chikitsa.md`)
+2. **Arogya-182:** [जखमा, रक्तस्त्राव आणि टाके पडण्यापूर्वीची प्राथमिक मदत (Wounds & Bleeding Control)](182-jakhama-raktastrav-prathamik-madat-chikitsa.md) (`182-jakhama-raktastrav-prathamik-madat-chikitsa.md`)
+3. **Arogya-183:** [हाड मोडणे (Fracture), मुरगळणे (Sprain) आणि स्नायू दुखापत – तात्काळ स्थिरता उपचार](183-had-modane-fracture-murgalane-sprain-chikitsa.md) (`183-had-modane-fracture-murgalane-sprain-chikitsa.md`)
+4. **Arogya-184:** [सर्पदंश, विंचू दंश आणि विषारी कीटक चावणे (Snake, Scorpion & Insect Bites Protocol)](184-sarpadansha-vinchu-dansha-kitak-chavane-chikitsa.md) (`184-sarpadansha-vinchu-dansha-kitak-chavane-chikitsa.md`)
+5. **Arogya-185:** [कुत्रा किंवा प्राणी चावणे (Animal Bites & Rabies Prevention) – तात्काळ स्वच्छता व लसीकरण](185-kutra-prani-chavane-rabies-prevention-chikitsa.md) (`185-kutra-prani-chavane-rabies-prevention-chikitsa.md`)
+6. **Arogya-186:** [अन्नविषबाधा (Food Poisoning) आणि रासायनिक विषबाधा – घरगुती प्रथमोपचार व मर्यादा](186-annavishabadha-food-poisoning-prathamopchar-chikitsa.md) (`186-annavishabadha-food-poisoning-prathamopchar-chikitsa.md`)
+7. **Arogya-187:** [उष्माघात (Heatstroke) आणि अतिथंडी (Hypothermia) – शरीराचे तापमान नियंत्रण](187-ushmaghat-heatstroke-hypothermia-tapman-niyantran.md) (`187-ushmaghat-heatstroke-hypothermia-tapman-niyantran.md`)
+8. **Arogya-188:** [चक्कर येऊन बेशुद्ध पडणे (Fainting / Syncope) आणि फिट्स (Seizures) – सुरक्षित मदत](188-chakkar-beshuddha-padane-fits-seizures-madat.md) (`188-chakkar-beshuddha-padane-fits-seizures-madat.md`)
+9. **Arogya-189:** [घशात घास अडकणे (Choking) आणि पाण्यात बुडणे – जीवनरक्षक प्राथमिक तंत्रे](189-ghashat-ghas-adakane-choking-jivanrakshak-tantre.md) (`189-ghashat-ghas-adakane-choking-jivanrakshak-tantre.md`)
+10. **Arogya-190:** [घरगुती प्रथमोपचार पेटी (Home First-Aid Box) आणि आपत्कालीन तयारी आराखडा](190-gharguti-prathamopchar-peti-first-aid-box.md) (`190-gharguti-prathamopchar-peti-first-aid-box.md`)
+
+---
+
+### टप्पा २०: जीवनशैलीजन्य आजार, पुनर्वसन आणि संपूर्ण आरोग्य संकलन (Level 20 - Lifestyle Diseases, Rehabilitation & Integrative Care) ✅ *(पूर्ण)*
+
+1. **Arogya-191:** [संगणक आणि मोबाईल वापराचे दुष्परिणाम (Digital Detox & Tech-Neck Rehabilitation)](191-sanganak-mobile-dushparinam-digital-detox-chikitsa.md) (`191-sanganak-mobile-dushparinam-digital-detox-chikitsa.md`)
+2. **Arogya-192:** [रात्रपाळी (Night Shift) करणाऱ्यांसाठी आरोग्य आणि झोप व्यवस्थापन आराखडा](192-ratrapali-night-shift-arogya-zhop-vyavasthapan.md) (`192-ratrapali-night-shift-arogya-zhop-vyavasthapan.md`)
+3. **Arogya-193:** [व्यसनमुक्ती सहाय्य (तम्बाखू, धूम्रपान व मद्यपान सोडण्यासाठी पूरक उपचार)](193-vyasanmukti-tambakhu-dhumrapan-madyapan-chikitsa.md) (`193-vyasanmukti-tambakhu-dhumrapan-madyapan-chikitsa.md`)
+4. **Arogya-194:** [कर्करोग (Cancer) उपचारांदरम्यान पूरक काळजी, भूक व ताकद टिकवणे (Supportive Care)](194-karkarog-cancer-upchar-purak-kalji-chikitsa.md) (`194-karkarog-cancer-upchar-purak-kalji-chikitsa.md`)
+5. **Arogya-195:** [शस्त्रक्रियेनंतरचे (Post-Surgery) लवकर बरे होण्यासाठी आहार व जखम काळजी](195-shastrakriyenantarche-post-surgery-ahar-kalji.md) (`195-shastrakriyenantarche-post-surgery-ahar-kalji.md`)
+6. **Arogya-196:** [दीर्घकालीन संसर्गानंतरचा थकवा (Post-Viral Fatigue & Long Recovery Protocol)](196-dirghakalin-sansarganantarcha-thakava-recovery-chikitsa.md) (`196-dirghakalin-sansarganantarcha-thakava-recovery-chikitsa.md`)
+7. **Arogya-197:** [घरातील हवा, पाणी आणि पर्यावरणीय प्रदूषण यांपासून आरोग्य संरक्षण](197-gharatil-hava-pani-pradushan-arogya-sanrakshan.md) (`197-gharatil-hava-pani-pradushan-arogya-sanrakshan.md`)
+8. **Arogya-198:** [वाढत्या वयानुसार नियमित आरोग्य तपासण्या (Preventive Health Checkup Guide)](198-niyamit-arogya-tapasanya-preventive-checkup-guide.md) (`198-niyamit-arogya-tapasanya-preventive-checkup-guide.md`)
+9. **Arogya-199:** [स्वयंपाकघरातील ५० औषधी मसाले आणि वनस्पतींचा संपूर्ण संदर्भ कोश](199-swayampakgharatil-50-aushadhi-masale-sandarbha-kosh.md) (`199-swayampakgharatil-50-aushadhi-masale-sandarbha-kosh.md`)
+10. **Arogya-200:** [संपूर्ण आरोग्य जीवनशैली संकलन – निरोगी शतकाचा कृती आराखडा (Complete Health Blueprint)](200-sampurna-arogya-jivanshaili-sankalan-kruti-arakhada.md) (`200-sampurna-arogya-jivanshaili-sankalan-kruti-arakhada.md`)
+
+
+##
 ---
 
 ### पुढील नियोजित टप्पे (Upcoming Levels in Part 2) 🔄 *(प्रगतीपथावर)*
