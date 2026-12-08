@@ -56,29 +56,32 @@
 
 ### टप्पा १३: अस्थी, सांधे, स्नायू आणि मज्जासंस्था चिकित्सा (Level 13 - Musculoskeletal & Neurological Therapeutics) ✅ *(पूर्ण)*
 
-1. **Arogya-121:** [मानदुखी (Cervical Spondylosis) आणि खांदेदुखी (Frozen Shoulder) – फिजिओथेरपी व स्नेहन]() (``)
-2. **Arogya-122:** [कंबरदुखी आणि सायटिका (Sciatica / गृध्रसी) – घरगुती शेक, व्यायाम आणि उपचार]() (``)
-3. **Arogya-123:** [गुडघेदुखी आणि संधिवात (Osteoarthritis) – सांध्यांचे वंगण टिकवणारी चिकित्सा]() (``)
-4. **Arogya-124:** [आमवात (Rheumatoid Arthritis) आणि युरिक अॅसिड (Gout) – सूज कमी करणारे उपचार]() (``)
-5. **Arogya-125:** [ऑस्टिओपोरोसिस (Osteoporosis) – हाडांची ठिसूळता रोखणारे कॅल्शियम व व्यायाम उपचार]() (``)
-6. **Arogya-126:** [अर्धशिशी (Migraine) आणि तणावजन्य डोकेदुखी – वेदनाशामक व प्रतिबंधात्मक चिकित्सा]() (``)
-7. **Arogya-127:** [निद्रानाश (Insomnia) – नैसर्गिक झोप येण्यासाठी शिरोधारा, पादाभ्यंग व दिनचर्या]() (``)
-8. **Arogya-128:** [चक्कर येणे (Vertigo) आणि शरीराचा तोल जाणे – घरगुती पुनर्वसन व्यायाम]() (``)
-9. **Arogya-129:** [हातापायांना मुंग्या येणे (Neuropathy) – नसांचे आरोग्य सुधारणारी चिकित्सा]() (``)
-10. **Arogya-130:** [पक्षाघातानंतरचे (Paralysis / Stroke) घरगुती पुनर्वसन आणि स्नायूंची काळजी]() (``)
+1. **Arogya-121:** [मानदुखी (Cervical Spondylosis) आणि खांदेदुखी (Frozen Shoulder) – फिजिओथेरपी व स्नेहन](121-mandukhi-khandedukhi-physiotherapy-snehan.md) (`121-mandukhi-khandedukhi-physiotherapy-snehan.md`)
+2. **Arogya-122:** [कंबरदुखी आणि सायटिका (Sciatica / गृध्रसी) – घरगुती शेक, व्यायाम आणि उपचार](122-kambardukhi-sciatica-gridhrasi-chikitsa.md) (`122-kambardukhi-sciatica-gridhrasi-chikitsa.md`)
+3. **Arogya-123:** [गुडघेदुखी आणि संधिवात (Osteoarthritis) – सांध्यांचे वंगण टिकवणारी चिकित्सा](123-gudghedukhi-sandhivat-osteoarthritis-chikitsa.md) (`123-gudghedukhi-sandhivat-osteoarthritis-chikitsa.md`)
+4. **Arogya-124:** [आमवात (Rheumatoid Arthritis) आणि युरिक अॅसिड (Gout) – सूज कमी करणारे उपचार](124-amavat-gout-yurik-acid-chikitsa.md) (`124-amavat-gout-yurik-acid-chikitsa.md`)
+5. **Arogya-125:** [ऑस्टिओपोरोसिस (Osteoporosis) – हाडांची ठिसूळता रोखणारे कॅल्शियम व व्यायाम उपचार](125-osteoporosis-hadanchi-thisulata-chikitsa.md) (`125-osteoporosis-hadanchi-thisulata-chikitsa.md`)
+6. **Arogya-126:** [अर्धशिशी (Migraine) आणि तणावजन्य डोकेदुखी – वेदनाशामक व प्रतिबंधात्मक चिकित्सा](126-ardhashishi-migraine-tanavjanya-dokedukhi-chikitsa.md) (`126-ardhashishi-migraine-tanavjanya-dokedukhi-chikitsa.md`)
+7. **Arogya-127:** [निद्रानाश (Insomnia) – नैसर्गिक झोप येण्यासाठी शिरोधारा, पादाभ्यंग व दिनचर्या](127-nidranash-insomnia-shirodhara-padabhyanga-dinacharya.md) (`127-nidranash-insomnia-shirodhara-padabhyanga-dinacharya.md`)
+8. **Arogya-128:** [चक्कर येणे (Vertigo) आणि शरीराचा तोल जाणे – घरगुती पुनर्वसन व्यायाम](128-chakkar-vertigo-tol-jane-punarvasan-vyayam.md) (`128-chakkar-vertigo-tol-jane-punarvasan-vyayam.md`)
+9. **Arogya-129:** [हातापायांना मुंग्या येणे (Neuropathy) – नसांचे आरोग्य सुधारणारी चिकित्सा](129-hatapayana-mungya-yene-neuropathy-chikitsa.md) (`129-hatapayana-mungya-yene-neuropathy-chikitsa.md`)
+10. **Arogya-130:** [पक्षाघातानंतरचे (Paralysis / Stroke) घरगुती पुनर्वसन आणि स्नायूंची काळजी](130-pakshaghatanantarche-gharguti-punarvasan-snayuchi-kalji.md) (`130-pakshaghatanantarche-gharguti-punarvasan-snayuchi-kalji.md`)
 
-### टप्पा १४: त्वचा, केस, इंद्रिये आणि विशेष अवस्था चिकित्सा (Level 14 - Dermatology, ENT & Special Care Therapeutics) 🔄 *(प्रगतीपथावर)*
+---
 
-1. **Arogya-131:** [तारुण्यपिटिका (Acne / मुरूम) आणि चेहऱ्यावरील डाग – अंतर्गत शुद्धी व बाह्य लेप]() (``)
-2. **Arogya-132:** [इसब (Eczema), सोरायसिस आणि कोरडी त्वचा – दीर्घकालीन त्वचा चिकित्सा]() (``)
-3. **Arogya-133:** [बुरशीजन्य संसर्ग (Fungal Infection / नायटा) आणि खाज – स्वच्छता व अचूक उपचार]() (``)
-4. **Arogya-134:** [केस गळणे, कोंडा आणि अकाली पांढरे होणे – केसांच्या मुळांचे पोषण व तेल चिकित्सा]() (``)
-5. **Arogya-135:** [डोळ्यांचा थकवा (Computer Vision Syndrome) आणि कोरडेपणा – नेत्रतर्पण व व्यायाम]() (``)
-6. **Arogya-136:** [कानदुखी, कानात आवाज येणे (Tinnitus) आणि मळ साठणे – सुरक्षित कर्णपूरण व काळजी]() (``)
-7. **Arogya-137:** [हिरड्यांतून रक्त येणे, तोंड येणे (Mouth Ulcers) आणि दुर्गंधी – गंडूष व कवल चिकित्सा]() (``)
-8. **Arogya-138:** [मासिक पाळीतील अतिवेदना (Dysmenorrhea) आणि अनियमित पाळी (PCOD) चिकित्सा]() (``)
-9. **Arogya-139:** [रजोनिवृत्ती (Menopause) काळातील त्रास (गरम वाफा, चिडचिड) व्यवस्थापन]() (``)
-10. **Arogya-140:** [लहान मुलांची रोगप्रतिकारक शक्ती आणि वारंवार होणारे आजार – सुवर्णप्राशन व आहार]() (``)
+### टप्पा १४: त्वचा, केस, इंद्रिये आणि विशेष अवस्था चिकित्सा (Level 14 - Dermatology, ENT & Special Care Therapeutics) ✅ *(पूर्ण)*
+
+1. **Arogya-131:** [तारुण्यपिटिका (Acne / मुरूम) आणि चेहऱ्यावरील डाग – अंतर्गत शुद्धी व बाह्य लेप](131-tarunyapitika-acne-murum-chikitsa.md) (`131-tarunyapitika-acne-murum-chikitsa.md`)
+2. **Arogya-132:** [इसब (Eczema), सोरायसिस आणि कोरडी त्वचा – दीर्घकालीन त्वचा चिकित्सा](132-isab-eczema-sorayasis-kordi-tvacha-chikitsa.md) (`132-isab-eczema-sorayasis-kordi-tvacha-chikitsa.md`)
+3. **Arogya-133:** [बुरशीजन्य संसर्ग (Fungal Infection / नायटा) आणि खाज – स्वच्छता व अचूक उपचार](133-burshijanya-sansarg-nayta-khaj-chikitsa.md) (`133-burshijanya-sansarg-nayta-khaj-chikitsa.md`)
+4. **Arogya-134:** [केस गळणे, कोंडा आणि अकाली पांढरे होणे – केसांच्या मुळांचे पोषण व तेल चिकित्सा](134-kes-galne-konda-akali-pandhre-hone-chikitsa.md) (`134-kes-galne-konda-akali-pandhre-hone-chikitsa.md`)
+5. **Arogya-135:** [डोळ्यांचा थकवा (Computer Vision Syndrome) आणि कोरडेपणा – नेत्रतर्पण व व्यायाम](135-dolyancha-thakava-computer-vision-syndrome-chikitsa.md) (`135-dolyancha-thakava-computer-vision-syndrome-chikitsa.md`)
+6. **Arogya-136:** [कानदुखी, कानात आवाज येणे (Tinnitus) आणि मळ साठणे – सुरक्षित कर्णपूरण व काळजी](136-kandukhi-kanat-avaj-tinnitus-mal-chikitsa.md) (`136-kandukhi-kanat-avaj-tinnitus-mal-chikitsa.md`)
+7. **Arogya-137:** [केस गळणे (Alopecia / Hair Loss) आणि अकाली पांढरे केस – सखोल आयुर्वेदिक व घरगुती चिकित्सा](137-kes-galane-akali-pandhare-kes-chikitsa.md) (`137-kes-galane-akali-pandhare-kes-chikitsa.md`)
+8. **Arogya-138:** [डोक्यातील कोंडा आणि सेबोरिक डर्माटायटिस (Dandruff & Seborrheic Dermatitis) चिकित्सा](138-dokyatil-konda-seborrheic-dermatitis-chikitsa.md) (`138-dokyatil-konda-seborrheic-dermatitis-chikitsa.md`)
+9. **Arogya-139:** [त्वचेवरील बुरशीजन्य संसर्ग, नायटा आणि गजकर्ण (Fungal Skin Infections & Ringworm) चिकित्सा](139-tvachevaril-burshijanya-sansarg-nayta-gajkarna-chikitsa.md) (`139-tvachevaril-burshijanya-sansarg-nayta-gajkarna-chikitsa.md`)
+10. **Arogya-140:** [नागीण, कांजिण्यांचे फोड आणि त्वचेवरील विषाणूजन्य संसर्ग (Herpes Zoster & Viral Skin Infections) चिकित्सा](140-nagin-kanjinyanche-fod-vishanujanya-sansarg-chikitsa.md) (`140-nagin-kanjinyanche-fod-vishanujanya-sansarg-chikitsa.md`)
+
 
 ### टप्पा १५: एकात्मिक औषधोपचार, प्रथमोपचार आणि रुग्ण शुश्रूषा कौशल्ये (Level 15 - Integrated Medicine & Practical Care) *(नियोजित)*
 
