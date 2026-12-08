@@ -70,7 +70,7 @@
 * **भाग-१ अनुक्रमणिका:** [README.md](README.md) (धडे १ ते १००)
 * **भाग-२ लेखन साचा:** [bhag-2-8-kalmi-upchar-sacha.md](bhag-2-8-kalmi-upchar-sacha.md)
 * **प्रकल्प प्रगती अहवाल:** [PROGRESS.md](PROGRESS.md)
-* **लेखन व शैलीचे नियम:** [AI_RULES.md](AI_RULES.md)
+* **लेखन व शैलीचे नियम:** [AI_RULES_PART2.md](AI_RULES_PART2.md)
 
 ---
 
