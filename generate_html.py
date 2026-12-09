@@ -37,16 +37,32 @@ html_parts = ["""<!DOCTYPE html>
 <body>
 """]
 
+def replace_md_links(match):
+    full_path = match.group(1)
+    # संपूर्ण GitHub URL किंवा फोल्डर पाथ असल्यास त्यातून फक्त फाईलचे नाव काढणे
+    filename_only = full_path.split('/')[-1]
+    anchor = filename_only.replace('.md', '').lower()
+    return f'(#{anchor})'
+
 for filename in ordered_files:
     if os.path.exists(filename):
         anchor_id = filename.replace('.md', '').lower()
-        html_parts.append(f'<div id="{anchor_id}"></div>\n')
         
         with open(filename, 'r', encoding='utf-8') as file:
             text = file.read()
-            # बाह्य .md लिंक्सचे रूपांतर PDF मधील अंतर्गत क्लिकेबल लिंक्समध्ये करणे
-            text = re.sub(r'\(([a-zA-Z0-9_-]+)\.md\)', lambda m: f'(#{m.group(1).lower()})', text)
+            
+            # 1. साध्या (.md) आणि पूर्ण GitHub URL असलेल्या दोन्ही लिंक्सचे रूपांतर (#anchor) मध्ये करणे
+            text = re.sub(r'\((?:https?://github\.com/[^)]+/)?([^)\s]+\.md)(?:#[^)]+)?\)', replace_md_links, text)
+            
+            # 2. Markdown चे रूपांतर HTML मध्ये करणे
             html_body = markdown.markdown(text, extensions=['tables'])
+            
+            # 3. रिकाम्या div ऐवजी धड्याच्या पहिल्या मुख्य शीर्षकाला (h1/h2) थेट ID जोडणे (WeasyPrint साठी अनिवार्य)
+            if re.search(r'<(h[1-3])>', html_body):
+                html_body = re.sub(r'<(h[1-3])>', rf'<\1 id="{anchor_id}">', html_body, count=1)
+            else:
+                html_body = f'<p id="{anchor_id}">&nbsp;</p>\n' + html_body
+                
             html_parts.append(html_body)
             html_parts.append('<div class="page-break"></div>\n')
 
