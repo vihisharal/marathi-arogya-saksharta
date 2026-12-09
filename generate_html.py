@@ -2,6 +2,7 @@ import os
 import re
 import markdown
 
+# १. मुख्य फाईल्सचा क्रम
 ordered_files = [
     "README.md",
     "README2.md",
@@ -10,6 +11,7 @@ ordered_files = [
     "adhikrut-vaidyakiy-ayurvedic-sandarbha-sites.md"
 ]
 
+# २. सर्व धडे (०१ ते २२९+) क्रमांकानुसार शोधणे
 lesson_files = []
 for f in os.listdir('.'):
     match = re.match(r'^(\d+)-.*\.md$', f)
@@ -18,6 +20,9 @@ for f in os.listdir('.'):
 
 lesson_files.sort(key=lambda x: x[0])
 ordered_files.extend([f[1] for f in lesson_files])
+
+# फक्त उपलब्ध असलेल्या फाईल्सची यादी
+existing_files = [f for f in ordered_files if os.path.exists(f)]
 
 html_parts = ["""<!DOCTYPE html>
 <html lang="mr">
@@ -32,6 +37,26 @@ html_parts = ["""<!DOCTYPE html>
   th { background-color: #f0f4f8; }
   .page-break { page-break-after: always; }
   a { color: #1155cc; text-decoration: underline; }
+  .nav-bar {
+    background-color: #eef4fa;
+    border: 1px solid #b6d0e8;
+    border-radius: 5px;
+    padding: 8px 12px;
+    margin: 12px 0;
+    font-size: 10pt;
+    text-align: center;
+    page-break-inside: avoid;
+  }
+  .nav-bar a {
+    text-decoration: none;
+    font-weight: bold;
+    color: #0b5394;
+    margin: 0 12px;
+  }
+  .nav-disabled {
+    color: #888888;
+    margin: 0 12px;
+  }
 </style>
 </head>
 <body>
@@ -39,32 +64,48 @@ html_parts = ["""<!DOCTYPE html>
 
 def replace_md_links(match):
     full_path = match.group(1)
-    # संपूर्ण GitHub URL किंवा फोल्डर पाथ असल्यास त्यातून फक्त फाईलचे नाव काढणे
     filename_only = full_path.split('/')[-1]
     anchor = filename_only.replace('.md', '').lower()
     return f'(#{anchor})'
 
-for filename in ordered_files:
-    if os.path.exists(filename):
-        anchor_id = filename.replace('.md', '').lower()
+total_files = len(existing_files)
+
+for idx, filename in enumerate(existing_files):
+    anchor_id = filename.replace('.md', '').lower()
+    
+    # मागील व पुढील पाठाची लिंक ठरवणे
+    prev_link = f'<a href="#{existing_files[idx - 1].replace(".md", "").lower()}">[ ⬅️ मागील पाठ ]</a>' if idx > 0 else '<span class="nav-disabled">[ ⬅️ मागील पाठ ]</span>'
+    next_link = f'<a href="#{existing_files[idx + 1].replace(".md", "").lower()}">[ पुढील पाठ ➡️ ]</a>' if idx < total_files - 1 else '<span class="nav-disabled">[ पुढील पाठ ➡️ ]</span>'
+    
+    # अनुक्रमणिका लिंक ठरवणे (धडा १०१ ते २२९ साठी भाग-२ अनुक्रमणिका, इतर सर्वांसाठी भाग-१ अनुक्रमणिका)
+    num_match = re.match(r'^(\d+)-', filename)
+    if num_match and int(num_match.group(1)) >= 101:
+        index_link = '<a href="#readme2">[ 📑 अनुक्रमणिका (भाग-२) ]</a>'
+    else:
+        index_link = '<a href="#readme">[ 📑 अनुक्रमणिका ]</a>'
         
-        with open(filename, 'r', encoding='utf-8') as file:
-            text = file.read()
+    nav_html = f'<div class="nav-bar">{prev_link} &nbsp;|&nbsp; {index_link} &nbsp;|&nbsp; {next_link}</div>\n'
+    
+    with open(filename, 'r', encoding='utf-8') as file:
+        text = file.read()
+        
+        # बाह्य .md लिंक्सचे रूपांतर (#anchor) मध्ये करणे
+        text = re.sub(r'\((?:https?://github\.com/[^)]+/)?([^)\s]+\.md)(?:#[^)]+)?\)', replace_md_links, text)
+        
+        # Markdown चे रूपांतर HTML मध्ये करणे
+        html_body = markdown.markdown(text, extensions=['tables'])
+        
+        # धड्याच्या मुख्य शीर्षकाला ID जोडणे
+        if re.search(r'<(h[1-3])>', html_body):
+            html_body = re.sub(r'<(h[1-3])>', rf'<\1 id="{anchor_id}">', html_body, count=1)
+        else:
+            html_body = f'<p id="{anchor_id}">&nbsp;</p>\n' + html_body
             
-            # 1. साध्या (.md) आणि पूर्ण GitHub URL असलेल्या दोन्ही लिंक्सचे रूपांतर (#anchor) मध्ये करणे
-            text = re.sub(r'\((?:https?://github\.com/[^)]+/)?([^)\s]+\.md)(?:#[^)]+)?\)', replace_md_links, text)
-            
-            # 2. Markdown चे रूपांतर HTML मध्ये करणे
-            html_body = markdown.markdown(text, extensions=['tables'])
-            
-            # 3. रिकाम्या div ऐवजी धड्याच्या पहिल्या मुख्य शीर्षकाला (h1/h2) थेट ID जोडणे (WeasyPrint साठी अनिवार्य)
-            if re.search(r'<(h[1-3])>', html_body):
-                html_body = re.sub(r'<(h[1-3])>', rf'<\1 id="{anchor_id}">', html_body, count=1)
-            else:
-                html_body = f'<p id="{anchor_id}">&nbsp;</p>\n' + html_body
-                
-            html_parts.append(html_body)
-            html_parts.append('<div class="page-break"></div>\n')
+        # धड्याच्या सुरुवातीला व शेवटी नेव्हिगेशन बार जोडणे
+        html_parts.append(nav_html)
+        html_parts.append(html_body)
+        html_parts.append(nav_html)
+        html_parts.append('<div class="page-break"></div>\n')
 
 html_parts.append("</body></html>")
 
