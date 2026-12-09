@@ -171,15 +171,49 @@
 9. **Arogya-199:** [स्वयंपाकघरातील ५० औषधी मसाले आणि वनस्पतींचा संपूर्ण संदर्भ कोश](199-swayampakgharatil-50-aushadhi-masale-sandarbha-kosh.md) (`199-swayampakgharatil-50-aushadhi-masale-sandarbha-kosh.md`)
 10. **Arogya-200:** [संपूर्ण आरोग्य जीवनशैली संकलन – निरोगी शतकाचा कृती आराखडा (Complete Health Blueprint)](200-sampurna-arogya-jivanshaili-sankalan-kruti-arakhada.md) (`200-sampurna-arogya-jivanshaili-sankalan-kruti-arakhada.md`)
 
-
-##
 ---
 
-### पुढील नियोजित टप्पे (Upcoming Levels in Part 2) 🔄 *(प्रगतीपथावर)*
+### टप्पा २१: एकात्मिक औषधशास्त्र, पंचकर्म आणि निसर्गोपचार चिकित्सा (Level 21 - Integrated Medicine, Panchakarma & Naturopathy) 🔄 *(नियोजित)*
 
-* **टप्पा १३ (Arogya-121 ते Arogya-130):** अस्थी, सांधेदुखी आणि स्नायू विकार चिकित्सा *(नियोजित)*
-* **टप्पा १४ (Arogya-131 ते Arogya-140):** त्वचा, केस आणि सौंदर्य चिकित्सा *(नियोजित)*
-* **टप्पा १५ (Arogya-141 ते Arogya-150):** स्त्रीरोग, बालरोग आणि मानसिक आरोग्य चिकित्सा *(नियोजित)*
+1. **Arogya-201:** [घरातील आयुर्वेदिक औषधी पेटी – ३५ महत्त्वाच्या वनस्पती व चूर्णांचा अचूक वापर](201-gharatil-ayurvedic-aushadhi-peti-35-vanaspati-chikitsa.md) (`201-gharatil-ayurvedic-aushadhi-peti-35-vanaspati-chikitsa.md`)
+2. **Arogya-202:** [पॅथीनिहाय समन्वय (Integrated Medicine) – ॲलोपॅथी आणि आयुर्वेद एकत्र घेण्याचे नियम](202-pathynihay-samanvay-integrated-medicine-niyam.md) (`202-pathynihay-samanvay-integrated-medicine-niyam.md`)
+3. **Arogya-203:** [ॲलर्जी आणि औषधांचे दुष्परिणाम (Side Effects) ओळखणे व तात्काळ उपाय](203-allergy-aushadhanche-dushparinam-side-effects-upay.md) (`203-allergy-aushadhanche-dushparinam-side-effects-upay.md`)
+4. **Arogya-204:** [वैयक्तिक उपचार आराखडा (Personalized Treatment Plan) कसा तयार करावा?](204-vaiyaktik-upchar-arakhada-personalized-treatment-plan.md) (`204-vaiyaktik-upchar-arakhada-personalized-treatment-plan.md`)
+5. **Arogya-205:** [बस्ती चिकित्सा आणि एनिमा (Enema) – पोटाची व वातदोषाची शुद्धी करण्याचे नियम](205-basti-chikitsa-enema-potachi-shuddhi-niyam.md) (`205-basti-chikitsa-enema-potachi-shuddhi-niyam.md`)
+6. **Arogya-206:** [जलचिकित्सा (Hydrotherapy) – गरम-थंड पाण्याच्या पट्ट्या, कटिस्नान आणि बाष्पस्नान](206-jalachikitsa-hydrotherapy-katisnan-bashpasnan.md) (`206-jalachikitsa-hydrotherapy-katisnan-bashpasnan.md`)
+7. **Arogya-207:** [माती चिकित्सा (Mud Therapy) – पोटाचे विकार, त्वचा आणि उष्णतेवर मातीचे लेप](207-mati-chikitsa-mud-therapy-pota-tvacha-lep.md) (`207-mati-chikitsa-mud-therapy-pota-tvacha-lep.md`)
+8. **Arogya-208:** [सूर्यस्नान व प्राणशक्ती चिकित्सा (Heliotherapy) – व्हिटॅमिन-डी आणि रोगप्रतिकारक शक्ती](208-suryasnan-pranshakti-chikitsa-heliotherapy-vitamin-d.md) (`208-suryasnan-pranshakti-chikitsa-heliotherapy-vitamin-d.md`)
+9. **Arogya-209:** [घरगुती काढे, फांट, हिम आणि स्वरस बनवण्याचे अचूक आयुर्वेदिक प्रमाण](209-gharguti-kadhe-fant-him-swaras-ayurvedic-praman.md) (`209-gharguti-kadhe-fant-him-swaras-ayurvedic-praman.md`)
+10. **Arogya-210:** [औषधी तूप (सिद्ध घृत) आणि औषधी तेले घरी तयार करण्याची शास्त्रशुद्ध पद्धत](210-aushadhi-tup-siddha-ghrut-tele-tayari-paddhat.md) (`210-aushadhi-tup-siddha-ghrut-tele-tayari-paddhat.md`)
+
+---
+
+### टप्पा २२: प्रगत योग चिकित्सा, मर्म बिंदू आणि विशेष शुश्रूषा कौशल्ये (Level 22 - Therapeutic Yoga, Marma & Specialized Care) 🔄 *(नियोजित)*
+
+1. **Arogya-211:** [ऋतुसंधी काळात (ऋतू बदलताना) शरीर शुद्धी आणि आजार प्रतिबंधात्मक उपचार](211-rutusandhi-kalat-sharir-shuddhi-pratibandhatmak-upchar.md) (`211-rutusandhi-kalat-sharir-shuddhi-pratibandhatmak-upchar.md`)
+2. **Arogya-212:** [डोकेदुखी, मायग्रेन आणि तात्काळ वेदनाशमनासाठी १० महत्त्वाचे मर्म बिंदू (Marma Points)](212-dokedukhi-migraine-vedanashaman-10-marma-points.md) (`212-dokedukhi-migraine-vedanashaman-10-marma-points.md`)
+3. **Arogya-213:** [बेशुद्धी, चक्कर आणि आणीबाणीच्या प्रसंगी उपयोगी पडणारे प्राणदायी मर्म बिंदू](213-beshuddhi-chakkar-anibani-prandayi-marma-points.md) (`213-beshuddhi-chakkar-anibani-prandayi-marma-points.md`)
+4. **Arogya-214:** [तळहात आणि तळव्यांवरील रिफ्लेक्सोलॉजी (Reflexology) व ॲक्युप्रेशर उपचार](214-talhat-talvyavaril-reflexology-acupressure-upchar.md) (`214-talhat-talvyavaril-reflexology-acupressure-upchar.md`)
+5. **Arogya-215:** [नाडीशुद्धी, भ्रामरी आणि शीतली प्राणायामाचे वैद्यकीय व मानसिक फायदे](215-nadishuddhi-bhramari-shitali-pranayam-fayde.md) (`215-nadishuddhi-bhramari-shitali-pranayam-fayde.md`)
+6. **Arogya-216:** [संधिवात आणि बोटांच्या सांध्यांसाठी सूक्ष्म व्यायाम (Joint Mobilization)](216-sandhivat-botanchya-sandhyansathi-sukshma-vyayam.md) (`216-sandhivat-botanchya-sandhyansathi-sukshma-vyayam.md`)
+7. **Arogya-217:** [घरगुती फिजिओथेरपी आणि व्यायाम उपकरणांशिवाय स्नायू बळकटीकरण](217-gharguti-physiotherapy-snayu-balkatikaran-vyayam.md) (`217-gharguti-physiotherapy-snayu-balkatikaran-vyayam.md`)
+8. **Arogya-218:** [हिरड्यांतून रक्त येणे, तोंड येणे (Mouth Ulcers) आणि दुर्गंधी – गंडूष व कवल चिकित्सा](218-hirdyantun-rakta-yene-tond-yene-gandush-kaval-chikitsa.md) (`218-hirdyantun-rakta-yene-tond-yene-gandush-kaval-chikitsa.md`)
+9. **Arogya-219:** [नवजात अर्भकाची काळजी – तेल मालिश, स्नान आणि पोटातील गॅसेस (Colic) उपचार](219-navjat-arbhakachi-kalji-tel-malish-colic-upchar.md) (`219-navjat-arbhakachi-kalji-tel-malish-colic-upchar.md`)
+10. **Arogya-220:** [पौगंडावस्थेतील (Teenagers) बदल – मुरूम, मानसिक ताण आणि पोषणाची विशेष काळजी](220-paugandavasthetil-teenagers-badal-murum-poshan-kalji.md) (`220-paugandavasthetil-teenagers-badal-murum-poshan-kalji.md`)
+
+---
+
+### टप्पा २३: दुर्धर आजार व्यवस्थापन, आपत्कालीन कौशल्ये आणि समुदाय आरोग्य (Level 23 - Chronic Disease, Emergency & Community Health) 🔄 *(नियोजित)*
+
+1. **Arogya-221:** [यकृताचा सिरोसिस (Liver Cirrhosis) आणि जलोदर (Ascites) – घरगुती काळजी व पथ्य](221-yakrutacha-cirrhosis-jalodar-ascites-gharguti-kalji.md) (`221-yakrutacha-cirrhosis-jalodar-ascites-gharguti-kalji.md`)
+2. **Arogya-222:** [मधुमेहामुळे होणारे पायांचे व्रण (Diabetic Foot) – प्रतिबंध आणि घरगुती निगा](222-madhumehamule-honare-payanche-vran-diabetic-foot-niga.md) (`222-madhumehamule-honare-payanche-vran-diabetic-foot-niga.md`)
+3. **Arogya-223:** [वेदना व्यवस्थापन (Chronic Pain Management) – औषधांशिवाय वेदना सहनशक्ती वाढवण्याचे तंत्र](223-vedana-vyavasthapan-chronic-pain-management-tantra.md) (`223-vedana-vyavasthapan-chronic-pain-management-tantra.md`)
+4. **Arogya-224:** [ग्रामीण भागात उपलब्ध होणाऱ्या ५० रानभाज्या आणि औषधी वनस्पतींचा उपचार संग्रह](224-gramin-bhagat-50-ranbhajya-aushadhi-vanaspati-sangraha.md) (`224-gramin-bhagat-50-ranbhajya-aushadhi-vanaspati-sangraha.md`)
+5. **Arogya-225:** [पाण्यात बुडणे, विजेचा धक्का (Electric Shock) आणि श्वास बंद पडणे – सीपीआर (CPR) प्रात्यक्षिक](225-panyat-budane-vijech-dhakka-electric-shock-cpr.md) (`225-panyat-budane-vijech-dhakka-electric-shock-cpr.md`)
+6. **Arogya-226:** [नैसर्गिक आपत्ती (पूर, भूकंप) आणि साथरोगांच्या काळात समुदाय आरोग्य व्यवस्थापन](226-naisargik-apatti-pur-bhukamp-samuday-arogya.md) (`226-naisargik-apatti-pur-bhukamp-samuday-arogya.md`)
+7. **Arogya-227:** [वैद्यकीय तपासण्यांचे (Blood Tests, X-Ray, Sonography) निष्कर्ष आणि पुढील उपचारांची दिशा](227-vaidyakiy-tapasanyanche-blood-tests-xray-nishkarsh.md) (`227-vaidyakiy-tapasanyanche-blood-tests-xray-nishkarsh.md`)
+8. **Arogya-228:** [आरोग्य विमा, सरकारी आरोग्य योजना (उदा. महात्मा फुले जन आरोग्य योजना) आणि रुग्ण हक्क](228-arogya-vima-sarkari-arogya-yojana-rugn-hakk.md) (`228-arogya-vima-sarkari-arogya-yojana-rugn-hakk.md`)
+9. **Arogya-229:** [कुटुंबाचा 'आरोग्य इतिहास' (Family Health Record) आणि आपत्कालीन वैद्यकीय फाईल तयार करणे](229-kutumbacha-arogya-itihas-family-health-record.md) (`229-kutumbacha-arogya-itihas-family-health-record.md`)
 
 ---
 
