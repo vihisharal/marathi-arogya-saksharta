@@ -214,6 +214,7 @@
 7. **Arogya-227:** [वैद्यकीय तपासण्यांचे (Blood Tests, X-Ray, Sonography) निष्कर्ष आणि पुढील उपचारांची दिशा](227-vaidyakiy-tapasanyanche-blood-tests-xray-nishkarsh.md) (`227-vaidyakiy-tapasanyanche-blood-tests-xray-nishkarsh.md`)
 8. **Arogya-228:** [आरोग्य विमा, सरकारी आरोग्य योजना (उदा. महात्मा फुले जन आरोग्य योजना) आणि रुग्ण हक्क](228-arogya-vima-sarkari-arogya-yojana-rugn-hakk.md) (`228-arogya-vima-sarkari-arogya-yojana-rugn-hakk.md`)
 9. **Arogya-229:** [कुटुंबाचा 'आरोग्य इतिहास' (Family Health Record) आणि आपत्कालीन वैद्यकीय फाईल तयार करणे](229-kutumbacha-arogya-itihas-family-health-record.md) (`229-kutumbacha-arogya-itihas-family-health-record.md`)
+10. **Arogya-230:** [कष्टकऱ्यांचे व्यावसायिक आजार: दिवसभर उभे राहून काम केल्याने होणारी पावलांची व टाचांची असह्य वेदना (Plantar Fasciitis & Occupational Foot Strain)](230-kashtakari-talvyanchi-tachanchi-vedana-plantar-fasciitis.md) (`230-kashtakari-talvyanchi-tachanchi-vedana-plantar-fasciitis.md`)
 
 ---
 
