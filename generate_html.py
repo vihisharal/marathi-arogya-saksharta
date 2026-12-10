@@ -1,7 +1,8 @@
 import os
 import re
 import markdown
-
+import add_emojis
+add_emojis.process_markdown_files()
 # १. मुख्य फाईल्सचा क्रम
 ordered_files = [
     "README.md",
