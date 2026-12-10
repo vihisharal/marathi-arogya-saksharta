@@ -73,13 +73,13 @@
 
 1. **Arogya-131:** [तारुण्यपिटिका (Acne / मुरूम) आणि चेहऱ्यावरील डाग – अंतर्गत शुद्धी व बाह्य लेप](131-tarunyapitika-acne-murum-chikitsa.md) (`131-tarunyapitika-acne-murum-chikitsa.md`)
 2. **Arogya-132:** [इसब (Eczema), सोरायसिस आणि कोरडी त्वचा – दीर्घकालीन त्वचा चिकित्सा](132-isab-eczema-sorayasis-kordi-tvacha-chikitsa.md) (`132-isab-eczema-sorayasis-kordi-tvacha-chikitsa.md`)
-3. **Arogya-133:** [बुरशीजन्य संसर्ग (Fungal Infection / नायटा) आणि खाज – स्वच्छता व अचूक उपचार](133-burshijanya-sansarg-nayta-khaj-chikitsa.md) (`133-burshijanya-sansarg-nayta-khaj-chikitsa.md`)
+3. **Arogya-133:** [बुरशीजन्य संसर्ग, नायटा आणि गजकर्ण (Fungal Skin Infections, Ringworm & Tinea) – स्वच्छता, रक्तशुद्धी व अचूक उपचार](133-burshijanya-sansarg-nayta-gajkarna-chikitsa.md) (`133-burshijanya-sansarg-nayta-gajkarna-chikitsa.md`)
 4. **Arogya-134:** [केस गळणे (Alopecia / Hair Loss) आणि अकाली पांढरे होणे (Premature Graying) – केसांच्या मुळांचे पोषण, तेल चिकित्सा व रसायन उपचार](134-kes-galne-akali-pandhre-hone-chikitsa.md) (`134-kes-galne-akali-pandhre-hone-chikitsa.md`)
 5. **Arogya-135:** [डोळ्यांचा थकवा (Computer Vision Syndrome) आणि कोरडेपणा – नेत्रतर्पण व व्यायाम](135-dolyancha-thakava-computer-vision-syndrome-chikitsa.md) (`135-dolyancha-thakava-computer-vision-syndrome-chikitsa.md`)
 6. **Arogya-136:** [कानदुखी, कानात आवाज येणे (Tinnitus) आणि मळ साठणे – सुरक्षित कर्णपूरण व काळजी](136-kandukhi-kanat-avaj-tinnitus-mal-chikitsa.md) (`136-kandukhi-kanat-avaj-tinnitus-mal-chikitsa.md`)
 7. **Arogya-137:** [घसादुखी, टॉन्सिल्स (Tonsillitis) आणि आवाज बसणे (Laryngitis) – गंडूष, काढे व घशाच्या आरोग्याची सखोल चिकित्सा](137-ghasadukhi-tonsils-avaj-basane-chikitsa.md) (`137-ghasadukhi-tonsils-avaj-basane-chikitsa.md`)
 8. **Arogya-138:** [डोक्यातील कोंडा आणि सेबोरिक डर्माटायटिस (Dandruff & Seborrheic Dermatitis) चिकित्सा](138-dokyatil-konda-seborrheic-dermatitis-chikitsa.md) (`138-dokyatil-konda-seborrheic-dermatitis-chikitsa.md`)
-9. **Arogya-139:** [त्वचेवरील बुरशीजन्य संसर्ग, नायटा आणि गजकर्ण (Fungal Skin Infections & Ringworm) चिकित्सा](139-tvachevaril-burshijanya-sansarg-nayta-gajkarna-chikitsa.md) (`139-tvachevaril-burshijanya-sansarg-nayta-gajkarna-chikitsa.md`)
+9. **Arogya-139:** [त्वचेवरील पांढरे डाग (Vitiligo / श्वित्र) आणि वांग / काळवंडलेपणा (Melasma & Hyperpigmentation) – वर्णप्रसादन व पूरक चिकित्सा](139-tvachevaril-pandhre-dag-vang-pigmentation-chikitsa.md) (`139-tvachevaril-pandhre-dag-vang-pigmentation-chikitsa.md`)
 10. **Arogya-140:** [नागीण, कांजिण्यांचे फोड आणि त्वचेवरील विषाणूजन्य संसर्ग (Herpes Zoster & Viral Skin Infections) चिकित्सा](140-nagin-kanjinyanche-fod-vishanujanya-sansarg-chikitsa.md) (`140-nagin-kanjinyanche-fod-vishanujanya-sansarg-chikitsa.md`)
 
 ---
