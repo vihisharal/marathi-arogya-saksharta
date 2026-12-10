@@ -28,10 +28,12 @@ jobs:
       - name: Convert HTML to PDF
         run: weasyprint combined.html Marathi_Arogya_Saksharta.pdf
 
-      - name: Save Latest PDF to Repository
+
+      - name: Save Latest PDF and Updated Markdown to Repository
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@https://github.com"
-          git add Marathi_Arogya_Saksharta.pdf
-          git commit -m "Auto-update latest PDF with all links" || exit 0
+          rm -rf backup_original backup_history
+          git add *.md Marathi_Arogya_Saksharta.pdf
+          git commit -m "Auto-update emojis in markdown and latest PDF [skip ci]" || exit 0
           git push
