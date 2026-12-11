@@ -1,117 +1,81 @@
 import os
 import re
 
-def extract_terms_from_lesson(filename, num):
+def extract_terms(filename):
     with open(filename, 'r', encoding='utf-8') as f:
         content = f.read()
     
-    # पहिल्या # शीर्षकातून मुख्य संदर्भ नाव काढणे
+    # १. शीर्षकातून पाठ क्रमांक व नाव काढणे
     title_match = re.search(r'^#\s+(.+)$', content, re.MULTILINE)
-    lesson_title = title_match.group(1).strip() if title_match else filename.replace('.md', '')
-    lesson_title = re.sub(r'[^\w\s\-\(\):,\./\u0900-\u097F]', '', lesson_title).strip()
-    
-    # मजकुरातील "मराठी शब्द (English Term)" या स्वरूपातील पारिभाषिक शब्द शोधणे
-    raw_matches = re.findall(r"([\u0900-\u097F\s\-\/]{2,40})\s*\(([A-Za-z][A-Za-z0-9\s\-\/\&'\.]{2,45})\)", content)
-    
-    terms = []
-    seen = set()
-    ignore_eng = {"level", "part", "read", "note", "mild", "moderate", "severe", "red flags", "disclaimer", "open-source"}
-    
-    for marathi_raw, eng_raw in raw_matches:
-        m_term = re.sub(r'\s+', ' ', marathi_raw).strip(" -–—:•*")
-        e_term = re.sub(r'\s+', ' ', eng_raw).strip(" -–—:•*")
+    if title_match:
+        title = re.sub(r'[^\w\s\-\(\):,\./\u0900-\u097F]', '', title_match.group(1)).strip()
+    else:
+        title = filename.replace('.md', '')
         
-        if len(m_term) < 2 or len(m_term.split()) > 4:
-            continue
-        if e_term.lower() in ignore_eng:
-            continue
-        if any(w in m_term for w in ["आणि", "किंवा", "मध्ये", "साठी", "पासून", "वरील", "धडे", "टप्पा"]):
-            continue
-            
-        key = (m_term, e_term.lower())
-        if key not in seen:
-            seen.add(key)
-            terms.append((m_term, e_term, num, filename))
-            
+    # २. केवळ बोल्ड संज्ञा किंवा महत्त्वाचे "मराठी संज्ञा (English Term)" शोधणे
+    raw_matches = re.findall(r'\*\*([ऀ-ॿ\s\-]{2,35})\s*\(([A-Za-z][A-Za-z0-9\s\-\/\.]{2,40})\)\*\*', content)
+    terms = []
+    for mr, en in raw_matches:
+        mr_clean = re.sub(r'\s+', ' ', mr).strip(" -:/")
+        en_clean = re.sub(r'\s+', ' ', en).strip(" -:/")
+        if len(mr_clean) >= 2 and len(en_clean) >= 3:
+            terms.append((mr_clean, en_clean, filename, title))
     return terms
 
 def generate_appendix_glossary():
-    lessons = []
+    all_terms = {}
+    
     for f in os.listdir('.'):
         match = re.match(r'^(\d+)-.*\.md$', f)
         if match:
             num = int(match.group(1))
-            lessons.append((num, f))
-            
-    lessons.sort(key=lambda x: x[0])
+            for mr, en, fname, title in extract_terms(f):
+                key = en.lower()
+                if key not in all_terms:
+                    all_terms[key] = (mr, en, num, fname, title)
+                    
+    sorted_terms = sorted(all_terms.values(), key=lambda x: x[0])
     
-    part1_terms = []
-    part2_terms = []
+    part1_terms = [t for t in sorted_terms if t[2] <= 100]
+    part2_terms = [t for t in sorted_terms if t[2] >= 101]
     
-    for num, fname in lessons:
-        extracted = extract_terms_from_lesson(fname, num)
-        if num <= 100:
-            part1_terms.extend(extracted)
-        else:
-            part2_terms.extend(extracted)
-            
-    def deduplicate_and_sort(term_list):
-        unique = {}
-        for m_term, e_term, num, fname in term_list:
-            key = m_term.strip()
-            if key not in unique:
-                unique[key] = (m_term, e_term, num, fname)
-        return sorted(unique.values(), key=lambda x: x[0])
-
-    p1_sorted = deduplicate_and_sort(part1_terms)
-    p2_sorted = deduplicate_and_sort(part2_terms)
-    all_sorted = deduplicate_and_sort(part1_terms + part2_terms)
-
-    def build_markdown(title_text, subtitle_text, rows, footer_note):
+    def build_md(heading, subtitle, items):
         lines = [
-            f"# {title_text}\n",
-            f"**{subtitle_text}**\n",
+            f"# {heading}\n",
+            f"**{subtitle} (एकूण संज्ञा: {len(items)})**\n",
             "---\n",
-            "| मराठी वैद्यकीय / आयुर्वेदिक संज्ञा | इंग्रजी नाव (English Term) | संदर्भ धडा |",
+            "| मराठी वैद्यकीय / आयुर्वेदिक संज्ञा | इंग्रजी नाव (English Term) | संदर्भ पाठ |",
             "| :--- | :--- | :--- |"
         ]
-        for m_term, e_term, num, fname in rows:
-            prefix = f"Arogya-{num:02d}" if num < 100 else f"Arogya-{num}"
-            lines.append(f"| **{m_term}** | {e_term} | [{prefix}](./{fname}) |")
-        lines.extend([
-            "\n---\n",
-            f"*{footer_note}*"
-        ])
+        for mr, en, num, fname, title in items:
+            short_title = re.sub(r'^Arogya-\d+:\s*', '', title)
+            if len(short_title) > 45:
+                short_title = short_title[:42] + "..."
+            lines.append(f"| **{mr}** | {en} | [Arogya-{num:02d}: {short_title}](./{fname}) |")
         return "\n".join(lines) + "\n"
 
-    # १. मूळ appendix-vaidyakiy-shabdakosh.md (GitHub आणि Full PDF साठी)
     with open("appendix-vaidyakiy-shabdakosh.md", "w", encoding="utf-8") as out:
-        out.write(build_markdown(
-            "📖 परिशिष्ट: संपूर्ण वैद्यकीय व आयुर्वेदिक शब्दकोश (Glossary & Appendix)",
-            "ग्रंथातील सर्व पारिभाषिक मराठी, आयुर्वेदिक व आधुनिक वैद्यकीय संज्ञांचा अद्ययावत संदर्भ कोश (धडे १ ते २३०+)",
-            all_sorted,
-            f"हा शब्दकोश सर्व धड्यांमधून (एकूण {len(all_sorted)} संज्ञा) स्वयंचलितपणे अद्ययावत केला गेला आहे."
+        out.write(build_md(
+            "परिशिष्ट: संपूर्ण वैद्यकीय व आयुर्वेदिक शब्दकोश (Glossary & Appendix)",
+            "ग्रंथातील महत्त्वाच्या पारिभाषिक शब्दांचा अकारविल्हे (अ-ज्ञ) संदर्भ कोश",
+            sorted_terms
         ))
 
-    # २. भाग-१ शब्दकोश (Part 1 PDF साठी)
     with open("appendix-vaidyakiy-shabdakosh-part1.md", "w", encoding="utf-8") as out:
-        out.write(build_markdown(
-            "📖 परिशिष्ट: वैद्यकीय व आयुर्वेदिक शब्दकोश – भाग १ (Glossary - Part 1)",
-            "प्राथमिक आरोग्य साक्षरता (धडे १ ते १००) मधील पारिभाषिक संज्ञांचा संदर्भ कोश",
-            p1_sorted,
-            f"भाग-१ मधील धड्यांवरून (एकूण {len(p1_sorted)} संज्ञा) स्वयंचलितपणे तयार केलेला शब्दकोश."
+        out.write(build_md(
+            "परिशिष्ट: वैद्यकीय व आयुर्वेदिक शब्दकोश – भाग १ (Glossary - Part 1)",
+            "भाग-१ (धडे १ ते १००) मधील पारिभाषिक शब्दांचा संदर्भ कोश",
+            part1_terms
         ))
 
-    # ३. भाग-२ शब्दकोश (Part 2 PDF साठी)
     with open("appendix-vaidyakiy-shabdakosh-part2.md", "w", encoding="utf-8") as out:
-        out.write(build_markdown(
-            "📖 परिशिष्ट: वैद्यकीय व आयुर्वेदिक शब्दकोश – भाग २ (Glossary - Part 2)",
-            "सखोल चिकित्सा व उपचारशास्त्र (धडे १०१ ते २३०+) मधील पारिभाषिक संज्ञांचा संदर्भ कोश",
-            p2_sorted,
-            f"भाग-२ मधील धड्यांवरून (एकूण {len(p2_sorted)} संज्ञा) स्वयंचलितपणे तयार केलेला शब्दकोश."
+        out.write(build_md(
+            "परिशिष्ट: वैद्यकीय व आयुर्वेदिक शब्दकोश – भाग २ (Glossary - Part 2)",
+            "भाग-२ (धडे १०१ ते २३०+) मधील पारिभाषिक शब्दांचा संदर्भ कोश",
+            part2_terms
         ))
 
-    print(f"✅ तिन्ही शब्दकोश अद्ययावत झाले! (एकूण संज्ञा: {len(all_sorted)} | भाग-१: {len(p1_sorted)} | भाग-२: {len(p2_sorted)})")
+    print(f"✅ शब्दकोश अद्ययावत झाला! एकूण संज्ञा: {len(sorted_terms)}")
 
 if __name__ == "__main__":
     generate_appendix_glossary()
