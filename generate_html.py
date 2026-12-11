@@ -2,9 +2,14 @@ import os
 import re
 import markdown
 import add_emojis
+import update_symptom_index
+
+# ०.५. quick-symptom-index.md स्वयंचलितपणे अद्ययावत करणे
+update_symptom_index.generate_quick_symptom_index()
 
 # ०. सर्व .md फाईल्समध्ये इमोजी अद्ययावत करणे (GitHub वर दिसण्यासाठी तसेच राहतील)
 add_emojis.process_markdown_files()
+
 
 def remove_emojis_for_pdf(text):
     emoji_pattern = re.compile(
