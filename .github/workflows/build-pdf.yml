@@ -27,17 +27,12 @@ jobs:
       - name: Generate HTML for Full Book, Part 1 & Part 2
         run: python3 generate_html.py
 
-      - name: Convert HTMLs to Compressed & Linearized PDFs
+      - name: Convert HTMLs to Compressed & Linearized PDFs in Parallel
         run: |
-          weasyprint combined_full.html raw_full.pdf --optimize-images
-          qpdf --linearize --object-streams=generate --recompress-flate raw_full.pdf Marathi_Arogya_Saksharta_Full.pdf
-
-          weasyprint combined_part1.html raw_part1.pdf --optimize-images
-          qpdf --linearize --object-streams=generate --recompress-flate raw_part1.pdf Marathi_Arogya_Saksharta_Part1.pdf
-
-          weasyprint combined_part2.html raw_part2.pdf --optimize-images
-          qpdf --linearize --object-streams=generate --recompress-flate raw_part2.pdf Marathi_Arogya_Saksharta_Part2.pdf
-
+          (weasyprint combined_full.html raw_full.pdf --optimize-images && qpdf --linearize --object-streams=generate --recompress-flate raw_full.pdf Marathi_Arogya_Saksharta_Full.pdf) &
+          (weasyprint combined_part1.html raw_part1.pdf --optimize-images && qpdf --linearize --object-streams=generate --recompress-flate raw_part1.pdf Marathi_Arogya_Saksharta_Part1.pdf) &
+          (weasyprint combined_part2.html raw_part2.pdf --optimize-images && qpdf --linearize --object-streams=generate --recompress-flate raw_part2.pdf Marathi_Arogya_Saksharta_Part2.pdf) &
+          wait
           rm -f raw_*.pdf combined_*.html
 
       - name: Save Latest PDFs and Updated Markdown to Repository
