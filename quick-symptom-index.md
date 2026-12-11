@@ -101,8 +101,8 @@
 | **Arogya-91** | स्वच्छता, निर्जंतुकीकरण आणि साथीच्या आजारांचे व्यवस्थापन (Hygiene, Disinfection  Epidemic Management) | [धडा वाचा](./91-swachhata-nirjantukikaran-sathiche-ajar.md) |
 | **Arogya-92** | पाण्याचे शुद्धीकरण आणि जलजन्य आजारांपासून संरक्षण (Water Purification  Protection from Waterborne Diseases) | [धडा वाचा](./92-pani-shuddhikaran-jaljanya-ajar.md) |
 | **Arogya-93** | ग्रामीण व शहरी आपत्कालीन प्रथमोपचार संच (Home First-Aid Kit  Emergency Preparedness) | [धडा वाचा](./93-apatkalin-prathamopchar-sanch.md) |
-| **Arogya-94** | मानसिक आजारांची प्राथमिक लक्षणे आणि समुपदेशन साक्षरता (Early Signs of Mental Illness  Counseling Literacy) | [धडा वाचा](./94-mansik-ajar-lakshane-samupadeshan (1).md) |
 | **Arogya-94** | मानसिक आजारांची प्राथमिक लक्षणे आणि समुपदेशन साक्षरता (Primary Signs of Mental Illness  Counseling Literacy) | [धडा वाचा](./94-mansik-ajar-lakshane-samupadeshan.md) |
+| **Arogya-94** | मानसिक आजारांची प्राथमिक लक्षणे आणि समुपदेशन साक्षरता (Early Signs of Mental Illness  Counseling Literacy) | [धडा वाचा](./94-mansik-ajar-lakshane-samupadeshan (1).md) |
 | **Arogya-95** | कुपोषण, रक्तक्षय आणि वाढीचे टप्पे ओळखणे (Malnutrition, Anemia  Growth Milestones) | [धडा वाचा](./95-kuposhan-raktakshay-vadhiche-tappe.md) |
 | **Arogya-96** | व्यावसायिक आरोग्य आणि कामाच्या ठिकाणचे आजार (Occupational Health  Ergonomics) | [धडा वाचा](./96-vyavsayik-arogya-kamachya-thikanche-ajar.md) |
 | **Arogya-97** | लसीकरण आणि प्रतिबंधात्मक आरोग्य तपासण्यांचे वेळापत्रक (Vaccination  Preventive Health Checkups) | [धडा वाचा](./97-lasikaran-pratibandhatmak-tapasnya.md) |
@@ -148,17 +148,17 @@
 | **Arogya-130** | पक्षाघातानंतरचे (Paralysis / Stroke) घरगुती पुनर्वसन आणि स्नायूंची काळजी | [चिकित्सा वाचा](./130-pakshaghatanantarche-gharguti-punarvasan-snayuchi-kalji.md) |
 | **Arogya-131** | तारुण्यपिटिका (Acne Vulgaris / मुरूम) आणि चेहऱ्यावरील डाग  अंतर्गत शुद्धी व बाह्य लेप चिकित्सा | [चिकित्सा वाचा](./131-tarunyapitika-acne-murum-chikitsa.md) |
 | **Arogya-132** | इसब (Eczema), सोरायसिस (Psoriasis) आणि कोरडी त्वचा (Xerosis)  दीर्घकालीन त्वचा चिकित्सा | [चिकित्सा वाचा](./132-isab-eczema-sorayasis-kordi-tvacha-chikitsa.md) |
-| **Arogya-133** | बुरशीजन्य संसर्ग, नायटा आणि गजकर्ण (Fungal Skin Infections, Ringworm  Tinea)  स्वच्छता, रक्तशुद्धी व अचूक उपचार | [चिकित्सा वाचा](./133-burshijanya-sansarg-nayta-gajkarna-chikitsa.md) |
 | **Arogya-133** | बुरशीजन्य संसर्ग (Fungal Infection / नायटा / Tinea) आणि खाज  स्वच्छता व अचूक उपचार | [चिकित्सा वाचा](./133-burshijanya-sansarg-nayta-khaj-chikitsa.md) |
+| **Arogya-133** | बुरशीजन्य संसर्ग, नायटा आणि गजकर्ण (Fungal Skin Infections, Ringworm  Tinea)  स्वच्छता, रक्तशुद्धी व अचूक उपचार | [चिकित्सा वाचा](./133-burshijanya-sansarg-nayta-gajkarna-chikitsa.md) |
 | **Arogya-134** | केस गळणे (Alopecia / Hair Loss) आणि अकाली पांढरे होणे (Premature Graying)  केसांच्या मुळांचे पोषण, तेल चिकित्सा व रसायन उपचार | [चिकित्सा वाचा](./134-kes-galne-akali-pandhre-hone-chikitsa.md) |
 | **Arogya-134** | केस गळणे, कोंडा आणि अकाली पांढरे होणे (Hair Fall, Dandruff  Premature Graying)  केसांच्या मुळांचे पोषण व तेल चिकित्सा | [चिकित्सा वाचा](./134-kes-galne-konda-akali-pandhre-hone-chikitsa.md) |
 | **Arogya-135** | डोळ्यांचा थकवा (Computer Vision Syndrome) आणि कोरडेपणा  नेत्रतर्पण व व्यायाम चिकित्सा | [चिकित्सा वाचा](./135-dolyancha-thakava-computer-vision-syndrome-chikitsa.md) |
 | **Arogya-136** | कानदुखी, कानात आवाज येणे (Tinnitus) आणि मळ साठणे  सुरक्षित कर्णपूरण व काळजी (Earache, Tinnitus  Earwax Impaction  Safe Karnapoorana  Care Therapeutics) | [चिकित्सा वाचा](./136-kandukhi-kanat-avaj-tinnitus-mal-chikitsa.md) |
-| **Arogya-137** | केस गळणे (Alopecia / Hair Loss) आणि अकाली पांढरे केस  केसमुळांचे पोषण व आयुर्वेदिक चिकित्सा | [चिकित्सा वाचा](./137-kes-galane-akali-pandhare-kes-chikitsa.md) |
 | **Arogya-137** | घसादुखी, टॉन्सिल्स (Tonsillitis) आणि आवाज बसणे (Laryngitis)  गंडूष, काढे व घशाच्या आरोग्याची सखोल चिकित्सा | [चिकित्सा वाचा](./137-ghasadukhi-tonsils-avaj-basane-chikitsa.md) |
+| **Arogya-137** | केस गळणे (Alopecia / Hair Loss) आणि अकाली पांढरे केस  केसमुळांचे पोषण व आयुर्वेदिक चिकित्सा | [चिकित्सा वाचा](./137-kes-galane-akali-pandhare-kes-chikitsa.md) |
 | **Arogya-138** | डोक्यातील कोंडा आणि सेबोरिक डर्माटायटिस (Dandruff  Seborrheic Dermatitis)  सखोल घरगुती व आयुर्वेदिक चिकित्सा | [चिकित्सा वाचा](./138-dokyatil-konda-seborrheic-dermatitis-chikitsa.md) |
-| **Arogya-139** | त्वचेवरील बुरशीजन्य संसर्ग, नायटा आणि गजकर्ण (Fungal Skin Infections, Ringworm  Tinea)  सखोल घरगुती व आयुर्वेदिक चिकित्सा | [चिकित्सा वाचा](./139-tvachevaril-burshijanya-sansarg-nayta-gajkarna-chikitsa.md) |
 | **Arogya-139** | त्वचेवरील पांढरे डाग (Vitiligo / श्वित्र) आणि वांग / काळवंडलेपणा (Melasma  Hyperpigmentation)  वर्णप्रसादन व पूरक चिकित्सा | [चिकित्सा वाचा](./139-tvachevaril-pandhre-dag-vang-pigmentation-chikitsa.md) |
+| **Arogya-139** | त्वचेवरील बुरशीजन्य संसर्ग, नायटा आणि गजकर्ण (Fungal Skin Infections, Ringworm  Tinea)  सखोल घरगुती व आयुर्वेदिक चिकित्सा | [चिकित्सा वाचा](./139-tvachevaril-burshijanya-sansarg-nayta-gajkarna-chikitsa.md) |
 | **Arogya-140** | नागीण, कांजिण्यांचे फोड आणि त्वचेवरील विषाणूजन्य संसर्ग (Herpes Zoster / Shingles  Viral Skin Infections)  वेदनाशमन, थंडावा व प्रतिकारशक्ती चिकित्सा | [चिकित्सा वाचा](./140-nagin-kanjinyanche-fod-vishanujanya-sansarg-chikitsa.md) |
 | **Arogya-141** | मासिक पाळीतील अतिवेदना आणि अनियमित पाळी (Dysmenorrhea  Irregular Menstruation / PCOD)  सखोल आयुर्वेदिक व घरगुती चिकित्सा | [चिकित्सा वाचा](./141-masik-palitil-ativedana-aniyamit-pali-pcod-chikitsa.md) |
 | **Arogya-142** | रजोनिवृत्ती काळातील त्रास (Menopause Symptoms  Hot Flashes, Mood Swings  Bone Health)  संप्रेरक संतुलन व सखोल चिकित्सा | [चिकित्सा वाचा](./142-rajonivrutti-menopause-tras-vyavasthapan-chikitsa.md) |
