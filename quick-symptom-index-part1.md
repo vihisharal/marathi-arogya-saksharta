@@ -1,109 +1,109 @@
 # 🔍 त्वरित लक्षण शोधसूची – भाग १ (Quick Symptom Index - Part 1)
 
-**धडे १ ते १०० मधील सर्व लक्षणे व प्राथमिक आरोग्य तपासणीची थेट सूची**
+**लक्षणांवरून थेट योग्य पाठ शोधा (धडे १ ते १००)**
 
 ---
 
-| क्र. | लक्षण / विषय / धडा | थेट लिंक |
+| लक्षणे / मुख्य विषय | संक्षिप्त माहिती | थेट पाठ |
 | :--- | :--- | :--- |
-| **Arogya-01** | शरीराचे बाह्य संकेत ओळखणे (दर्शन परीक्षा - Visual Observation) | [धडा वाचा](./01-darshan-pariksha.md) |
-| **Arogya-02** | नाडी, श्वास आणि शरीराचे तापमान तपासणी (Vitals Examination) | [धडा वाचा](./02-nadi-shwas.md) |
-| **Arogya-03** | पचनसंस्था आणि पोटाचे आरोग्य (Digestive Health  Abdominal Observation) | [धडा वाचा](./03-pachan-sanstha.md) |
-| **Arogya-04** | ताप आणि संसर्गाचे विज्ञान (Fever  Infections) | [धडा वाचा](./04-taap-sansarga.md) |
-| **Arogya-05** | प्रकृती परीक्षण (वात, पित्त, कफ ओळखणे - Body Constitution) | [धडा वाचा](./05-prakruti-parikshan.md) |
-| **Arogya-06** | हृदय, रक्तदाब आणि रक्ताभिसरण संकेत (Heart  Circulation Signs) | [धडा वाचा](./06-hriday-raktabhisaran.md) |
-| **Arogya-07** | मज्जासंस्था, झोप आणि मानसिक ताण ओळखणे (Nervous System  Mental Health) | [धडा वाचा](./07-mansik-arogya.md) |
-| **Arogya-08** | गंभीर धोक्याची चिन्हे (Emergency Red Flags) | [धडा वाचा](./08-red-flags.md) |
-| **Arogya-09** | घरगुती प्रथमोपचार आणि तात्काळ काळजी (First Aid) | [धडा वाचा](./09-first-aid.md) |
-| **Arogya-10** | निरोगी जीवनशैली आणि दिनचर्या (Preventive Care  Daily Routine) | [धडा वाचा](./10-dincharya.md) |
-| **Arogya-11** | नाडी परीक्षेचे सखोल शास्त्र (Deep-Dive Pulse Examination) | [धडा वाचा](./11-deep-nadi-pariksha.md) |
-| **Arogya-12** | श्वसनसंस्था आणि खोकल्याचे विज्ञान (Respiratory System  Science of Cough) | [धडा वाचा](./12-shwasan-sanstha.md) |
-| **Arogya-13** | मूत्रसंस्था व लघवी परीक्षण (Urinary System  Urine Examination) | [धडा वाचा](./13-mutra-pariksha.md) |
-| **Arogya-14** | अस्थी, स्नायू आणि सांधेदुखीचे प्रकार (Bones, Muscles  Joint Pain) | [धडा वाचा](./14-sandhe-asthi.md) |
-| **Arogya-15** | त्वचा व केसांचे विकार (Skin  Hair Disorders - Rashes, Itching  Internal Causes) | [धडा वाचा](./15-twacha-vikar.md) |
-| **Arogya-16** | बालरोग व लहान मुलांचे आरोग्य संकेत (Pediatrics) | [धडा वाचा](./16-balrog-sanket.md) |
-| **Arogya-17** | स्त्री आरोग्य आणि मासिक पाळीचे विज्ञान (Womens Health) | [धडा वाचा](./17-stri-arogya.md) |
-| **Arogya-18** | वृद्धांची काळजी व वयोमानानुसार होणारे बदल (Geriatrics  Elderly Care) | [धडा वाचा](./18-vruddha-kalji.md) |
-| **Arogya-19** | डोळ्यांचे आरोग्य आणि दृष्टी परीक्षण (Ophthalmology) | [धडा वाचा](./19-netra-arogya.md) |
-| **Arogya-20** | कान, नाक आणि घसा विज्ञान (ENT Health) | [धडा वाचा](./20-karna-nasa-kantha.md) |
-| **Arogya-21** | दात, हिरड्या आणि मुख आरोग्य (Oral  Dental Health) | [धडा वाचा](./21-danta-mukh-arogya.md) |
-| **Arogya-22** | अंतःस्रावी ग्रंथी व संप्रेरके (Endocrine  Hormones) | [धडा वाचा](./22-antah-stravi-granthi.md) |
-| **Arogya-23** | घरगुती आयुर्वेदिक औषधे आणि वनस्पती शास्त्र (Home Remedies  Herbs) | [धडा वाचा](./23-ayurvedic-aushadhi.md) |
-| **Arogya-24** | विषबाधा, सर्पदंश आणि पर्यावरणीय आणीबाणी (Toxicology  Environmental Emergencies) | [धडा वाचा](./24-apghat-vishbadha.md) |
-| **Arogya-25** | संतुलित आहार आणि पोषणशास्त्र (Nutrition  Dietetics) | [धडा वाचा](./25-aahar-poshan.md) |
-| **Arogya-26** | सामान्य रक्त व लघवी तपासणी अहवाल समजून घेणे (Understanding Lab Reports) | [धडा वाचा](./26-lab-reports.md) |
-| **Arogya-27** | मानसिक आरोग्य प्रथमोपचार आणि ताण व्यवस्थापन (Psychological First Aid  Stress Management) | [धडा वाचा](./27-mansik-prathmopchar.md) |
-| **Arogya-28** | प्राणायाम, श्वसन व्यायाम आणि शारीरिक हालचाल (Therapeutic Movement  Breathwork) | [धडा वाचा](./28-vyayam-shwasan.md) |
-| **Arogya-29** | औषधांचा सुरक्षित वापर आणि साठवणूक (Medication Safety  Rational Use) | [धडा वाचा](./29-aushadh-suraksha.md) |
-| **Arogya-30** | संपूर्ण शरीराची वार्षिक स्व-तपासणी मार्गदर्शिका (Annual Self-Checkup Master Guide) | [धडा वाचा](./30-samagra-tapasani.md) |
-| **Arogya-31** | पचनाचे आयुर्वेदिक आजार  अजीर्ण, आम्लपित्त आणि मलावरोध (Ayurvedic Digestive Disorders) | [धडा वाचा](./31-ayurvedic-pachan-vyadhi.md) |
-| **Arogya-32** | ताप व संसर्गजन्य आजार  ज्वर, प्रतिश्याय (सर्दी) आणि कास (खोकला) | [धडा वाचा](./32-ayurvedic-jwar-sansarga.md) |
-| **Arogya-33** | हाडे व सांध्यांचे आयुर्वेदिक आजार  संधिवात, आमवात आणि गृध्रसी (Ayurvedic Joint  Bone Disorders) | [धडा वाचा](./33-ayurvedic-sandhivata.md) |
-| **Arogya-34** | त्वचेचे आयुर्वेदिक विकार  कंडू (खाज), शीतपित्त, तारुण्यपिटिका आणि इसब (Ayurvedic Skin Disorders) | [धडा वाचा](./34-ayurvedic-twacha-vyadhi.md) |
-| **Arogya-35** | चयापचयाचे आयुर्वेदिक आजार  प्रमेह (मधुमेह) आणि स्थौल्य (लठ्ठपणा) (Metabolic Disorders) | [धडा वाचा](./35-ayurvedic-prameha-sthaulya.md) |
-| **Arogya-36** | हृदय व रक्ताचे विकार  उच्च रक्तदाब, पांडुरोग आणि रक्ताभिसरण (Cardiovascular  Blood Disorders) | [धडा वाचा](./36-ayurvedic-hriday-raktachap.md) |
-| **Arogya-37** | डोक्याचे व मज्जासंस्थेचे आजार  अर्धशिशी, निद्रानाश आणि भ्रम (Headache, Insomnia  Vertigo) | [धडा वाचा](./37-ayurvedic-shirorog.md) |
-| **Arogya-38** | मूत्रसंस्थेचे आयुर्वेदिक आजार  मूत्रकृच्छ्र (लघवीस जळजळ) आणि अश्मरी (मुतखडा / Kidney Stones) | [धडा वाचा](./38-ayurvedic-mutra-ashmari.md) |
-| **Arogya-39** | स्त्रीरोग चिकित्सा  कष्टार्तव, श्वेतप्रदर आणि रजोनिवृत्ती (Ayurvedic Gynecology) | [धडा वाचा](./39-ayurvedic-stri-vyadhi.md) |
-| **Arogya-40** | शरीर शुद्धी आणि रोगप्रतिकारक शक्ती  घरगुती पंचकर्म तत्त्वे आणि रसायन चिकित्सा (Body Detoxification, Home Panchakarma Principles  Rasayana Therapy) | [धडा वाचा](./40-ayurvedic-panchakarma-rasayan.md) |
-| **Arogya-41** | गर्भिणी परिचर्या (गरोदरपणातील आयुर्वेदिक काळजी व आहार) | [धडा वाचा](./41-ayurvedic-garbhini-paricharya.md) |
-| **Arogya-42** | सूतिका परिचर्या  बाळंतपणानंतरची आयुर्वेदिक काळजी व आहार (Postnatal Care) | [धडा वाचा](./42-ayurvedic-sutika-paricharya.md) |
-| **Arogya-43** | ऋतुचर्या विज्ञान  सहा ऋतूंनुसार बदलणारा आयुर्वेदिक आहार व विहार (Seasonal Regimen) | [धडा वाचा](./43-ayurvedic-rutucharya.md) |
-| **Arogya-44** | बालरोग आयुर्वेद व कौमारभृत्य विज्ञान (Ayurvedic Pediatrics  Child Care) | [धडा वाचा](./44-ayurvedic-kaumarbhritya.md) |
-| **Arogya-45** | आयुर्वेदिक दिनचर्या व सद्वृत्त विज्ञान (Ayurvedic Daily Routine  Ethical Conduct) | [धडा वाचा](./45-ayurvedic-dincharya-sadvritta.md) |
-| **Arogya-46** | आयुर्वेदिक वृद्धावस्था काळजी  जरा चिकित्सा (Geriatric Care  Rasayana) | [धडा वाचा](./46-ayurvedic-jara-chikitsa.md) |
-| **Arogya-47** | आयुर्वेदिक डोळे व कान आरोग्य  शालाक्य तंत्र (ENT  Eye Care) | [धडा वाचा](./47-ayurvedic-shalakya-tantra.md) |
-| **Arogya-48** | आयुर्वेदिक आहार विधी व पाकशास्त्र (Ayurvedic Dietetics  Culinary Science) | [धडा वाचा](./48-ayurvedic-aahar-vidhi.md) |
-| **Arogya-49** | आयुर्वेदिक मर्म चिकित्सा व ॲक्युप्रेशर (Ayurvedic Marma Therapy  Acupressure) | [धडा वाचा](./49-ayurvedic-marma-chikitsa.md) |
-| **Arogya-50** | आयुर्वेदिक मानसिक स्वास्थ्य व सत्त्वावजय चिकित्सा (Ayurvedic Mental Health  Psychotherapy) | [धडा वाचा](./50-ayurvedic-sattvavajaya-chikitsa.md) |
-| **Arogya-51** | आयुर्वेदिक प्रथमोपचार व आणीबाणी  अगद तंत्र (Ayurvedic First Aid  Agada Tantra) | [धडा वाचा](./51-ayurvedic-agada-tantra.md) |
-| **Arogya-52** | आयुर्वेदिक सौंदर्य व केश संरक्षण  त्वचा व केसांची नैसर्गिक काळजी (Ayurvedic Skin  Hair Care) | [धडा वाचा](./52-ayurvedic-saundarya-kesh.md) |
-| **Arogya-53** | आयुर्वेदिक व्यायाम व बलवर्धन  व्यायाम विज्ञान (Ayurvedic Exercise  Strength Science) | [धडा वाचा](./53-ayurvedic-vyayam-balvardhan.md) |
-| **Arogya-54** | आयुर्वेदिक निद्रा व स्वप्न विज्ञान (निद्राशास्त्र) (Ayurvedic Sleep  Dream Science) | [धडा वाचा](./54-ayurvedic-nidra-shastra.md) |
-| **Arogya-55** | आयुर्वेदिक व्यसनमुक्ती व तंबाखू-मद्य त्यागाचे शास्त्र (Ayurvedic De-addiction Science) | [धडा वाचा](./55-ayurvedic-vyasanmukti.md) |
-| **Arogya-56** | आयुर्वेदिक प्राणायाम व नाडीशुद्धी विज्ञान (Ayurvedic Pranayama  Nadi Shuddhi Science) | [धडा वाचा](./56-ayurvedic-pranayama-nadishuddhi.md) |
-| **Arogya-57** | प्रकरण ५७: आयुर्वेदिक जलचिकित्सा  उषःपान आणि पाणी पिण्याचे शास्त्र (Arogya-57) | [धडा वाचा](./57-ayurvedic-jalachikitsa.md) |
-| **Arogya-58** | प्रकरण ५८: आयुर्वेदिक रसायन व ओजवर्धन विज्ञान  रोगप्रतिकारक शक्ती (Arogya-58) | [धडा वाचा](./58-ayurvedic-rasayan-ojovardhan.md) |
-| **Arogya-59** | प्रकरण ५९: आयुर्वेदिक पंचेंद्रिय संरक्षण व ज्ञानेंद्रिय विज्ञान (Arogya-59) | [धडा वाचा](./59-ayurvedic-panchendriya-rakshan.md) |
-| **Arogya-60** | आयुर्वेदिक धातु पोषण व सप्तधातू विज्ञान (Saptadhatu Nutrition  Tissue Science) | [धडा वाचा](./60-ayurvedic-saptadhatu-poshan.md) |
-| **Arogya-61** | आयुर्वेदिक स्नेहन-स्वेदन व अभ्यंग शास्त्र (Oleation, Sudation  Abhyanga) | [धडा वाचा](./61-ayurvedic-snehan-swedan-abhyanga.md) |
-| **Arogya-62** | प्रकरण ६२: आयुर्वेदिक ऋतुसंधी व पंचकर्म तयारी  शरीर शुद्धीचे नियम (Arogya-62) | [धडा वाचा](./62-ayurvedic-rutusandhi-panchakarma.md) |
-| **Arogya-63** | आयुर्वेदिक स्त्री-पुरुष प्रजनन व वाजीकरण शास्त्र  संतती व ओज संरक्षण (Reproductive Health  Vajikarana) | [धडा वाचा](./63-ayurvedic-vajikarana-prajanan.md) |
-| **Arogya-64** | आयुर्वेदिक नाडी व अष्टविध परीक्षा  संपूर्ण निदान शास्त्र (Ashtavidha Pariksha  Clinical Case Studies) | [धडा वाचा](./64-ayurvedic-ashtavidha-pariksha.md) |
-| **Arogya-65** | आयुर्वेदिक पथ्य-अपथ्य आणि विरुद्धाहार विज्ञान (Pathya-Apathya  Viruddhahara Science) | [धडा वाचा](./65-ayurvedic-pathya-viruddhahara.md) |
-| **Arogya-66** | प्रकरण ६६: आयुर्वेदिक स्त्रीरोग व प्रसूती विज्ञान  संपूर्ण संकलन (Arogya-66) | [धडा वाचा](./66-ayurvedic-strirog-prasuti.md) |
-| **Arogya-67** | प्रकरण ६७: आयुर्वेदिक लंघन व उपवास विज्ञान (Arogya-67) | [धडा वाचा](./67-ayurvedic-langhan-upavas.md) |
-| **Arogya-68** | प्रकरण ६८: आयुर्वेदिक षड्रस विज्ञान  सहा चवींचे शरीरावरील व दोषांवरील परिणाम (Arogya-68) | [धडा वाचा](./68-ayurvedic-shadrasa.md) |
-| **Arogya-69** | प्रकरण ६९: आयुर्वेदिक त्रिदोष व पंचमहाभूत विज्ञान  शरीर रचनेचा मूलभूत पाया (Arogya-69) | [धडा वाचा](./69-ayurvedic-tridosha-mahabhuta.md) |
-| **Arogya-70** | प्रकरण ७०: आयुर्वेदिक अग्नि व कोष्ठ परीक्षण  पचनशक्ती आणि आतड्यांचे प्रकार (Arogya-70) | [धडा वाचा](./70-ayurvedic-agni-koshtha.md) |
-| **Arogya-71** | आयुर्वेदिक आम दोष व स्रोतोदुष्टी विज्ञान  शरीरातील सूक्ष्म वाहिन्यांचे शुद्धीकरण (Ama Dosha  Srotodushti) | [धडा वाचा](./71-ayurvedic-ama-srotodushti.md) |
-| **Arogya-72** | प्रकरण ७२: आयुर्वेदिक ऋतू व प्रकृतीनुसार मसाले विज्ञान  स्वयंपाकघरातील औषधी मसाले (Arogya-72) | [धडा वाचा](./72-ayurvedic-masale-vigyan.md) |
-| **Arogya-73** | प्रकरण ७३: आयुर्वेदिक तूप, तेल आणि स्नेह द्रव्य विज्ञान (Arogya-73) | [धडा वाचा](./73-ayurvedic-sneha-dravya.md) |
-| **Arogya-74** | प्रकरण ७४: आयुर्वेदिक दूध आणि ताक विज्ञान  दुग्धजन्य पदार्थांचे नियम (Arogya-74) | [धडा वाचा](./74-ayurvedic-dugdha-takra.md) |
-| **Arogya-75** | प्रकरण ७५: आयुर्वेदिक धान्य व कडधान्य विज्ञान  शूकधान्य आणि शमीधान्य शास्त्र (Arogya-75) | [धडा वाचा](./75-ayurvedic-dhanya-kaddhanya.md) |
-| **Arogya-76** | प्रकरण ७६: आयुर्वेदिक फळे व भाज्या विज्ञान  फलाहार आणि शाक वर्ग (Arogya-76) | [धडा वाचा](./76-ayurvedic-phale-bhajya.md) |
-| **Arogya-77** | आयुर्वेदिक जल आणि पेय विज्ञान (Water  Beverages Science) | [धडा वाचा](./77-ayurvedic-jal-peya-vigyan.md) |
-| **Arogya-78** | प्रकृतीनुसार आहार नियोजन (Prakriti-Based Diet) | [धडा वाचा](./78-ayurvedic-prakruti-ahar-niyojan.md) |
-| **Arogya-79** | अष्टविध आहार विधी विशेषायतन (Eight Rules of Eating) | [धडा वाचा](./79-ayurvedic-ashtavidha-ahar-vidhi.md) |
-| **Arogya-80** | मध, गूळ आणि साखर विज्ञान (Sweeteners Science - इक्षुवर्ग व मधुवर्ग) | [धडा वाचा](./80-ayurvedic-madhu-gud-sharkara-vigyan.md) |
-| **Arogya-81** | पोटाचा घेर, लठ्ठपणा आणि चयापचय विकार ओळखणे (Central Obesity  Metabolic Syndrome) | [धडा वाचा](./81-potacha-gher-latthapana.md) |
-| **Arogya-82** | थायरॉईड ग्रंथी व संप्रेरक असंतुलन ओळखणे (Thyroid  Hormonal Balance) | [धडा वाचा](./82-thyroid-samprek-asantulan.md) |
-| **Arogya-83** | यकृत (लिव्हर) आणि पित्ताशयाचे आरोग्य ओळखणे (Liver  Gallbladder Health) | [धडा वाचा](./83-yakrut-pittashay-arogya.md) |
-| **Arogya-84** | मूत्रपिंड (किडनी) आणि शरीरातील पाण्याचे संतुलन ओळखणे (Kidney Health  Fluid Balance) | [धडा वाचा](./84-mutrapinda-pani-santulan.md) |
-| **Arogya-85** | जीवनसत्त्वे आणि क्षारांची कमतरता ओळखणे (Vitamin  Mineral Deficiencies) | [धडा वाचा](./85-jivansatve-kshar-kamtarata.md) |
-| **Arogya-86** | रोगप्रतिकारक शक्ती आणि वारंवार होणारे संसर्ग ओळखणे (Immunity  Recurrent Infections) | [धडा वाचा](./86-rogpratikarak-shakti-sansarga.md) |
-| **Arogya-87** | सूज (इन्फ्लेमेशन) आणि दीर्घकालीन वेदनांचे शास्त्र ओळखणे (Chronic Inflammation  Pain Science) | [धडा वाचा](./87-suj-dirghakalin-vedana.md) |
-| **Arogya-88** | श्वसनक्षमता, फुफ्फुसांची ताकद आणि प्राणवायू पातळी ओळखणे (Lung Capacity  Oxygenation) | [धडा वाचा](./88-shwasankshamata-pranvayu-patali.md) |
-| **Arogya-89** | स्नायूंची ताकद, हाडांची घनता आणि शरीराचा तोल ओळखणे (Muscle Strength, Bone Density  Balance) | [धडा वाचा](./89-snayunchi-takad-hadanchi-ghanata.md) |
-| **Arogya-90** | संवेदना, नसांची ताकद आणि मेंदूची कार्यक्षमता ओळखणे (Sensory Health, Nerve Strength  Cognitive Function) | [धडा वाचा](./90-samvedana-nasanchi-takad-mendu.md) |
-| **Arogya-91** | स्वच्छता, निर्जंतुकीकरण आणि साथीच्या आजारांचे व्यवस्थापन (Hygiene, Disinfection  Epidemic Management) | [धडा वाचा](./91-swachhata-nirjantukikaran-sathiche-ajar.md) |
-| **Arogya-92** | पाण्याचे शुद्धीकरण आणि जलजन्य आजारांपासून संरक्षण (Water Purification  Protection from Waterborne Diseases) | [धडा वाचा](./92-pani-shuddhikaran-jaljanya-ajar.md) |
-| **Arogya-93** | ग्रामीण व शहरी आपत्कालीन प्रथमोपचार संच (Home First-Aid Kit  Emergency Preparedness) | [धडा वाचा](./93-apatkalin-prathamopchar-sanch.md) |
-| **Arogya-94** | मानसिक आजारांची प्राथमिक लक्षणे आणि समुपदेशन साक्षरता (Early Signs of Mental Illness  Counseling Literacy) | [धडा वाचा](./94-mansik-ajar-lakshane-samupadeshan (1).md) |
-| **Arogya-94** | मानसिक आजारांची प्राथमिक लक्षणे आणि समुपदेशन साक्षरता (Primary Signs of Mental Illness  Counseling Literacy) | [धडा वाचा](./94-mansik-ajar-lakshane-samupadeshan.md) |
-| **Arogya-95** | कुपोषण, रक्तक्षय आणि वाढीचे टप्पे ओळखणे (Malnutrition, Anemia  Growth Milestones) | [धडा वाचा](./95-kuposhan-raktakshay-vadhiche-tappe.md) |
-| **Arogya-96** | व्यावसायिक आरोग्य आणि कामाच्या ठिकाणचे आजार (Occupational Health  Ergonomics) | [धडा वाचा](./96-vyavsayik-arogya-kamachya-thikanche-ajar.md) |
-| **Arogya-97** | लसीकरण आणि प्रतिबंधात्मक आरोग्य तपासण्यांचे वेळापत्रक (Vaccination  Preventive Health Checkups) | [धडा वाचा](./97-lasikaran-pratibandhatmak-tapasnya.md) |
-| **Arogya-98** | घरगुती औषधी वनस्पतींची लागवड आणि जतन (Home Medicinal Garden  Preservation) | [धडा वाचा](./98-gharguti-aushadhi-vanaspati-lagvad.md) |
-| **Arogya-99** | रुग्णाची शुश्रूषा आणि अंथरुणाला खिळलेल्या व्यक्तींची काळजी (Home Nursing  Bedridden Patient Care) | [धडा वाचा](./99-rugnachi-shushrusha-kalji.md) |
-| **Arogya-100** | संपूर्ण आरोग्य साक्षरता महाकोश  आजीवन निरोगी राहण्याची गुरुकिल्ली (Complete Health Literacy Compendium  Key to Lifelong Wellness) | [धडा वाचा](./100-sampurna-arogya-saksharta-mahakosh.md) |
+| **शरीराचे बाह्य संकेत ओळखणे (दर्शन परीक्षा - Visual Observation)** | कोणतेही महागडे मशीन, लॅब टेस्ट किंवा रक्त तपासणी करण्यापूर्वी केवळ आपल्या डोळ्यांनी जीभ, डोळे, नखे आणि त्वचा... | [Arogya-01](./01-darshan-pariksha.md) |
+| **नाडी, श्वास आणि शरीराचे तापमान तपासणी (Vitals Examination)** | थर्मामीटर, बीपी मशिन किंवा स्टेथोस्कोप यांसारखे कोणतेही उपकरण नसताना केवळ हाताचा स्पर्श आणि निरीक्षणाने शर... | [Arogya-02](./02-nadi-shwas.md) |
+| **पचनसंस्था आणि पोटाचे आरोग्य (Digestive Health  Abdominal Observation)** | आयुर्वेद आणि आधुनिक वैद्यकशास्त्रानुसार ८०% आजारांचे मूळ पोटाच्या बिघाडात असते. कोणतेही स्कॅन किंवा सोनोग्राफी... | [Arogya-03](./03-pachan-sanstha.md) |
+| **ताप आणि संसर्गाचे विज्ञान (Fever  Infections)** | ताप हा स्वतः एक आजार नसून, शरीरात शिरलेल्या विषाणू (Virus) किंवा जिवाणूंशी (Bacteria) लढण्यासाठी शरीराने उभारल... | [Arogya-04](./04-taap-sansarga.md) |
+| **प्रकृती परीक्षण (वात, पित्त, कफ ओळखणे - Body Constitution)** | प्रत्येक माणसाचे शरीर वेगळे असते; एकाच प्रकारचा आहार किंवा हवामान एका व्यक्तीला मानवते तर दुसऱ्याला त्रासदायक ... | [Arogya-05](./05-prakruti-parikshan.md) |
+| **हृदय, रक्तदाब आणि रक्ताभिसरण संकेत (Heart  Circulation Signs)** | हृदय हे शरीराचे मुख्य पंपिंग स्टेशन आहे. बीपी मशिन किंवा ईसीजी (ECG) करण्यापूर्वी शरीरातील रक्ताभिसरणाचे संक... | [Arogya-06](./06-hriday-raktabhisaran.md) |
+| **मज्जासंस्था, झोप आणि मानसिक ताण ओळखणे (Nervous System  Mental Health)** | मेंदू आणि मज्जासंस्था (Nervous System) संपूर्ण शरीराचे नियंत्रण करतात. अनेकदा कोणताही मोठा शारीरिक आजार नसताना... | [Arogya-07](./07-mansik-arogya.md) |
+| **गंभीर धोक्याची चिन्हे (Emergency Red Flags)** | सामान्य आजार आणि जीवघेणी आणीबाणी (Medical Emergency) यातील फरक वेळीच ओळखता येणे हा प्रत्येक व्यक्तीसाठी जीवनरक... | [Arogya-08](./08-red-flags.md) |
+| **घरगुती प्रथमोपचार आणि तात्काळ काळजी (First Aid)** | अपघात, भाजणे, कापणे, चक्कर येणे किंवा विषारी प्राणी चावल्यानंतर रुग्णालयात पोहोचेपर्यंतच्या मधल्या काळात योग... | [Arogya-09](./09-first-aid.md) |
+| **निरोगी जीवनशैली आणि दिनचर्या (Preventive Care  Daily Routine)** | 'उपचारापेक्षा प्रतिबंध केव्हाही चांगला' (Prevention is better than cure) हे वैद्यकशास्त्राचे सुवर्णतत्त्व आहे.... | [Arogya-10](./10-dincharya.md) |
+| **नाडी परीक्षेचे सखोल शास्त्र (Deep-Dive Pulse Examination)** | नाडी परीक्षा (Pulse Examination) ही कोणत्याही यंत्राशिवाय शरीराच्या आतील हालचाली, रक्ताभिसरण (Blood Circulatio... | [Arogya-11](./11-deep-nadi-pariksha.md) |
+| **श्वसनसंस्था आणि खोकल्याचे विज्ञान (Respiratory System  Science of Cough)** | श्वसनसंस्था (Respiratory System) ही शरीरातील प्रत्येक पेशीला जिवंत राहण्यासाठी आवश्यक असणारा प्राणवायू (Oxygen... | [Arogya-12](./12-shwasan-sanstha.md) |
+| **मूत्रसंस्था व लघवी परीक्षण (Urinary System  Urine Examination)** | मूत्रसंस्था (Urinary System) आणि मूत्रपिंड (Kidneys) हे शरीरातील रक्ताचे शुद्धीकरण करणारे मुख्य फिल्टर आहेत. श... | [Arogya-13](./13-mutra-pariksha.md) |
+| **अस्थी, स्नायू आणि सांधेदुखीचे प्रकार (Bones, Muscles  Joint Pain)** | हाडे (Bones), स्नायू (Muscles), अस्थिबंध (Ligaments) आणि सांधे (Joints) हे शरीराचा सांगाडा आणि हालचाल टिकवून ठ... | [Arogya-14](./14-sandhe-asthi.md) |
+| **त्वचा व केसांचे विकार (Skin  Hair Disorders - Rashes, Itching  Internal Causes)** | त्वचा हा मानवी शरीराचा सर्वात मोठा बाह्य अवयव (Largest Organ) असून, तो केवळ शरीराचे रक्षण करत नाही तर शरीराच्य... | [Arogya-15](./15-twacha-vikar.md) |
+| **बालरोग व लहान मुलांचे आरोग्य संकेत (Pediatrics)** | लहान मुले (विशेषतः नवजात बालके आणि ३ वर्षांखालील मुले) स्वतःला नेमके कुठे दुखत आहे किंवा काय त्रास होत आहे, हे... | [Arogya-16](./16-balrog-sanket.md) |
+| **स्त्री आरोग्य आणि मासिक पाळीचे विज्ञान (Womens Health)** | स्त्रियांच्या शरीरात वयाच्या वेगवेगळ्या टप्प्यांवर (पौगंडावस्था, प्रजनन काळ, गर्भधारणा आणि रजोनिवृत्ती) अंतःस्... | [Arogya-17](./17-stri-arogya.md) |
+| **वृद्धांची काळजी व वयोमानानुसार होणारे बदल (Geriatrics  Elderly Care)** | वयाच्या ६० वर्षांनंतर शरीराची झीज होण्याची प्रक्रिया नैसर्गिकरीत्या वाढते आणि रोगप्रतिकारशक्ती (Immunity) काही... | [Arogya-18](./18-vruddha-kalji.md) |
+| **डोळ्यांचे आरोग्य आणि दृष्टी परीक्षण (Ophthalmology)** | डोळे हे केवळ बाह्य जग पाहण्याचे साधन नसून, ते शरीरातील अंतर्गत आरोग्याचा आरसा आहेत. या प्रकरणाचा मुख्य उद्देश ... | [Arogya-19](./19-netra-arogya.md) |
+| **कान, नाक आणि घसा विज्ञान (ENT Health)** | कान, नाक आणि घसा हे तिन्ही अवयव आतून एकाच नळीने (Eustachian Tube व श्वसनमार्ग) एकमेकांशी जोडलेले असतात. त्यामु... | [Arogya-20](./20-karna-nasa-kantha.md) |
+| **दात, हिरड्या आणि मुख आरोग्य (Oral  Dental Health)** | आपले तोंड हे संपूर्ण शरीराच्या आरोग्याचे प्रवेशद्वार (Gateway to Overall Health) आणि पचनसंस्थेचा आरसा मानले जा... | [Arogya-21](./21-danta-mukh-arogya.md) |
+| **अंतःस्रावी ग्रंथी व संप्रेरके (Endocrine  Hormones)** | आपल्या शरीरातील वाढ, चयापचय (Metabolism), ऊर्जा, झोप आणि मनःस्थिती यांवर नियंत्रण ठेवण्याचे काम अंतःस्रावी ग्र... | [Arogya-22](./22-antah-stravi-granthi.md) |
+| **घरगुती आयुर्वेदिक औषधे आणि वनस्पती शास्त्र (Home Remedies  Herbs)** | आपल्या स्वयंपाकघरात आणि परसबागेत असणाऱ्या सुंठ, हळद, तुळस, आवळा, त्रिफळा आणि ओवा यांसारख्या वनस्पतींमध्ये प्रच... | [Arogya-23](./23-ayurvedic-aushadhi.md) |
+| **विषबाधा, सर्पदंश आणि पर्यावरणीय आणीबाणी (Toxicology  Environmental Emergencies)** | अन्न विषबाधा (Food Poisoning), साप किंवा विंचवाचा दंश (Snake & Scorpion Bite), कीटकनाशकांचा संपर्क (Pesticide ... | [Arogya-24](./24-apghat-vishbadha.md) |
+| **संतुलित आहार आणि पोषणशास्त्र (Nutrition  Dietetics)** | आपले शरीर हे आपण खात असलेल्या अन्नातूनच बनते. महागड्या रक्त तपासण्या न करताही शरीरात कोणत्या जीवनसत्त्वाची (Vi... | [Arogya-25](./25-aahar-poshan.md) |
+| **सामान्य रक्त व लघवी तपासणी अहवाल समजून घेणे (Understanding Lab Reports)** | अनेकदा डॉक्टर रक्त किंवा लघवीच्या तपासण्या (Pathology Lab Tests) करायला सांगतात, पण अहवाल (Report) हातात आल्या... | [Arogya-26](./26-lab-reports.md) |
+| **मानसिक आरोग्य प्रथमोपचार आणि ताण व्यवस्थापन (Psychological First Aid  Stress Management)** | शारीरिक आजारांप्रमाणेच मानसिक ताण, तीव्र चिंता (Anxiety) आणि भावनिक आघात हे देखील आपल्या आरोग्यावर खोल परिणाम ... | [Arogya-27](./27-mansik-prathmopchar.md) |
+| **प्राणायाम, श्वसन व्यायाम आणि शारीरिक हालचाल (Therapeutic Movement  Breathwork)** | आधुनिक बैठी जीवनशैली, तासन्तास संगणकासमोर बसणे आणि उथळ श्वसनामुळे (Shallow Breathing) शरीरातील फुफ्फुसांची क्ष... | [Arogya-28](./28-vyayam-shwasan.md) |
+| **औषधांचा सुरक्षित वापर आणि साठवणूक (Medication Safety  Rational Use)** | आपल्या देशात कोणतीही वैद्यकीय तपासणी न करता परस्पर औषधे घेणे (Self Medication), जुन्या प्रिस्क्रिप्शनवर वारंवा... | [Arogya-29](./29-aushadh-suraksha.md) |
+| **संपूर्ण शरीराची वार्षिक स्व-तपासणी मार्गदर्शिका (Annual Self-Checkup Master Guide)** | आपण आपल्या वाहनाची किंवा घराची नियमित देखभाल करतो, परंतु आपल्या शरीराकडे केवळ गंभीर आजार झाल्यावरच लक्ष देतो. ... | [Arogya-30](./30-samagra-tapasani.md) |
+| **पचनाचे आयुर्वेदिक आजार  अजीर्ण, आम्लपित्त आणि मलावरोध (Ayurvedic Digestive Disorders)** | आयुर्वेदाच्या मूलभूत सिद्धांतानुसार "सर्वे रोगाः अपि मंदाग्नौ" म्हणजेच पोटातील पचनशक्ती (जठराग्नी) मंदावणे... | [Arogya-31](./31-ayurvedic-pachan-vyadhi.md) |
+| **ताप व संसर्गजन्य आजार  ज्वर, प्रतिश्याय (सर्दी) आणि कास (खोकला)** | आयुर्वेदात तापाला 'ज्वर' (Fever) असे म्हटले असून, त्याला सर्व रोगांचा राजा (सर्वरोगराट्) मानले गेले आहे; क... | [Arogya-32](./32-ayurvedic-jwar-sansarga.md) |
+| **हाडे व सांध्यांचे आयुर्वेदिक आजार  संधिवात, आमवात आणि गृध्रसी (Ayurvedic Joint  Bone Disorders)** | आयुर्वेदानुसार हाडे (अस्थी) हे वात दोषाचे मुख्य स्थान आहे. वयोमानानुसार शरीरात वाढणारा कोरडेपणा (वात प्रकोप), ... | [Arogya-33](./33-ayurvedic-sandhivata.md) |
+| **त्वचेचे आयुर्वेदिक विकार  कंडू (खाज), शीतपित्त, तारुण्यपिटिका आणि इसब (Ayurvedic Skin Disorders)** | आयुर्वेदानुसार त्वचा (Skin) ही केवळ शरीराचे बाह्य आवरण नसून ती रक्त धातू (Blood Tissue) आणि भ्राजक पित्त... | [Arogya-34](./34-ayurvedic-twacha-vyadhi.md) |
+| **चयापचयाचे आयुर्वेदिक आजार  प्रमेह (मधुमेह) आणि स्थौल्य (लठ्ठपणा) (Metabolic Disorders)** | आयुर्वेदामध्ये प्रमेह (मधुमेह / Diabetes Mellitus) आणि स्थौल्य (लठ्ठपणा / Obesity) हे दोन्ही आजार प्रा... | [Arogya-35](./35-ayurvedic-prameha-sthaulya.md) |
+| **हृदय व रक्ताचे विकार  उच्च रक्तदाब, पांडुरोग आणि रक्ताभिसरण (Cardiovascular  Blood Disorders)** | आयुर्वेदानुसार हृदय हे प्राण, मन आणि ओज यांचे मुख्य स्थान आहे, तर रस आणि रक्त धातू संपूर्ण शरीराला पोषण व प्रा... | [Arogya-36](./36-ayurvedic-hriday-raktachap.md) |
+| **डोक्याचे व मज्जासंस्थेचे आजार  अर्धशिशी, निद्रानाश आणि भ्रम (Headache, Insomnia  Vertigo)** | आधुनिक धावपळीच्या जीवनशैलीत डोकेदुखी (Headache), अर्धशिशी (Migraine), अपुरी झोप किंवा निद्रानाश (Insomnia) आणि... | [Arogya-37](./37-ayurvedic-shirorog.md) |
+| **मूत्रसंस्थेचे आयुर्वेदिक आजार  मूत्रकृच्छ्र (लघवीस जळजळ) आणि अश्मरी (मुतखडा / Kidney Stones)** | आयुर्वेदात मूत्रसंस्थेच्या (Urinary System) कार्याला शरीरातील द्रवरूप कचरा आणि अतिरिक्त उष्णता बाहेर टाकण्याची... | [Arogya-38](./38-ayurvedic-mutra-ashmari.md) |
+| **स्त्रीरोग चिकित्सा  कष्टार्तव, श्वेतप्रदर आणि रजोनिवृत्ती (Ayurvedic Gynecology)** | आयुर्वेदात स्त्री आरोग्याचा विचार करताना 'अपान वायू' (Apana Vata खालच्या ओटीपोटातील हालचाली नियंत्रित करणा... | [Arogya-39](./39-ayurvedic-stri-vyadhi.md) |
+| **शरीर शुद्धी आणि रोगप्रतिकारक शक्ती  घरगुती पंचकर्म तत्त्वे आणि रसायन चिकित्सा (Body Detoxification, Home Panchakarma Principles  Rasayana Therapy)** | आयुर्वेदानुसार ज्याप्रमाणे कळकटलेल्या कापडावर कोणताही रंग व्यवस्थित चढत नाही, त्याचप्रमाणे ज्या शरीरात जुने सा... | [Arogya-40](./40-ayurvedic-panchakarma-rasayan.md) |
+| **गर्भिणी परिचर्या (गरोदरपणातील आयुर्वेदिक काळजी व आहार)** | गरोदरपण (Pregnancy) हा स्त्रीच्या आयुष्यातील अत्यंत नाजूक, महत्त्वाचा आणि सर्जनशील काळ असतो. आयुर्वेदाने या का... | [Arogya-41](./41-ayurvedic-garbhini-paricharya.md) |
+| **सूतिका परिचर्या  बाळंतपणानंतरची आयुर्वेदिक काळजी व आहार (Postnatal Care)** | बाळंतपणानंतरच्या (Postpartum Period) पहिल्या ४५ दिवसांना (दीड महिना) आयुर्वेदात 'सूतिका काल' असे म्हणत... | [Arogya-42](./42-ayurvedic-sutika-paricharya.md) |
+| **ऋतुचर्या विज्ञान  सहा ऋतूंनुसार बदलणारा आयुर्वेदिक आहार व विहार (Seasonal Regimen)** | निसर्गातील हवामान, तापमान आणि आर्द्रता दर दोन महिन्यांनी बदलत असते. या बदलांचा थेट परिणाम आपल्या शरीरातील वा... | [Arogya-43](./43-ayurvedic-rutucharya.md) |
+| **बालरोग आयुर्वेद व कौमारभृत्य विज्ञान (Ayurvedic Pediatrics  Child Care)** | आयुर्वेदाच्या आठ प्रमुख अंगांपैकी 'कौमारभृत्य' (Kaumarbhritya) हे लहान मुलांचे संगोपन, पोषण आणि त्यांच्या ... | [Arogya-44](./44-ayurvedic-kaumarbhritya.md) |
+| **आयुर्वेदिक दिनचर्या व सद्वृत्त विज्ञान (Ayurvedic Daily Routine  Ethical Conduct)** | आधुनिक जीवनशैलीतील अनियमित झोप, चुकीच्या खाण्याच्या वेळा आणि वाढता मानसिक ताण यांमुळे अनेक दीर्घकालीन आजार निर... | [Arogya-45](./45-ayurvedic-dincharya-sadvritta.md) |
+| **आयुर्वेदिक वृद्धावस्था काळजी  जरा चिकित्सा (Geriatric Care  Rasayana)** | वयाच्या साठ वर्षांनंतर शरीरात स्वाभाविकपणे वात दोषाचे प्राबल्य वाढते, ज्यामुळे हाडे कमकुवत होणे (अस्थिक्षय... | [Arogya-46](./46-ayurvedic-jara-chikitsa.md) |
+| **आयुर्वेदिक डोळे व कान आरोग्य  शालाक्य तंत्र (ENT  Eye Care)** | आयुर्वेदाच्या आठ प्रमुख अंगांपैकी 'शालाक्य तंत्र' (Shalakya Tantra) हे गळ्याच्या वरील अवयवांचे म्हणजेच ड... | [Arogya-47](./47-ayurvedic-shalakya-tantra.md) |
+| **आयुर्वेदिक आहार विधी व पाकशास्त्र (Ayurvedic Dietetics  Culinary Science)** | आयुर्वेदात आहाराला केवळ पोट भरण्याचे साधन मानले नसून त्याला 'महाभैषज्य' (सर्वात मोठे औषध) म्हटले आहे. अनेक... | [Arogya-48](./48-ayurvedic-aahar-vidhi.md) |
+| **आयुर्वेदिक मर्म चिकित्सा व ॲक्युप्रेशर (Ayurvedic Marma Therapy  Acupressure)** | आयुर्वेदात शरीरावरील अशा १०७ अतिसंवेदनशील आणि महत्त्वाच्या बिंदूंना 'मर्म' (Vital Energy Points) म्हटले आह... | [Arogya-49](./49-ayurvedic-marma-chikitsa.md) |
+| **आयुर्वेदिक मानसिक स्वास्थ्य व सत्त्वावजय चिकित्सा (Ayurvedic Mental Health  Psychotherapy)** | आयुर्वेदात शरीर आणि मन हे एकाच नाण्याच्या दोन बाजू मानले गेले आहेत. मानसिक ताण (Stress), चिंता (Anxiety), राग ... | [Arogya-50](./50-ayurvedic-sattvavajaya-chikitsa.md) |
+| **आयुर्वेदिक प्रथमोपचार व आणीबाणी  अगद तंत्र (Ayurvedic First Aid  Agada Tantra)** | आयुर्वेदाच्या अष्टांग शाखांपैकी अगद तंत्र (Toxicology & Emergency Care) ही एक अत्यंत महत्त्वाची शाखा आहे. ... | [Arogya-51](./51-ayurvedic-agada-tantra.md) |
+| **आयुर्वेदिक सौंदर्य व केश संरक्षण  त्वचा व केसांची नैसर्गिक काळजी (Ayurvedic Skin  Hair Care)** | आयुर्वेदानुसार सौंदर्य हे केवळ बाह्य प्रसाधनांनी मिळणारी गोष्ट नसून ते शरीराच्या आतील शुद्ध रक्ताचे, संतुलित प... | [Arogya-52](./52-ayurvedic-saundarya-kesh.md) |
+| **आयुर्वेदिक व्यायाम व बलवर्धन  व्यायाम विज्ञान (Ayurvedic Exercise  Strength Science)** | आयुर्वेदात 'व्यायाम' हा केवळ स्नायू बनवण्याचा किंवा वजन कमी करण्याचा मार्ग नसून, शरीरातील जठराग्नी प्रदीप्त कर... | [Arogya-53](./53-ayurvedic-vyayam-balvardhan.md) |
+| **आयुर्वेदिक निद्रा व स्वप्न विज्ञान (निद्राशास्त्र) (Ayurvedic Sleep  Dream Science)** | आयुर्वेदाने मानवी आरोग्याचे तीन मुख्य आधारस्तंभ सांगितले आहेत – आहार (Food), निद्रा (Sleep) आणि ब्रह्मचर्य (... | [Arogya-54](./54-ayurvedic-nidra-shastra.md) |
+| **आयुर्वेदिक व्यसनमुक्ती व तंबाखू-मद्य त्यागाचे शास्त्र (Ayurvedic De-addiction Science)** | तंबाखू, गुटखा, सिगारेट, मद्य (Alcohol) आणि अतिप्रमाणात चहा कॉफीचे सेवन हे शरीरातील 'ओज' (Immunity & Vitality... | [Arogya-55](./55-ayurvedic-vyasanmukti.md) |
+| **आयुर्वेदिक प्राणायाम व नाडीशुद्धी विज्ञान (Ayurvedic Pranayama  Nadi Shuddhi Science)** | आयुर्वेद आणि योगशास्त्रानुसार 'प्राण' म्हणजे केवळ हवा (Oxygen) नसून, शरीरातील सर्व अवयव, नाड्या आणि मनाला ... | [Arogya-56](./56-ayurvedic-pranayama-nadishuddhi.md) |
+| **प्रकरण ५७: आयुर्वेदिक जलचिकित्सा  उषःपान आणि पाणी पिण्याचे शास्त्र (Arogya-57)** | पाणी हे जीवन असले तरी आयुर्वेदानुसार पाणी चुकीच्या वेळी, चुकीच्या प्रमाणात किंवा चुकीच्या तापमानाचे प्यायल्यास... | [Arogya-57](./57-ayurvedic-jalachikitsa.md) |
+| **प्रकरण ५८: आयुर्वेदिक रसायन व ओजवर्धन विज्ञान  रोगप्रतिकारक शक्ती (Arogya-58)** | आयुर्वेदानुसार 'ओज' (Vitality / Immunity) म्हणजे शरीरातील सर्व सात धातूंचे (रस, रक्त, मांस, मेद, अस्थी, मज्जा,... | [Arogya-58](./58-ayurvedic-rasayan-ojovardhan.md) |
+| **प्रकरण ५९: आयुर्वेदिक पंचेंद्रिय संरक्षण व ज्ञानेंद्रिय विज्ञान (Arogya-59)** | डोळे, कान, नाक, जीभ आणि त्वचा ही पाच ज्ञानेंद्रिये (Five Sense Organs) आपल्या शरीराला बाह्य जगाशी जोडणारी मुख्... | [Arogya-59](./59-ayurvedic-panchendriya-rakshan.md) |
+| **आयुर्वेदिक धातु पोषण व सप्तधातू विज्ञान (Saptadhatu Nutrition  Tissue Science)** | आपण जे अन्न खातो, त्याचे पचन होऊन त्यातून शरीराचे सात मूलभूत घटक म्हणजेच सप्तधातू (Seven Body Tissues) तया... | [Arogya-60](./60-ayurvedic-saptadhatu-poshan.md) |
+| **आयुर्वेदिक स्नेहन-स्वेदन व अभ्यंग शास्त्र (Oleation, Sudation  Abhyanga)** | आयुर्वेदामध्ये शरीराला आतून व बाहेरून मृदू, लवचिक आणि दोषमुक्त करण्यासाठी स्नेहन (Oleation) आणि स्वेदन (... | [Arogya-61](./61-ayurvedic-snehan-swedan-abhyanga.md) |
+| **प्रकरण ६२: आयुर्वेदिक ऋतुसंधी व पंचकर्म तयारी  शरीर शुद्धीचे नियम (Arogya-62)** | ऋतू बदलताना वातावरणात होणाऱ्या बदलांचा शरीरातील वात, पित्त आणि कफ या त्रिदोषांवर थेट परिणाम होतो. आयुर्वेदात म... | [Arogya-62](./62-ayurvedic-rutusandhi-panchakarma.md) |
+| **आयुर्वेदिक स्त्री-पुरुष प्रजनन व वाजीकरण शास्त्र  संतती व ओज संरक्षण (Reproductive Health  Vajikarana)** | आयुर्वेदातील 'अष्टांग आयुर्वेद' या आठ प्रमुख शाखांपैकी 'वाजीकरण तंत्र' (Vajikarana) ही अत्यंत महत्त्वाची श... | [Arogya-63](./63-ayurvedic-vajikarana-prajanan.md) |
+| **आयुर्वेदिक नाडी व अष्टविध परीक्षा  संपूर्ण निदान शास्त्र (Ashtavidha Pariksha  Clinical Case Studies)** | यंत्रांचा (उदा. रक्तचाचणी, एक्स रे किंवा स्कॅनिंग) शोध लागण्यापूर्वी प्राचीन भारतीय वैद्य केवळ स्वतःच्या सूक्ष... | [Arogya-64](./64-ayurvedic-ashtavidha-pariksha.md) |
+| **आयुर्वेदिक पथ्य-अपथ्य आणि विरुद्धाहार विज्ञान (Pathya-Apathya  Viruddhahara Science)** | आयुर्वेदात असे म्हटले आहे की, "पथ्ये सति गदार्तस्य किमौषधनिषेवणैः" — म्हणजेच जर रुग्ण योग्य पथ्य पाळत असेल, ... | [Arogya-65](./65-ayurvedic-pathya-viruddhahara.md) |
+| **प्रकरण ६६: आयुर्वेदिक स्त्रीरोग व प्रसूती विज्ञान  संपूर्ण संकलन (Arogya-66)** | स्त्रियांच्या शरीरात वयाच्या प्रत्येक टप्प्यावर (किशोरावस्था, प्रजनन काळ, गरोदरपण, बाळंतपण आणि रजोनिवृत्ती) मो... | [Arogya-66](./66-ayurvedic-strirog-prasuti.md) |
+| **प्रकरण ६७: आयुर्वेदिक लंघन व उपवास विज्ञान (Arogya-67)** | आधुनिक काळात 'इंटरमिटंट फास्टिंग' (Intermittent Fasting) आणि उपवासाचे विविध प्रकार प्रचलित आहेत; परंतु प्रत्ये... | [Arogya-67](./67-ayurvedic-langhan-upavas.md) |
+| **प्रकरण ६८: आयुर्वेदिक षड्रस विज्ञान  सहा चवींचे शरीरावरील व दोषांवरील परिणाम (Arogya-68)** | आयुर्वेदानुसार आपण जे अन्न खातो, त्यातील प्रत्येक चव (रस Taste) केवळ जिभेपुरती मर्यादित नसून ती शरीरातील वात... | [Arogya-68](./68-ayurvedic-shadrasa.md) |
+| **प्रकरण ६९: आयुर्वेदिक त्रिदोष व पंचमहाभूत विज्ञान  शरीर रचनेचा मूलभूत पाया (Arogya-69)** | आयुर्वेद शास्त्रानुसार संपूर्ण सृष्टी आणि मानवी शरीर हे पृथ्वी, आप (जल), तेज (अग्नी), वायू आणि आकाश या पाच महा... | [Arogya-69](./69-ayurvedic-tridosha-mahabhuta.md) |
+| **प्रकरण ७०: आयुर्वेदिक अग्नि व कोष्ठ परीक्षण  पचनशक्ती आणि आतड्यांचे प्रकार (Arogya-70)** | आयुर्वेदानुसार 'रोगाः सर्वेऽपि मन्देऽग्नौ' — म्हणजेच शरीरातील सर्व आजारांचे मूळ बिघडलेली पचनशक्ती (जठराग्न... | [Arogya-70](./70-ayurvedic-agni-koshtha.md) |
+| **आयुर्वेदिक आम दोष व स्रोतोदुष्टी विज्ञान  शरीरातील सूक्ष्म वाहिन्यांचे शुद्धीकरण (Ama Dosha  Srotodushti)** | आयुर्वेदामध्ये बहुतांश आजारांचे मूळ कारण 'आम' (Ama न पचलेला विषारी अन्नांश / Metabolic Toxins) आणि त्याम... | [Arogya-71](./71-ayurvedic-ama-srotodushti.md) |
+| **प्रकरण ७२: आयुर्वेदिक ऋतू व प्रकृतीनुसार मसाले विज्ञान  स्वयंपाकघरातील औषधी मसाले (Arogya-72)** | भारतीय स्वयंपाकघरातील मसाले (Spices) केवळ जेवणाला चव किंवा सुगंध देण्यासाठी नसतात, तर ते अत्यंत प्रभावी औषधी द... | [Arogya-72](./72-ayurvedic-masale-vigyan.md) |
+| **प्रकरण ७३: आयुर्वेदिक तूप, तेल आणि स्नेह द्रव्य विज्ञान (Arogya-73)** | आयुर्वेदात शरीराला आतून आणि बाहेरून वंगण (Lubrication), पोषण आणि ताकद देणाऱ्या पदार्थांना 'स्नेह द्रव्ये' ... | [Arogya-73](./73-ayurvedic-sneha-dravya.md) |
+| **प्रकरण ७४: आयुर्वेदिक दूध आणि ताक विज्ञान  दुग्धजन्य पदार्थांचे नियम (Arogya-74)** | भारतीय आहारसंस्कृतीत दूध, दही, ताक आणि लोणी यांना अमृतासमान मानले जाते. परंतु, आयुर्वेदानुसार दुग्धजन्य पदार्थ... | [Arogya-74](./74-ayurvedic-dugdha-takra.md) |
+| **प्रकरण ७५: आयुर्वेदिक धान्य व कडधान्य विज्ञान  शूकधान्य आणि शमीधान्य शास्त्र (Arogya-75)** | आपल्या रोजच्या जेवणाचा मुख्य आधार म्हणजे धान्ये (तांदूळ, गहू, ज्वारी, बाजरी, नाचणी) आणि कडधान्ये किंवा डाळी (म... | [Arogya-75](./75-ayurvedic-dhanya-kaddhanya.md) |
+| **प्रकरण ७६: आयुर्वेदिक फळे व भाज्या विज्ञान  फलाहार आणि शाक वर्ग (Arogya-76)** | रोजच्या जेवणात फळे आणि भाज्या आरोग्यासाठी उत्तम मानल्या जातात; परंतु आयुर्वेदानुसार कोणती भाजी कच्ची खावी, कोण... | [Arogya-76](./76-ayurvedic-phale-bhajya.md) |
+| **आयुर्वेदिक जल आणि पेय विज्ञान (Water  Beverages Science)** | पाणी हे जीवन आहे, पण आयुर्वेदानुसार पाणी कधी, कसे आणि कोणत्या स्वरूपात प्यावे याला अनन्यसाधारण महत्त्व आहे. चु... | [Arogya-77](./77-ayurvedic-jal-peya-vigyan.md) |
+| **प्रकृतीनुसार आहार नियोजन (Prakriti-Based Diet)** | प्रत्येक व्यक्तीची शारीरिक रचना आणि पचनशक्ती वेगवेगळी असते, ज्याला आयुर्वेदात 'प्रकृती' (Constitution वात, प... | [Arogya-78](./78-ayurvedic-prakruti-ahar-niyojan.md) |
+| **अष्टविध आहार विधी विशेषायतन (Eight Rules of Eating)** | आपण केवळ काय खातो यापेक्षा ते अन्न कसे, कधी, कोठे आणि कोणत्या मनःस्थितीत खातो, यावर त्या अन्नाचे पचन आणि शरीरा... | [Arogya-79](./79-ayurvedic-ashtavidha-ahar-vidhi.md) |
+| **मध, गूळ आणि साखर विज्ञान (Sweeteners Science - इक्षुवर्ग व मधुवर्ग)** | दैनंदिन आहारात गोड चवीसाठी आपण मध (Honey), गूळ (Jaggery), खडीसाखर (Rock Sugar) आणि पांढरी साखर (Refined Sugar)... | [Arogya-80](./80-ayurvedic-madhu-gud-sharkara-vigyan.md) |
+| **पोटाचा घेर, लठ्ठपणा आणि चयापचय विकार ओळखणे (Central Obesity  Metabolic Syndrome)** | आजच्या बैठ्या जीवनशैलीमुळे वजन वाढणे आणि विशेषतः पोटाचा घेर वाढणे ही एक सामान्य पण गंभीर समस्या बनली आहे. केवळ... | [Arogya-81](./81-potacha-gher-latthapana.md) |
+| **थायरॉईड ग्रंथी व संप्रेरक असंतुलन ओळखणे (Thyroid  Hormonal Balance)** | आपल्या गळ्याच्या पुढच्या भागात फुलपाखराच्या आकाराची एक अत्यंत महत्त्वाची ग्रंथी असते, तिला 'थायरॉईड ग्रंथी' (T... | [Arogya-82](./82-thyroid-samprek-asantulan.md) |
+| **यकृत (लिव्हर) आणि पित्ताशयाचे आरोग्य ओळखणे (Liver  Gallbladder Health)** | यकृत (Liver) हा मानवी शरीरातील सर्वात मोठा आणि महत्त्वाचा अंतर्गत अवयव आहे. रक्तातील विषारी घटक बाहेर टाकणे, प... | [Arogya-83](./83-yakrut-pittashay-arogya.md) |
+| **मूत्रपिंड (किडनी) आणि शरीरातील पाण्याचे संतुलन ओळखणे (Kidney Health  Fluid Balance)** | मूत्रपिंड (Kidneys) हे आपल्या शरीरातील सर्वात महत्त्वाचे शुद्धीकरण यंत्र (Filtration System) आहे. दिवसभरात शरी... | [Arogya-84](./84-mutrapinda-pani-santulan.md) |
+| **जीवनसत्त्वे आणि क्षारांची कमतरता ओळखणे (Vitamin  Mineral Deficiencies)** | आपण रोज पोटभर जेवतो, तरीही अनेकदा शरीराला आवश्यक असणारी सूक्ष्म पोषक तत्त्वे (Micronutrients) – जसे की जीवनसत्... | [Arogya-85](./85-jivansatve-kshar-kamtarata.md) |
+| **रोगप्रतिकारक शक्ती आणि वारंवार होणारे संसर्ग ओळखणे (Immunity  Recurrent Infections)** | आपल्या शरीरात बाहेरून प्रवेश करणारे विषाणू (Viruses), जिवाणू (Bacteria) आणि बुरशी (Fungi) यांच्याशी लढण्यासाठी... | [Arogya-86](./86-rogpratikarak-shakti-sansarga.md) |
+| **सूज (इन्फ्लेमेशन) आणि दीर्घकालीन वेदनांचे शास्त्र ओळखणे (Chronic Inflammation  Pain Science)** | शरीराला जखम झाल्यावर किंवा संसर्ग झाल्यावर त्या भागाचे रक्षण करण्यासाठी व तो बरा करण्यासाठी शरीराने दिलेली नैस... | [Arogya-87](./87-suj-dirghakalin-vedana.md) |
+| **श्वसनक्षमता, फुफ्फुसांची ताकद आणि प्राणवायू पातळी ओळखणे (Lung Capacity  Oxygenation)** | फुफ्फुसे (Lungs) आणि श्वसनसंस्था हे शरीराच्या प्रत्येक पेशीला प्राणवायू (Oxygen) पुरवणारे मुख्य केंद्र आहे. प्... | [Arogya-88](./88-shwasankshamata-pranvayu-patali.md) |
+| **स्नायूंची ताकद, हाडांची घनता आणि शरीराचा तोल ओळखणे (Muscle Strength, Bone Density  Balance)** | वयाच्या पस्तीस चाळीस वर्षांनंतर आणि बैठी जीवनशैली असलेल्या व्यक्तींमध्ये हळूहळू स्नायूंची ताकद कमी होणे (Sarco... | [Arogya-89](./89-snayunchi-takad-hadanchi-ghanata.md) |
+| **संवेदना, नसांची ताकद आणि मेंदूची कार्यक्षमता ओळखणे (Sensory Health, Nerve Strength  Cognitive Function)** | आपल्या शरीरातील मेंदू आणि चेतासंस्था (Nervous System) शरीराच्या प्रत्येक अवयवाला संदेश पाठवण्याचे आणि संवेदना ... | [Arogya-90](./90-samvedana-nasanchi-takad-mendu.md) |
+| **स्वच्छता, निर्जंतुकीकरण आणि साथीच्या आजारांचे व्यवस्थापन (Hygiene, Disinfection  Epidemic Management)** | साथीचे आजार (Epidemics) हे प्रामुख्याने दूषित पाणी, अस्वच्छ हवा, अस्वच्छ हात आणि कीटकांच्या (उदा. डास, माशा) म... | [Arogya-91](./91-swachhata-nirjantukikaran-sathiche-ajar.md) |
+| **पाण्याचे शुद्धीकरण आणि जलजन्य आजारांपासून संरक्षण (Water Purification  Protection from Waterborne Diseases)** | पाणी हे जीवन असले तरी दूषित पाणी हे कॉलरा, टायफॉईड, कावीळ आणि अतिसार यांसारख्या गंभीर आजारांचे सर्वात मोठे कार... | [Arogya-92](./92-pani-shuddhikaran-jaljanya-ajar.md) |
+| **ग्रामीण व शहरी आपत्कालीन प्रथमोपचार संच (Home First-Aid Kit  Emergency Preparedness)** | अपघात, भाजणे, कापणे, किरकोळ जखमा किंवा अचानक उद्भवणारी शारीरिक अस्वस्थता कधीही आणि कोठेही होऊ शकते. रुग्णालयात... | [Arogya-93](./93-apatkalin-prathamopchar-sanch.md) |
+| **मानसिक आजारांची प्राथमिक लक्षणे आणि समुपदेशन साक्षरता (Early Signs of Mental Illness  Counseling Literacy)** | शारीरिक आजारांप्रमाणेच मेंदू आणि मनाचे आजारही कोणालाही होऊ शकतात; मात्र समाजातील गैरसमज आणि संकोचामुळे त्यांच्... | [Arogya-94](./94-mansik-ajar-lakshane-samupadeshan (1).md) |
+| **मानसिक आजारांची प्राथमिक लक्षणे आणि समुपदेशन साक्षरता (Primary Signs of Mental Illness  Counseling Literacy)** | शारीरिक आजारांप्रमाणेच मानसिक आजार (Mental Illnesses) देखील नैसर्गिक व उपचार करण्यायोग्य असतात, परंतु सामाजिक ... | [Arogya-94](./94-mansik-ajar-lakshane-samupadeshan.md) |
+| **कुपोषण, रक्तक्षय आणि वाढीचे टप्पे ओळखणे (Malnutrition, Anemia  Growth Milestones)** | कुपोषण (Malnutrition) आणि रक्तक्षय (Anemia) या दोन समस्या केवळ गरीब कुटुंबांपुरत्या मर्यादित नसून, चुकीच्या आह... | [Arogya-95](./95-kuposhan-raktakshay-vadhiche-tappe.md) |
+| **व्यावसायिक आरोग्य आणि कामाच्या ठिकाणचे आजार (Occupational Health  Ergonomics)** | आपण दिवसातील ८ ते १० तास काम करण्यात घालवतो—मग ते संगणकावर बसून काम करणे असो, शेतात राबणे असो, कारखान्यात यंत्... | [Arogya-96](./96-vyavsayik-arogya-kamachya-thikanche-ajar.md) |
+| **लसीकरण आणि प्रतिबंधात्मक आरोग्य तपासण्यांचे वेळापत्रक (Vaccination  Preventive Health Checkups)** | 'उपचारापेक्षा प्रतिबंध उत्तम' (Prevention is better than cure) हे आरोग्यशास्त्राचे मूलभूत तत्त्व आहे. लसीकरणाम... | [Arogya-97](./97-lasikaran-pratibandhatmak-tapasnya.md) |
+| **घरगुती औषधी वनस्पतींची लागवड आणि जतन (Home Medicinal Garden  Preservation)** | सर्दी, खोकला, अपचन, किरकोळ जखमा किंवा पोटाच्या तक्रारी यांसारख्या दैनंदिन आणि प्राथमिक आरोग्याच्या समस्यांसाठी... | [Arogya-98](./98-gharguti-aushadhi-vanaspati-lagvad.md) |
+| **रुग्णाची शुश्रूषा आणि अंथरुणाला खिळलेल्या व्यक्तींची काळजी (Home Nursing  Bedridden Patient Care)** | गंभीर आजार, शस्त्रक्रिया (Surgery), अर्धांगवायू (Paralysis) किंवा वार्धक्यामुळे अनेक रुग्णांना दीर्घकाळ अंथरुण... | [Arogya-99](./99-rugnachi-shushrusha-kalji.md) |
+| **संपूर्ण आरोग्य साक्षरता महाकोश  आजीवन निरोगी राहण्याची गुरुकिल्ली (Complete Health Literacy Compendium  Key to Lifelong Wellness)** | 'सर्वांसाठी मोफत आरोग्य साक्षरता' या १०० धड्यांच्या महाग्रंथाचा हा समारोपाचा आणि सर्वात महत्त्वाचा धडा आहे. ... | [Arogya-100](./100-sampurna-arogya-saksharta-mahakosh.md) |
