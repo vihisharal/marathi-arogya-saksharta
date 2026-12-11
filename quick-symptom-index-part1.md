@@ -99,8 +99,8 @@
 | **Arogya-91** | स्वच्छता, निर्जंतुकीकरण आणि साथीच्या आजारांचे व्यवस्थापन (Hygiene, Disinfection  Epidemic Management) | [धडा वाचा](./91-swachhata-nirjantukikaran-sathiche-ajar.md) |
 | **Arogya-92** | पाण्याचे शुद्धीकरण आणि जलजन्य आजारांपासून संरक्षण (Water Purification  Protection from Waterborne Diseases) | [धडा वाचा](./92-pani-shuddhikaran-jaljanya-ajar.md) |
 | **Arogya-93** | ग्रामीण व शहरी आपत्कालीन प्रथमोपचार संच (Home First-Aid Kit  Emergency Preparedness) | [धडा वाचा](./93-apatkalin-prathamopchar-sanch.md) |
-| **Arogya-94** | मानसिक आजारांची प्राथमिक लक्षणे आणि समुपदेशन साक्षरता (Primary Signs of Mental Illness  Counseling Literacy) | [धडा वाचा](./94-mansik-ajar-lakshane-samupadeshan.md) |
 | **Arogya-94** | मानसिक आजारांची प्राथमिक लक्षणे आणि समुपदेशन साक्षरता (Early Signs of Mental Illness  Counseling Literacy) | [धडा वाचा](./94-mansik-ajar-lakshane-samupadeshan (1).md) |
+| **Arogya-94** | मानसिक आजारांची प्राथमिक लक्षणे आणि समुपदेशन साक्षरता (Primary Signs of Mental Illness  Counseling Literacy) | [धडा वाचा](./94-mansik-ajar-lakshane-samupadeshan.md) |
 | **Arogya-95** | कुपोषण, रक्तक्षय आणि वाढीचे टप्पे ओळखणे (Malnutrition, Anemia  Growth Milestones) | [धडा वाचा](./95-kuposhan-raktakshay-vadhiche-tappe.md) |
 | **Arogya-96** | व्यावसायिक आरोग्य आणि कामाच्या ठिकाणचे आजार (Occupational Health  Ergonomics) | [धडा वाचा](./96-vyavsayik-arogya-kamachya-thikanche-ajar.md) |
 | **Arogya-97** | लसीकरण आणि प्रतिबंधात्मक आरोग्य तपासण्यांचे वेळापत्रक (Vaccination  Preventive Health Checkups) | [धडा वाचा](./97-lasikaran-pratibandhatmak-tapasnya.md) |
