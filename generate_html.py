@@ -3,10 +3,12 @@ import re
 import markdown
 import add_emojis
 import update_symptom_index
+import update_appendix_glossary
 
-# ०. सर्व .md फाईल्समध्ये इमोजी व तिन्ही इंडेक्स अद्ययावत करणे
+# ०. सर्व .md फाईल्समध्ये इमोजी, लक्षण शोधसूची आणि शब्दकोश स्वयंचलितपणे अद्ययावत करणे
 add_emojis.process_markdown_files()
 update_symptom_index.generate_quick_symptom_index()
+update_appendix_glossary.generate_appendix_glossary()
 
 def remove_emojis_for_pdf(text):
     emoji_pattern = re.compile(
@@ -177,19 +179,16 @@ part2_lessons.sort(key=lambda x: x[0])
 part1_sorted = [f[1] for f in part1_lessons]
 part2_sorted = [f[1] for f in part2_lessons]
 
-extra_docs = [
-    "appendix-vaidyakiy-shabdakosh.md",
-    "adhikrut-vaidyakiy-ayurvedic-sandarbha-sites.md"
-]
+ref_sites = ["adhikrut-vaidyakiy-ayurvedic-sandarbha-sites.md"]
 
-# १. पूर्ण पुस्तक (संपूर्ण इंडेक्ससह)
-full_files = ["README.md", "README2.md", "quick-symptom-index.md"] + extra_docs + part1_sorted + part2_sorted
+# १. पूर्ण पुस्तक (संपूर्ण इंडेक्स आणि संपूर्ण शब्दकोशासह)
+full_files = ["README.md", "README2.md", "quick-symptom-index.md", "appendix-vaidyakiy-shabdakosh.md"] + ref_sites + part1_sorted + part2_sorted
 build_html(full_files, "combined_full.html", default_index="auto")
 
-# २. भाग १ (केवळ भाग-१ च्या इंडेक्ससह - कोणतीही तुटलेली लिंक राहणार नाही)
-part1_files = ["README.md", "quick-symptom-index-part1.md"] + extra_docs + part1_sorted
+# २. भाग १ (केवळ भाग-१ चा इंडेक्स आणि भाग-१ चा शब्दकोश)
+part1_files = ["README.md", "quick-symptom-index-part1.md", "appendix-vaidyakiy-shabdakosh-part1.md"] + ref_sites + part1_sorted
 build_html(part1_files, "combined_part1.html", default_index="readme")
 
-# ३. भाग २ (केवळ भाग-२ च्या इंडेक्ससह - कोणतीही तुटलेली लिंक राहणार नाही)
-part2_files = ["README2.md", "quick-symptom-index-part2.md"] + part2_sorted
+# ३. भाग २ (केवळ भाग-२ चा इंडेक्स आणि भाग-२ चा शब्दकोश)
+part2_files = ["README2.md", "quick-symptom-index-part2.md", "appendix-vaidyakiy-shabdakosh-part2.md"] + ref_sites + part2_sorted
 build_html(part2_files, "combined_part2.html", default_index="readme2")
