@@ -4,12 +4,9 @@ import markdown
 import add_emojis
 import update_symptom_index
 
-# ०.५. quick-symptom-index.md स्वयंचलितपणे अद्ययावत करणे
-update_symptom_index.generate_quick_symptom_index()
-
-# ०. सर्व .md फाईल्समध्ये इमोजी अद्ययावत करणे (GitHub वर दिसण्यासाठी तसेच राहतील)
+# ०. सर्व .md फाईल्समध्ये इमोजी व तिन्ही इंडेक्स अद्ययावत करणे
 add_emojis.process_markdown_files()
-
+update_symptom_index.generate_quick_symptom_index()
 
 def remove_emojis_for_pdf(text):
     emoji_pattern = re.compile(
@@ -162,7 +159,6 @@ def build_html(file_list, output_html_name, default_index="readme"):
         out.write("".join(html_parts))
     print(f"✅ {output_html_name} तयार झाले ({total_files} फाईल्स).")
 
-# सर्व धडे शोधून भाग-१ (1-100) आणि भाग-२ (101+) मध्ये विभागणे
 part1_lessons = []
 part2_lessons = []
 
@@ -182,19 +178,18 @@ part1_sorted = [f[1] for f in part1_lessons]
 part2_sorted = [f[1] for f in part2_lessons]
 
 extra_docs = [
-    "quick-symptom-index.md",
     "appendix-vaidyakiy-shabdakosh.md",
     "adhikrut-vaidyakiy-ayurvedic-sandarbha-sites.md"
 ]
 
-# १. पूर्ण पुस्तक (Combined Full Book)
-full_files = ["README.md", "README2.md"] + extra_docs + part1_sorted + part2_sorted
+# १. पूर्ण पुस्तक (संपूर्ण इंडेक्ससह)
+full_files = ["README.md", "README2.md", "quick-symptom-index.md"] + extra_docs + part1_sorted + part2_sorted
 build_html(full_files, "combined_full.html", default_index="auto")
 
-# २. भाग १ (Part 1: धडे १ ते १००)
-part1_files = ["README.md"] + extra_docs + part1_sorted
+# २. भाग १ (केवळ भाग-१ च्या इंडेक्ससह - कोणतीही तुटलेली लिंक राहणार नाही)
+part1_files = ["README.md", "quick-symptom-index-part1.md"] + extra_docs + part1_sorted
 build_html(part1_files, "combined_part1.html", default_index="readme")
 
-# ३. भाग २ (Part 2: धडे १०१ ते २३०+)
-part2_files = ["README2.md"] + part2_sorted
+# ३. भाग २ (केवळ भाग-२ च्या इंडेक्ससह - कोणतीही तुटलेली लिंक राहणार नाही)
+part2_files = ["README2.md", "quick-symptom-index-part2.md"] + part2_sorted
 build_html(part2_files, "combined_part2.html", default_index="readme2")
