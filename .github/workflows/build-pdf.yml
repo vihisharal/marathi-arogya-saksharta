@@ -27,13 +27,13 @@ jobs:
 
       - name: Convert HTMLs to Compressed & Linearized PDFs
         run: |
-          weasyprint combined_full.html raw_full.pdf --optimize-size
+          weasyprint combined_full.html raw_full.pdf --optimize-images
           qpdf --linearize --object-streams=generate --recompress-flate raw_full.pdf Marathi_Arogya_Saksharta_Full.pdf
 
-          weasyprint combined_part1.html raw_part1.pdf --optimize-size
+          weasyprint combined_part1.html raw_part1.pdf --optimize-images
           qpdf --linearize --object-streams=generate --recompress-flate raw_part1.pdf Marathi_Arogya_Saksharta_Part1.pdf
 
-          weasyprint combined_part2.html raw_part2.pdf --optimize-size
+          weasyprint combined_part2.html raw_part2.pdf --optimize-images
           qpdf --linearize --object-streams=generate --recompress-flate raw_part2.pdf Marathi_Arogya_Saksharta_Part2.pdf
 
           rm -f raw_*.pdf combined_*.html
