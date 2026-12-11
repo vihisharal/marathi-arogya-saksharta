@@ -118,10 +118,8 @@ for idx, filename in enumerate(existing_files):
     with open(filename, 'r', encoding='utf-8') as file:
         text = file.read()
         
-        # १. **[मजकूर](link)** ला [मजकूर](link) करणे (CSS मध्ये a ला font-weight: bold दिले आहे)
         text = re.sub(r'\*\*\[([^\]]+)\]\(([^)]+)\)\*\*', r'[\1](\2)', text)
         
-        # २. लिंक्सचे रूपांतर #anchor मध्ये करणे
         text = re.sub(
             r'\((?:\./)?(?:https?://github\.com/[^)]+/)?([^)\s#]+\.md)(?:#[^)]+)?\)',
             convert_md_link_to_anchor,
@@ -131,7 +129,6 @@ for idx, filename in enumerate(existing_files):
         text = fix_markdown_formatting(text)
         html_body = markdown.markdown(text, extensions=['tables', 'nl2br', 'sane_lists'])
         
-        # ३. थेट पहिल्या <h1> टॅगला id जोडणे (पीडीएफ रीडरसाठी सर्वात वेगवान पद्धत)
         if '<h1' in html_body:
             html_body = re.sub(r'<h1([^>]*)>', rf'<h1 id="{anchor_id}"\1>', html_body, count=1)
         else:
