@@ -8,11 +8,10 @@ def extract_terms_from_lesson(filename, num):
     # पहिल्या # शीर्षकातून मुख्य संदर्भ नाव काढणे
     title_match = re.search(r'^#\s+(.+)$', content, re.MULTILINE)
     lesson_title = title_match.group(1).strip() if title_match else filename.replace('.md', '')
-    lesson_title = re.sub(r'[^\w\s\-\(\):,\./ऀ-ॿ]', '', lesson_title).strip()
+    lesson_title = re.sub(r'[^\w\s\-\(\):,\./\u0900-\u097F]', '', lesson_title).strip()
     
     # मजकुरातील "मराठी शब्द (English Term)" या स्वरूपातील पारिभाषिक शब्द शोधणे
-    # उदा. आम्लपित्त (Acidity), पांडुरोग (Anemia), गृध्रसी (Sciatica)
-    raw_matches = re.findall(r'([ऀ-ॿ\s\-\/]{2,40})\s*\(([A-Za-z][A-Za-z0-9\s\-\/\&'\.]{2,45})\)', content)
+    raw_matches = re.findall(r"([\u0900-\u097F\s\-\/]{2,40})\s*\(([A-Za-z][A-Za-z0-9\s\-\/\&'\.]{2,45})\)", content)
     
     terms = []
     seen = set()
@@ -22,7 +21,6 @@ def extract_terms_from_lesson(filename, num):
         m_term = re.sub(r'\s+', ' ', marathi_raw).strip(" -–—:•*")
         e_term = re.sub(r'\s+', ' ', eng_raw).strip(" -–—:•*")
         
-        # वाक्यरचनेतील अनावश्यक शब्द वगळणे
         if len(m_term) < 2 or len(m_term.split()) > 4:
             continue
         if e_term.lower() in ignore_eng:
@@ -57,7 +55,6 @@ def generate_appendix_glossary():
         else:
             part2_terms.extend(extracted)
             
-    # डुप्लिकेट शब्द काढून मराठी वर्णक्रमानुसार (अ-ज्ञ) लावणे
     def deduplicate_and_sort(term_list):
         unique = {}
         for m_term, e_term, num, fname in term_list:
