@@ -27,7 +27,7 @@ ordered_files.extend([f[1] for f in lesson_files])
 
 existing_files = [f for f in ordered_files if os.path.exists(f)]
 
-# ३. HTML आणि रंगीत इमोजी-सुसंगत CSS रचना
+# ३. HTML आणि वेगवान रेंडरिंग CSS रचना
 html_parts = ["""<!DOCTYPE html>
 <html lang="mr">
 <head>
@@ -48,6 +48,7 @@ html_parts = ["""<!DOCTYPE html>
   }
   ul, ol { margin-top: 6px; margin-bottom: 12px; padding-left: 22px; }
   li { margin-bottom: 6px; line-height: 1.6; }
+  li a { display: inline-block; padding: 2px 0; }
   p { margin-top: 6px; margin-bottom: 10px; }
   table { border-collapse: collapse; width: 100%; margin: 15px 0; font-size: 10pt; page-break-inside: auto; }
   tr { page-break-inside: avoid; page-break-after: auto; }
@@ -55,18 +56,12 @@ html_parts = ["""<!DOCTYPE html>
   th { background-color: #f0f4f8; }
   .page-break { page-break-after: always; }
   a { color: #1155cc; text-decoration: underline; }
-  .anchor-target {
-    display: block;
-    height: 1px;
-    margin: 0;
-    padding: 0;
-  }
   .nav-bar {
     background-color: #eef4fa;
     border: 1px solid #b6d0e8;
     border-radius: 5px;
     padding: 8px 12px;
-    margin: 8px 0 14px 0;
+    margin: 0 0 14px 0;
     font-size: 10pt;
     text-align: center;
     page-break-inside: avoid;
@@ -123,31 +118,27 @@ for idx, filename in enumerate(existing_files):
     else:
         index_link = '<a href="#readme">[ 📑 अनुक्रमणिका ]</a>'
         
-    nav_html = f'<div class="nav-bar">{prev_link} &nbsp;|&nbsp; {index_link} &nbsp;|&nbsp; {next_link}</div>\n'
+    # २. थेट वरच्या नेव्हिगेशन बारलाच id देणे (अतिरिक्त div आणि खालचा बार काढला आहे)
+    top_nav_html = f'<div id="{anchor_id}" class="nav-bar">{prev_link} &nbsp;|&nbsp; {index_link} &nbsp;|&nbsp; {next_link}</div>\n'
     
     with open(filename, 'r', encoding='utf-8') as file:
         text = file.read()
         
-        # २. सर्व प्रकारच्या .md लिंक्सचे रूपांतर अचूक आंतरिक PDF अँकर (#anchor) मध्ये करणे
+        # ३. सर्व प्रकारच्या .md लिंक्सचे रूपांतर अचूक आंतरिक PDF अँकर (#anchor) मध्ये करणे
         text = re.sub(
             r'\((?:\./)?(?:https?://github\.com/[^)]+/)?([^)\s#]+\.md)(?:#[^)]+)?\)',
             convert_md_link_to_anchor,
             text
         )
         
-        # ३. यादी व बुलेट पॉइंट्सची मांडणी सुधारणे
+        # ४. यादी व बुलेट पॉइंट्सची मांडणी सुधारणे
         text = fix_markdown_formatting(text)
         
-        # ४. Markdown चे रूपांतर HTML मध्ये करणे
+        # ५. Markdown चे रूपांतर HTML मध्ये करणे
         html_body = markdown.markdown(text, extensions=['tables', 'nl2br', 'sane_lists'])
         
-        # ५. पानाच्या अगदी सुरुवातीला स्वतंत्र अँकर लक्ष्य ठेवणे (WeasyPrint साठी १००% क्लिकेबल)
-        anchor_tag = f'<div id="{anchor_id}" class="anchor-target"></div>\n'
-        
-        html_parts.append(anchor_tag)
-        html_parts.append(nav_html)
+        html_parts.append(top_nav_html)
         html_parts.append(html_body)
-        html_parts.append(nav_html)
         html_parts.append('<div class="page-break"></div>\n')
 
 html_parts.append("</body></html>")
@@ -155,4 +146,4 @@ html_parts.append("</body></html>")
 with open("combined.html", "w", encoding="utf-8") as out:
     out.write("".join(html_parts))
 
-print(f"✅ एकूण {total_files} फाईल्सचे अचूक लिंक्ससह combined.html तयार झाले आहे.")
+print(f"✅ एकूण {total_files} फाईल्सचे हलके व वेगवान combined.html तयार झाले आहे.")
