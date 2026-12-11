@@ -344,13 +344,22 @@
 
 ---
 
-## प्रकल्प दस्तऐवज (Project Documentation)
+## परिशिष्टे व त्वरित शोधसूची (Appendices & Quick Indexes)
+* **[🔍 त्वरित लक्षण व व्याधी शोधसूची – संपूर्ण (Quick Symptom Index - Full)](./quick-symptom-index.md)** *(धडे १ ते २३०)*
+* **[🔍 त्वरित लक्षण शोधसूची – भाग १ (Quick Symptom Index - Part 1)](./quick-symptom-index-part1.md)** *(धडे १ ते १००)*
+* **[🔍 त्वरित व्याधी शोधसूची – भाग २ (Quick Symptom Index - Part 2)](./quick-symptom-index-part2.md)** *(धडे १०१ ते २३०)*
+* **[📖 संपूर्ण वैद्यकीय व आयुर्वेदिक शब्दकोश (Glossary - Full)](./appendix-vaidyakiy-shabdakosh.md)** *(सर्व पारिभाषिक संज्ञा)*
+* **[📘 वैद्यकीय व आयुर्वेदिक शब्दकोश – भाग १ (Glossary - Part 1)](./appendix-vaidyakiy-shabdakosh-part1.md)** *(धडे १ ते १००)*
+* **[📗 वैद्यकीय व आयुर्वेदिक शब्दकोश – भाग २ (Glossary - Part 2)](./appendix-vaidyakiy-shabdakosh-part2.md)** *(धडे १०१ ते २३०)*
 
-* **[भाग-१ अनुक्रमणिका (README.md)](./README.md)** (धडे १ ते १००)
+---
+
+## प्रकल्प दस्तऐवज (Project Documentation)
+* **[भाग-१ अनुक्रमणिका (README.md)](./README.md)** *(धडे १ ते १००)*
 * **[भाग-२ लेखन साचा (bhag-2-8-kalmi-upchar-sacha.md)](./bhag-2-8-kalmi-upchar-sacha.md)**
 * **[प्रकल्प प्रगती अहवाल (PROGRESS.md)](./PROGRESS.md)**
 * **[लेखन व शैलीचे नियम (AI_RULES_PART2.md)](./AI_RULES_PART2.md)**
-* **[अधिकृत संदर्भ संकेतस्थळे (adhikrut-vaidyakiy-ayurvedic-sandarbha-sites.md)](./adhikrut-vaidyakiy-ayurvedic-sandarbha-sites.md)** (आयुष मंत्रालय, WHO, NIH आणि इतर प्रमाणित वैद्यकीय पोर्टल्सची यादी)
+* **[अधिकृत संदर्भ संकेतस्थळे (adhikrut-vaidyakiy-ayurvedic-sandarbha-sites.md)](./adhikrut-vaidyakiy-ayurvedic-sandarbha-sites.md)** *(आयुष मंत्रालय, WHO, NIH आणि इतर प्रमाणित वैद्यकीय पोर्टल्सची यादी)*
 
 ---
 
