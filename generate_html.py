@@ -3,6 +3,7 @@ import re
 import markdown
 import add_emojis
 
+# ०. सर्व .md फाईल्समध्ये इमोजी अद्ययावत करणे (GitHub वर दिसण्यासाठी तसेच राहतील)
 add_emojis.process_markdown_files()
 
 ordered_files = [
@@ -30,7 +31,7 @@ html_parts = ["""<!DOCTYPE html>
 <style>
   @page { size: A4; margin: 15mm; }
   body { 
-    font-family: 'Noto Sans Devanagari', 'Noto Color Emoji', sans-serif; 
+    font-family: 'Noto Sans Devanagari', sans-serif; 
     line-height: 1.65; 
     font-size: 11pt; 
     color: #222; 
@@ -79,6 +80,32 @@ html_parts = ["""<!DOCTYPE html>
 <body>
 """]
 
+def remove_emojis_for_pdf(text):
+    # केवळ PDF बनवताना सर्व इमोजी आणि सिम्बॉल्स काढून टाकणे (.md फाईलमध्ये काहीही बदल होणार नाही)
+    emoji_pattern = re.compile(
+        "["
+        "\U0001F1E0-\U0001F1FF"  # flags
+        "\U0001F300-\U0001F5FF"  # symbols & pictographs
+        "\U0001F600-\U0001F64F"  # emoticons
+        "\U0001F680-\U0001F6FF"  # transport & map symbols
+        "\U0001F700-\U0001F77F"  # alchemical symbols
+        "\U0001F780-\U0001F7FF"  # Geometric Shapes Extended
+        "\U0001F800-\U0001F8FF"  # Supplemental Arrows-C
+        "\U0001F900-\U0001F9FF"  # Supplemental Symbols and Pictographs
+        "\U0001FA00-\U0001FA6F"  # Chess Symbols
+        "\U0001FA70-\U0001FAFF"  # Symbols and Pictographs Extended-A
+        "\U00002702-\U000027B0"  # Dingbats
+        "\U000024C2-\U0001F251"
+        "\u200d"                  # Zero Width Joiner
+        "\ufe0f"                  # Variation Selector-16
+        "]+",
+        flags=re.UNICODE
+    )
+    cleaned = emoji_pattern.sub("", text)
+    # इमोजी निघाल्यामुळे तयार झालेली दुहेरी रिकामी जागा (double space) स्वच्छ करणे
+    cleaned = re.sub(r' {2,}', ' ', cleaned)
+    return cleaned
+
 def convert_md_link_to_anchor(match):
     raw_path = match.group(1)
     filename_only = raw_path.split('/')[-1]
@@ -104,22 +131,28 @@ total_files = len(existing_files)
 for idx, filename in enumerate(existing_files):
     anchor_id = filename.replace('.md', '').strip().lower()
     
-    prev_link = f'<a href="#{existing_files[idx - 1].replace(".md", "").strip().lower()}">[ ⬅️ मागील पाठ ]</a>' if idx > 0 else '<span class="nav-disabled">[ ⬅️ मागील पाठ ]</span>'
-    next_link = f'<a href="#{existing_files[idx + 1].replace(".md", "").strip().lower()}">[ पुढील पाठ ➡️ ]</a>' if idx < total_files - 1 else '<span class="nav-disabled">[ पुढील पाठ ➡️ ]</span>'
+    # नेव्हिगेशन बारमध्ये साधे स्वच्छ बाण वापरले आहेत (इमोजी काढले आहेत)
+    prev_link = f'<a href="#{existing_files[idx - 1].replace(".md", "").strip().lower()}">[ ← मागील पाठ ]</a>' if idx > 0 else '<span class="nav-disabled">[ ← मागील पाठ ]</span>'
+    next_link = f'<a href="#{existing_files[idx + 1].replace(".md", "").strip().lower()}">[ पुढील पाठ → ]</a>' if idx < total_files - 1 else '<span class="nav-disabled">[ पुढील पाठ → ]</span>'
     
     num_match = re.match(r'^(\d+)-', filename)
     if num_match and int(num_match.group(1)) >= 101:
-        index_link = '<a href="#readme2">[ 📑 अनुक्रमणिका (भाग-२) ]</a>'
+        index_link = '<a href="#readme2">[ अनुक्रमणिका (भाग-२) ]</a>'
     else:
-        index_link = '<a href="#readme">[ 📑 अनुक्रमणिका ]</a>'
+        index_link = '<a href="#readme">[ अनुक्रमणिका ]</a>'
         
     top_nav_html = f'<div class="nav-bar">{prev_link} &nbsp;|&nbsp; {index_link} &nbsp;|&nbsp; {next_link}</div>\n'
     
     with open(filename, 'r', encoding='utf-8') as file:
         text = file.read()
         
+        # १. केवळ PDF साठी इमोजी काढणे (.md फाईल सुरक्षित राहील)
+        text = remove_emojis_for_pdf(text)
+        
+        # २. **[मजकूर](link)** ला [मजकूर](link) करणे
         text = re.sub(r'\*\*\[([^\]]+)\]\(([^)]+)\)\*\*', r'[\1](\2)', text)
         
+        # ३. लिंक्सचे रूपांतर #anchor मध्ये करणे
         text = re.sub(
             r'\((?:\./)?(?:https?://github\.com/[^)]+/)?([^)\s#]+\.md)(?:#[^)]+)?\)',
             convert_md_link_to_anchor,
@@ -143,4 +176,4 @@ html_parts.append("</body></html>")
 with open("combined.html", "w", encoding="utf-8") as out:
     out.write("".join(html_parts))
 
-print(f"✅ अचूक H1 अँकर आणि बुकमार्क्ससह {total_files} फाईल्सचे HTML तयार झाले.")
+print(f"✅ इमोजी-मुक्त आणि अतिशय हलके combined.html ({total_files} फाईल्स) तयार झाले.")
