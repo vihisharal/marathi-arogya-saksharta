@@ -132,10 +132,17 @@
 100. **[Arogya-100: संपूर्ण आरोग्य साक्षरता महाकोश – आजीवन निरोगी राहण्याची गुरुकिल्ली (Complete Health Literacy Compendium)](./100-sampurna-arogya-saksharta-mahakosh.md)**
 ---
 
-## **[भाग-२ – सखोल चिकित्सा व उपचारशास्त्र (Part 2 - Advanced Therapeutics & Treatment Planning) पहा](README2.md)**
+## **[भाग-२ – सखोल चिकित्सा व उपचारशास्त्र (Part 2 - Advanced Therapeutics & Treatment Planning) पहा](./README2.md)**
 
+---
 
-- **[परिशिष्ट: संपूर्ण वैद्यकीय व आयुर्वेदिक शब्दकोश (Glossary & Appendix)](./appendix-vaidyakiy-shabdakosh.md)**
+## परिशिष्टे व त्वरित शोधसूची (Appendices & Quick Indexes)
+* **[🔍 त्वरित लक्षण व व्याधी शोधसूची – संपूर्ण (Quick Symptom Index - Full)](./quick-symptom-index.md)** *(धडे १ ते २३०)*
+* **[🔍 त्वरित लक्षण शोधसूची – भाग १ (Quick Symptom Index - Part 1)](./quick-symptom-index-part1.md)** *(धडे १ ते १००)*
+* **[🔍 त्वरित व्याधी शोधसूची – भाग २ (Quick Symptom Index - Part 2)](./quick-symptom-index-part2.md)** *(धडे १०१ ते २३०)*
+* **[📖 संपूर्ण वैद्यकीय व आयुर्वेदिक शब्दकोश (Glossary - Full)](./appendix-vaidyakiy-shabdakosh.md)** *(सर्व पारिभाषिक संज्ञा)*
+* **[📘 वैद्यकीय व आयुर्वेदिक शब्दकोश – भाग १ (Glossary - Part 1)](./appendix-vaidyakiy-shabdakosh-part1.md)** *(धडे १ ते १००)*
+* **[📗 वैद्यकीय व आयुर्वेदिक शब्दकोश – भाग २ (Glossary - Part 2)](./appendix-vaidyakiy-shabdakosh-part2.md)** *(धडे १०१ ते २३०)*
 
 ---
 
