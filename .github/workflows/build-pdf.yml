@@ -1,11 +1,11 @@
-name: Auto Generate Latest PDF
+name: Auto Generate Latest PDFs (Full & Parts)
 
 on:
   push:
     branches:
       - main
     paths-ignore:
-      - 'Marathi_Arogya_Saksharta.pdf'
+      - '*.pdf'
 
 permissions:
   contents: write
@@ -20,22 +20,29 @@ jobs:
       - name: Install Marathi Fonts, WeasyPrint & QPDF
         run: |
           sudo apt-get update
-          sudo apt-get install -y fonts-noto-core fonts-noto-color-emoji weasyprint python3-markdown qpdf
+          sudo apt-get install -y fonts-noto-core weasyprint python3-markdown qpdf
 
-      - name: Combine All Lessons with Links
+      - name: Generate HTML for Full Book, Part 1 & Part 2
         run: python3 generate_html.py
 
-      - name: Convert HTML to Optimized & Linearized PDF
+      - name: Convert HTMLs to Compressed & Linearized PDFs
         run: |
-          weasyprint combined.html raw.pdf --optimize-size
-          qpdf --linearize raw.pdf Marathi_Arogya_Saksharta.pdf
-          rm -f raw.pdf
+          weasyprint combined_full.html raw_full.pdf --optimize-size
+          qpdf --linearize --object-streams=generate --recompress-flate raw_full.pdf Marathi_Arogya_Saksharta_Full.pdf
 
-      - name: Save Latest PDF and Updated Markdown to Repository
+          weasyprint combined_part1.html raw_part1.pdf --optimize-size
+          qpdf --linearize --object-streams=generate --recompress-flate raw_part1.pdf Marathi_Arogya_Saksharta_Part1.pdf
+
+          weasyprint combined_part2.html raw_part2.pdf --optimize-size
+          qpdf --linearize --object-streams=generate --recompress-flate raw_part2.pdf Marathi_Arogya_Saksharta_Part2.pdf
+
+          rm -f raw_*.pdf combined_*.html
+
+      - name: Save Latest PDFs and Updated Markdown to Repository
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           rm -rf backup_original backup_history
-          git add *.md Marathi_Arogya_Saksharta.pdf
-          git commit -m "Auto-update linearized PDF and markdown [skip ci]" || exit 0
+          git add *.md *.pdf
+          git commit -m "Auto-update Full, Part 1 & Part 2 PDFs and markdown [skip ci]" || exit 0
           git push
